@@ -5,11 +5,11 @@ bundle:
 
 variables:
   catalog:
-    description: Existing workspace catalog (has default storage)
-    default: dbw_stihl_analytics_7405606630901588
+    description: Study catalog (created once in the UI with its own storage)
+    default: icm_bench
   schema:
     description: Schema for study tables (dev mode adds a dev_<user>_ prefix)
-    default: icm_bench
+    default: bench
 
 include:
   - resources/*.yml
