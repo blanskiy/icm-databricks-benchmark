@@ -5,11 +5,11 @@ bundle:
 
 variables:
   catalog:
-    description: Unity Catalog catalog for study tables and volumes
-    default: icm_bench
+    description: Existing workspace catalog (has default storage)
+    default: dbw_stihl_analytics_7405606630901588
   schema:
-    description: Schema for this target
-    default: dev
+    description: Schema for study tables (dev mode adds a dev_<user>_ prefix)
+    default: icm_bench
 
 include:
   - resources/*.yml

@@ -8,11 +8,9 @@ Run once, on your own machine.
    databricks auth login --host https://adb-7405606630901588.8.azuredatabricks.net
    ```
 
-2. Create the study catalog (once). Skip if you use an existing catalog and set `catalog` in `databricks.yml`.
-
-   ```sql
-   CREATE CATALOG IF NOT EXISTS icm_bench;
-   ```
+2. Pick a catalog. The bundle uses the workspace's own catalog, which has default storage,
+   and creates a schema `icm_bench` in it. To use another catalog, set `catalog` in `databricks.yml`.
+   (Creating a new catalog needs a storage location or Default Storage in the UI.)
 
 3. Validate and deploy the bundle:
 
