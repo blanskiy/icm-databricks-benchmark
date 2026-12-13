@@ -1,0 +1,18 @@
+[project]
+name = "icm-databricks-benchmark"
+version = "0.1.0"
+description = "Benchmark: ICM vs common agent patterns on Azure Databricks"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "mlflow[databricks]>=3.0",
+  "databricks-sdk",
+  "databricks-agents",
+  "pandas",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100

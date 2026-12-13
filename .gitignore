@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+.databrickscfg
+secrets/
+
+# Databricks bundle state
+.databricks/
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# Raw run output (only exported summaries in results/ are committed)
+results/raw/

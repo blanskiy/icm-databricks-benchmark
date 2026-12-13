@@ -1,0 +1,22 @@
+# Declarative Automation Bundle for the benchmark.
+# Set the host with: databricks auth login --host <workspace-url>
+bundle:
+  name: icm-databricks-benchmark
+
+variables:
+  catalog:
+    description: Unity Catalog catalog for study tables and volumes
+    default: icm_bench
+  schema:
+    description: Schema for this target
+    default: dev
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      root_path: ~/.bundle/${bundle.name}/${bundle.target}
