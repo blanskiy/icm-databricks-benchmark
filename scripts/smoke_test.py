@@ -1,0 +1,44 @@
+"""Smoke test: one traced Claude call through Databricks Model Serving.
+
+Uses the Databricks CLI login (profile DEFAULT) for auth. Logs the call as an
+MLflow trace in the dev experiment and prints the reply, token usage and trace id.
+
+    python scripts/smoke_test.py [endpoint-name]
+"""
+
+import sys
+
+import mlflow
+from databricks.sdk import WorkspaceClient
+from openai import OpenAI
+
+ENDPOINT = "databricks-claude-sonnet-5-5"
+EXPERIMENT = "/Users/blanskiy@gmail.com/icm-benchmark-dev"
+
+
+def main(endpoint: str = ENDPOINT) -> None:
+    mlflow.set_tracking_uri("databricks")
+    mlflow.set_experiment(EXPERIMENT)
+    mlflow.openai.autolog()
+
+    # serving_endpoints.get_open_ai_client() needs httpx, which openai>=3 no
+    # longer ships, so build the client from the SDK's auth headers instead.
+    w = WorkspaceClient()
+    auth = w.config.authenticate()["Authorization"].removeprefix("Bearer ")
+    client = OpenAI(base_url=f"{w.config.host}/serving-endpoints", api_key=auth)
+    resp = client.chat.completions.create(
+        model=endpoint,
+        messages=[{"role": "user", "content": "Reply with OK"}],
+        max_tokens=10,
+        temperature=0,
+    )
+
+    print("endpoint:", endpoint)
+    print("reply:", resp.choices[0].message.content)
+    u = resp.usage
+    print(f"tokens: prompt={u.prompt_tokens} completion={u.completion_tokens} total={u.total_tokens}")
+    print("trace id:", mlflow.get_last_active_trace_id())
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:2])
