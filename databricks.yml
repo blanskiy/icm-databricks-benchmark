@@ -19,4 +19,5 @@ targets:
     mode: development
     default: true
     workspace:
+      host: https://adb-7405606630901588.8.azuredatabricks.net
       root_path: ~/.bundle/${bundle.name}/${bundle.target}

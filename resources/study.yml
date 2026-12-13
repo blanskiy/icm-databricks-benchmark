@@ -1,0 +1,20 @@
+# Study resources: schema, volume for ICM reference files, MLflow experiment.
+# The catalog (var.catalog) is created once by hand: see docs/setup.md.
+resources:
+  schemas:
+    study:
+      catalog_name: ${var.catalog}
+      name: ${var.schema}
+      comment: ICM benchmark tables (question sets, run results)
+
+  volumes:
+    icm_reference:
+      catalog_name: ${var.catalog}
+      schema_name: ${resources.schemas.study.name}
+      name: icm_reference
+      volume_type: MANAGED
+      comment: Published ICM reference files for the ICM-built Genie Agent
+
+  experiments:
+    bench:
+      name: /Users/${workspace.current_user.userName}/icm-benchmark-${bundle.target}
