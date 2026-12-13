@@ -3,7 +3,10 @@
 # billed by Anthropic. The key lives only in the secret scope, never in files.
 # Create it once:
 #   databricks secrets create-scope icm-bench
-#   databricks secrets put-secret icm-bench anthropic-api-key
+#   (copy the key to the clipboard, then in PowerShell:)
+#   $k = (Get-Clipboard).Trim(); databricks secrets put-secret icm-bench anthropic-api-key --string-value $k; Remove-Variable k
+# Don't use the interactive put-secret prompt on Windows: it stores a trailing
+# line break, and every call then fails with an opaque "500 Internal Error".
 resources:
   model_serving_endpoints:
     claude_sonnet:
