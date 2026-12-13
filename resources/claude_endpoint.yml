@@ -1,0 +1,32 @@
+# Claude through Bruce's own Anthropic API key (external model endpoint).
+# Databricks-hosted Claude is blocked for this account, so calls go to Anthropic,
+# billed by Anthropic. The key lives only in the secret scope, never in files.
+# Create it once:
+#   databricks secrets create-scope icm-bench
+#   databricks secrets put-secret icm-bench anthropic-api-key
+resources:
+  model_serving_endpoints:
+    claude_sonnet:
+      name: icm-claude-sonnet-5-5
+      config:
+        served_entities:
+          - name: claude-sonnet-5-5
+            external_model:
+              name: claude-sonnet-5-5
+              provider: anthropic
+              task: llm/v1/chat
+              anthropic_config:
+                anthropic_api_key: "{{secrets/icm-bench/anthropic-api-key}}"
+      ai_gateway:
+        usage_tracking_config:
+          enabled: true
+        inference_table_config:
+          enabled: true
+          catalog_name: ${var.catalog}
+          schema_name: ${var.schema}
+          table_name_prefix: claude
+        rate_limits:
+          # Budget guard: caps runaway loops. Raise for load tests.
+          - calls: 60
+            key: endpoint
+            renewal_period: minute
