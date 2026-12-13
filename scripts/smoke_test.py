@@ -12,8 +12,11 @@ import mlflow
 from databricks.sdk import WorkspaceClient
 from openai import OpenAI
 
-ENDPOINT = "databricks-claude-sonnet-5-5"
-EXPERIMENT = "/Users/blanskiy@gmail.com/icm-benchmark-dev"
+# Names as the dev bundle target deploys them (development mode adds the
+# "dev_blanskiy_" / "[dev blanskiy] " prefixes). The endpoint calls Claude
+# through Bruce's own Anthropic key (resources/claude_endpoint.yml).
+ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
+EXPERIMENT = "/Users/blanskiy@gmail.com/[dev blanskiy] icm-benchmark-dev"
 
 
 def main(endpoint: str = ENDPOINT) -> None:
@@ -29,8 +32,7 @@ def main(endpoint: str = ENDPOINT) -> None:
     resp = client.chat.completions.create(
         model=endpoint,
         messages=[{"role": "user", "content": "Reply with OK"}],
-        max_tokens=10,
-        temperature=0,
+        max_tokens=10,  # no temperature: Claude Sonnet 5.5 rejects it
     )
 
     print("endpoint:", endpoint)
