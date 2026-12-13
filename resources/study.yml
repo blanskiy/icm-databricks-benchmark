@@ -1,5 +1,5 @@
 # Study resources: schema, volume for ICM reference files, MLflow experiment.
-# The catalog (var.catalog) is created once by hand: see docs/setup.md.
+# The catalog (var.catalog) must already exist: see docs/setup.md.
 resources:
   schemas:
     study:
