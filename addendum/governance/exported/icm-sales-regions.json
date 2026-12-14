@@ -1,0 +1,287 @@
+{
+  "version": 2,
+  "data_sources": {
+    "tables": [
+      {
+        "identifier": "samples.tpch.customer",
+        "description": [
+          "Grain: One customer. Key: c_custkey."
+        ]
+      },
+      {
+        "identifier": "samples.tpch.lineitem",
+        "description": [
+          "Grain: One line of an order. Key: l_orderkey, l_linenumber."
+        ]
+      },
+      {
+        "identifier": "samples.tpch.nation",
+        "description": [
+          "Grain: One country. Key: n_nationkey."
+        ]
+      },
+      {
+        "identifier": "samples.tpch.orders",
+        "description": [
+          "Grain: One order. Key: o_orderkey."
+        ]
+      },
+      {
+        "identifier": "samples.tpch.region",
+        "description": [
+          "Grain: One region. Key: r_regionkey."
+        ]
+      }
+    ]
+  },
+  "instructions": {
+    "text_instructions": [
+      {
+        "id": "acf3a76470195574920d9cd2b2330e6e",
+        "content": [
+          "- Purpose: revenue and delivery performance by region, nation and region group.\n",
+          "- Money: round to 2 decimals.\n",
+          "- Rates: fraction 0-1, rounded to 4 decimals.\n",
+          "- Top-N: order by the metric descending, break ties by the key ascending (for example `n_nationkey`).\n",
+          "- Return only the columns the question asks for, in the order asked.\n",
+          "- Read-only. Only `SELECT` on `samples.tpch`.\n",
+          "- Never guess a definition. If a term is not in metrics.md or here, say so.\n",
+          "- A sale's region is the customer's region, not the supplier's, unless the question says supplier.\n",
+          "- Revenue, margin, late and return metrics are dated by ship date (`l_shipdate`).\n",
+          "- Order count and AOV by period are dated by order date (`o_orderdate`) only when the question says \"orders placed\".\n",
+          "- A year is a FISCAL year unless the question says \"calendar year\": filter with YEAR(ADD_MONTHS(lineitem.l_shipdate, 11)) = <year>, not a date range.\n",
+          "- When a question names a metric, use the SQL measure with that name or synonym, and the matching filters and expressions; never recompute a metric from raw columns."
+        ]
+      }
+    ],
+    "join_specs": [
+      {
+        "id": "0384c63b67875737ba196d7bfc425f45",
+        "left": {
+          "identifier": "samples.tpch.lineitem",
+          "alias": "lineitem"
+        },
+        "right": {
+          "identifier": "samples.tpch.orders",
+          "alias": "orders"
+        },
+        "sql": [
+          "`lineitem`.`l_orderkey` = `orders`.`o_orderkey`",
+          "--rt=FROM_RELATIONSHIP_TYPE_MANY_TO_ONE--"
+        ]
+      },
+      {
+        "id": "19f40fe786095c9cb585bb879ceb804b",
+        "left": {
+          "identifier": "samples.tpch.nation",
+          "alias": "nation"
+        },
+        "right": {
+          "identifier": "samples.tpch.region",
+          "alias": "region"
+        },
+        "sql": [
+          "`nation`.`n_regionkey` = `region`.`r_regionkey`",
+          "--rt=FROM_RELATIONSHIP_TYPE_MANY_TO_ONE--"
+        ]
+      },
+      {
+        "id": "611f0b4599ff59fb9a215807e57bc4c4",
+        "left": {
+          "identifier": "samples.tpch.customer",
+          "alias": "customer"
+        },
+        "right": {
+          "identifier": "samples.tpch.nation",
+          "alias": "nation"
+        },
+        "sql": [
+          "`customer`.`c_nationkey` = `nation`.`n_nationkey`",
+          "--rt=FROM_RELATIONSHIP_TYPE_MANY_TO_ONE--"
+        ]
+      },
+      {
+        "id": "8c433d73b95f5d28a80efc08d76156d6",
+        "left": {
+          "identifier": "samples.tpch.orders",
+          "alias": "orders"
+        },
+        "right": {
+          "identifier": "samples.tpch.customer",
+          "alias": "customer"
+        },
+        "sql": [
+          "`orders`.`o_custkey` = `customer`.`c_custkey`",
+          "--rt=FROM_RELATIONSHIP_TYPE_MANY_TO_ONE--"
+        ]
+      }
+    ],
+    "sql_snippets": {
+      "filters": [
+        {
+          "id": "056c6dd54b405056bd25b5866d979789",
+          "sql": [
+            "customer.c_acctbal > 5000 AND customer.c_mktsegment IN ('BUILDING', 'MACHINERY')"
+          ],
+          "display_name": "Priority accounts",
+          "instruction": [
+            "customers with `c_acctbal > 5000` in segment `BUILDING` or `MACHINERY`."
+          ]
+        },
+        {
+          "id": "22ed4d899dc754e09a4e285df3743733",
+          "sql": [
+            "lineitem.l_shipmode IN ('AIR', 'REG AIR')"
+          ],
+          "display_name": "Express shipping",
+          "instruction": [
+            "Express shipping. Everything else is standard shipping."
+          ]
+        },
+        {
+          "id": "38a8a87f81b054969ff70220b687b5a1",
+          "sql": [
+            "region.r_name IN ('EUROPE', 'MIDDLE EAST', 'AFRICA')"
+          ],
+          "display_name": "EMEA region group",
+          "instruction": [
+            "Customers in the EMEA region group."
+          ]
+        },
+        {
+          "id": "82f86564bcd1561db74e8a1e57f2867c",
+          "sql": [
+            "region.r_name IN ('ASIA')"
+          ],
+          "display_name": "APAC region group",
+          "instruction": [
+            "Customers in the APAC region group."
+          ]
+        },
+        {
+          "id": "e1323a8153915a319cb2fafbb1dbcd30",
+          "sql": [
+            "region.r_name IN ('AMERICA')"
+          ],
+          "display_name": "Americas region group",
+          "instruction": [
+            "Customers in the Americas region group."
+          ]
+        },
+        {
+          "id": "e263367b52b359238acfb4c31d0db17c",
+          "sql": [
+            "lineitem.l_receiptdate > lineitem.l_commitdate"
+          ],
+          "display_name": "Late line",
+          "instruction": [
+            "Line received after the date promised"
+          ]
+        },
+        {
+          "id": "ebfe6c863df35132b1f613d7246d7ea1",
+          "sql": [
+            "orders.o_orderstatus IN ('O', 'P')"
+          ],
+          "display_name": "Active orders",
+          "instruction": [
+            "Orders not yet fully shipped"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "id": "8dbdfa41d5955d65b8b8c84529cd73de",
+          "alias": "region_group",
+          "sql": [
+            "CASE WHEN region.r_name IN ('AMERICA') THEN 'Americas' WHEN region.r_name IN ('EUROPE', 'MIDDLE EAST', 'AFRICA') THEN 'EMEA' WHEN region.r_name IN ('ASIA') THEN 'APAC' END"
+          ],
+          "display_name": "Region group",
+          "instruction": [
+            "Region group of the customer's region (Americas, EMEA, APAC)."
+          ]
+        },
+        {
+          "id": "99d836a5fbcb50f88f030cc45270bdb7",
+          "alias": "shipping_class",
+          "sql": [
+            "CASE WHEN lineitem.l_shipmode IN ('AIR', 'REG AIR') THEN 'express' ELSE 'standard' END"
+          ],
+          "display_name": "Shipping class",
+          "instruction": [
+            "express or standard shipping."
+          ]
+        },
+        {
+          "id": "f7d580990f6659078ca2c5cedb6ed046",
+          "alias": "fiscal_year",
+          "sql": [
+            "YEAR(ADD_MONTHS(lineitem.l_shipdate, 11))"
+          ],
+          "display_name": "Fiscal year",
+          "instruction": [
+            "Fiscal year N runs 1 Feb of N-1 to 31 Jan of N. 'Year' means fiscal year unless the question says calendar year."
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "id": "2e58d361d0715cd9a59f12312b51b888",
+          "alias": "net_revenue",
+          "sql": [
+            "SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)"
+          ],
+          "display_name": "Net revenue",
+          "instruction": [
+            "Money kept after discount, returned lines excluded"
+          ],
+          "synonyms": [
+            "net revenue"
+          ]
+        },
+        {
+          "id": "455a2530ab6952d692e2a51a9312d0f9",
+          "alias": "on_time_rate",
+          "sql": [
+            "1 - COUNT_IF(lineitem.l_receiptdate > lineitem.l_commitdate) / COUNT(*)"
+          ],
+          "display_name": "On-time rate",
+          "instruction": [
+            "Share of lines not late"
+          ],
+          "synonyms": [
+            "on-time rate"
+          ]
+        },
+        {
+          "id": "c23c4d6bc4fe5681956ab91091caaeeb",
+          "alias": "gross_revenue",
+          "sql": [
+            "SUM(lineitem.l_extendedprice)"
+          ],
+          "display_name": "Gross revenue",
+          "instruction": [
+            "List price before discount, returned lines included"
+          ],
+          "synonyms": [
+            "gross revenue"
+          ]
+        },
+        {
+          "id": "cf50c4fabb2359ceb53096ded019d5c0",
+          "alias": "order_count",
+          "sql": [
+            "COUNT(DISTINCT orders.o_orderkey)"
+          ],
+          "display_name": "Order count",
+          "instruction": [
+            "Distinct orders"
+          ],
+          "synonyms": [
+            "order count"
+          ]
+        }
+      ]
+    }
+  }
+}

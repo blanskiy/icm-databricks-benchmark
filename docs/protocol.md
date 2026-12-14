@@ -102,3 +102,37 @@ Models:
 
 Test run: 40 test questions x 2 repeats per arm configuration. Judges (fair-test rules 6
 and 7) are not used: every question has gold SQL, so grading is execution accuracy.
+
+## Addendum A: context scale (added after lock, approved by Bruce 14 Dec)
+
+Question: does ICM's routing pay off when the reference is large? The locked reference is
+about 1k tokens, so the locked test cannot show it. Everything lives in `addendum/scale/`;
+the locked arms, files and results are unchanged.
+
+- Reference: `addendum/scale/reference/`, built by `build_reference.py` (about 36k tokens):
+  metrics.md, rules.md and schema.md copied verbatim from `icm/reference/`, plus non-conflicting
+  topic files (KPI catalogs by domain, column dictionary, glossary, data quality, access policy,
+  reporting calendar, report catalog, geography, lineage, ownership, FAQ) and an index.md.
+- Arms (`addendum/scale/agents.py`), same client, tool and limits as the locked arms:
+  mono_scale (every file in the system prompt; Anthropic prompt caching tried),
+  rag_scale (the locked hybrid retrieval over chunks of all files),
+  icm_scale (01_plan reads AGENTS.md + index.md and names at most 3 files; 02_build loads
+  those + rules.md + schema.md; 03_review loads rules.md + those). Contracts: `addendum/scale/icm/`.
+- Runs: dev 15 x 1 (crash fixes only), then test 40 x 1. Claude cap $20.
+
+## Addendum B: governance (added after lock)
+
+Question: does an ICM hierarchy (one company entry, domain folders, agent folders) keep
+several Genie agents consistent and cheap to change, compared with hand-built spaces?
+Everything lives in `addendum/governance/`. No Claude.
+
+- Hierarchy: `icm/company/` (net revenue, returns, fiscal year, output rules, schema),
+  `icm/domains/finance/`, `icm/domains/sales/`, `icm/agents/<agent>/AGENTS.md`, and a root
+  AGENTS.md that routes by purpose. Same rule wording as `icm/reference/`. OWNERS line per file.
+- ICM-built: `build_spaces.py icm` walks company > domain > agent and generates
+  "GOV ICM <agent>" with the G2 parsers. Hand-built: "GOV hand <agent>", one instruction
+  block per space with a pasted copy of the rules the agent needs (`hand/<agent>.md`).
+- Measures: rule copies; the fiscal-year change to 1 March rolled out to all agents
+  (files, lines, commands) and checked on 3 FY questions; cross-agent consistency on
+  shared-metric questions. The original rule is restored afterwards; the 6 spaces stay
+  (ids in `addendum/governance/spaces.json`).

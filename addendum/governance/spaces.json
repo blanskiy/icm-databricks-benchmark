@@ -1,0 +1,26 @@
+{
+  "icm-finance-revenue": {
+    "title": "GOV ICM finance-revenue",
+    "space_id": "01f1f778a4691065a9b4d0e0064b710b"
+  },
+  "icm-sales-regions": {
+    "title": "GOV ICM sales-regions",
+    "space_id": "01f1f778a6b214aba4a3c796612c758c"
+  },
+  "icm-sales-accounts": {
+    "title": "GOV ICM sales-accounts",
+    "space_id": "01f1f778a8fd13a5bf980c219cf507ee"
+  },
+  "hand-finance-revenue": {
+    "title": "GOV hand finance-revenue",
+    "space_id": "01f1f778ad2e1e79a13c280d15c17f7b"
+  },
+  "hand-sales-regions": {
+    "title": "GOV hand sales-regions",
+    "space_id": "01f1f778af7c1082998c8b877390c15b"
+  },
+  "hand-sales-accounts": {
+    "title": "GOV hand sales-accounts",
+    "space_id": "01f1f778b1911ca2a90e773b6f2cbbbc"
+  }
+}
