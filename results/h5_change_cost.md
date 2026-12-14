@@ -28,8 +28,8 @@ Notes:
   fiscal-year SQL expression used the new offset (10), but its description still said "1 Feb", because
   the generator held a hard-coded copy of that sentence. I fixed the generator on the branch so it reads
   the sentence from metrics.md. This is a real finding: "fix the source" only works if the generator holds
-  no copies. Main still has the old generator, which is correct for the locked rule. The fix should go
-  to main with the next unlocked change.
+  no copies. The fix is now on main too: under the locked rule it produces a byte-identical space
+  (checked after stable ids), so the locked G2 configuration is unchanged.
 - **G1 edits are cheap but unchecked.** Two text edits in one block. Nothing ties them to a source file or
   checks that every copy was found. Here there was only one copy; with several hand-built spaces the edit
   repeats per space (see Addendum B).

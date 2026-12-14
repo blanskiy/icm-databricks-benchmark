@@ -189,13 +189,15 @@ def parse_time(md: str):
     """Fiscal-year rule -> expression; the other dating rules -> instruction lines."""
     expressions, lines = [], []
     section = md.split("## Time", 1)[1] if "## Time" in md else ""
+    # The fiscal-year sentence comes from metrics.md (it was a hard-coded copy until the H5 test).
+    fy_text = next((ln.strip()[2:].replace("**", "").split(" FY")[0] for ln in section.splitlines()
+                    if "Fiscal year N runs" in ln), "")
     for line in section.splitlines():
         line = line.strip()
         if line.startswith("SQL:") and "YEAR(" in line:
             expressions.append({"id": newid(), "alias": "fiscal_year", "display_name": "Fiscal year",
                                 "sql": [qualify(code(line)[0].replace(" = 1995", ""))],
-                                "instruction": ["Fiscal year N runs 1 Feb of N-1 to 31 Jan of N. "
-                                                "'Year' means fiscal year unless the question says calendar year."]})
+                                "instruction": [fy_text + " 'Year' means fiscal year unless the question says calendar year."]})
         elif line.startswith("- ") and "Fiscal year N runs" not in line:
             lines.append(line[2:].replace("**", ""))
     # Round 1: G2 once filtered "1993" as a calendar date range. Tie the
