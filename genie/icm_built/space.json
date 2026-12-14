@@ -181,16 +181,6 @@
     "sql_snippets": {
       "filters": [
         {
-          "id": "056c6dd54b405056bd25b5866d979789",
-          "sql": [
-            "customer.c_acctbal > 5000 AND customer.c_mktsegment IN ('BUILDING', 'MACHINERY')"
-          ],
-          "display_name": "Priority accounts",
-          "instruction": [
-            "customers with `c_acctbal > 5000` in segment `BUILDING` or `MACHINERY`."
-          ]
-        },
-        {
           "id": "22ed4d899dc754e09a4e285df3743733",
           "sql": [
             "lineitem.l_shipmode IN ('AIR', 'REG AIR')"
@@ -248,6 +238,16 @@
           "display_name": "Active orders",
           "instruction": [
             "Orders not yet fully shipped"
+          ]
+        },
+        {
+          "id": "ff96ed7acce45d8aadc1f6f2ac48d341",
+          "sql": [
+            "customer.c_acctbal > 7500 AND customer.c_mktsegment IN ('BUILDING', 'MACHINERY')"
+          ],
+          "display_name": "Priority accounts",
+          "instruction": [
+            "customers with `c_acctbal > 7500` in segment `BUILDING` or `MACHINERY`."
           ]
         }
       ],

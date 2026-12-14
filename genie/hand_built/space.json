@@ -63,7 +63,7 @@
           "\n",
           "## Segments\n",
           "- **Region groups:** Americas = `AMERICA`. EMEA = `EUROPE`, `MIDDLE EAST`, `AFRICA`. APAC = `ASIA`.\n",
-          "- **Priority accounts:** customers with `c_acctbal > 5000` in segment `BUILDING` or `MACHINERY`.\n",
+          "- **Priority accounts:** customers with `c_acctbal > 7500` in segment `BUILDING` or `MACHINERY`.\n",
           "- **Express shipping:** `l_shipmode IN ('AIR', 'REG AIR')`. Everything else is standard.\n",
           "- A sale's region is the **customer's** region, not the supplier's, unless the question says supplier.\n",
           "\n",
