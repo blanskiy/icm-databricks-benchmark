@@ -1,0 +1,55 @@
+dev-01 r1 OK    6.22s calls=2 tok=114828+353 cached=57166 write=57166 $0.1532 []
+dev-02 r1 OK     4.0s calls=2 tok=114882+412 cached=114332 write=0 $0.0167 []
+dev-03 r1 OK    6.93s calls=2 tok=115176+996 cached=114332 write=0 $0.0231 []
+dev-04 r1 OK    9.29s calls=2 tok=115206+1023 cached=114332 write=0 $0.0234 []
+dev-05 r1 OK    6.31s calls=2 tok=114952+528 cached=114332 write=0 $0.0180 []
+dev-06 r1 OK    5.17s calls=2 tok=114978+589 cached=114332 write=0 $0.0186 []
+dev-07 r1 OK    7.11s calls=2 tok=115285+979 cached=114332 write=0 $0.0231 []
+dev-08 r1 OK    4.13s calls=2 tok=114836+400 cached=114332 write=0 $0.0164 []
+dev-09 r1 OK    5.55s calls=2 tok=115063+787 cached=114332 write=0 $0.0208 []
+dev-10 r1 OK    9.73s calls=2 tok=115329+1217 cached=114332 write=0 $0.0256 []
+dev-11 r1 OK    7.78s calls=2 tok=115163+888 cached=114332 write=0 $0.0220 []
+dev-12 r1 OK     6.3s calls=2 tok=114928+651 cached=114332 write=0 $0.0191 []
+dev-13 r1 OK    6.35s calls=2 tok=115081+773 cached=114332 write=0 $0.0207 []
+dev-14 r1 OK    2.69s calls=2 tok=114796+267 cached=114332 write=0 $0.0150 []
+dev-15 r1 OK   10.08s calls=2 tok=115010+634 cached=114332 write=0 $0.0191 []
+  "accuracy": 1.0,
+  "usd": 0.43474,
+  "addendum_total_usd": 0.4347324,
+rag index: 179 chunks in 307s
+dev-01 r1 OK     4.2s calls=2 tok=4557+351 cached=0 write=0 $0.0126 []
+dev-02 r1 OK    3.55s calls=2 tok=4156+348 cached=0 write=0 $0.0118 []
+dev-03 r1 BAD   8.11s calls=2 tok=6569+1157 cached=0 write=0 $0.0247 []
+dev-04 r1 BAD    8.6s calls=2 tok=5859+1092 cached=0 write=0 $0.0226 []
+dev-05 r1 BAD   11.0s calls=3 tok=10162+1193 cached=0 write=0 $0.0323 []
+dev-06 r1 OK    5.87s calls=2 tok=7814+585 cached=0 write=0 $0.0215 []
+dev-07 r1 BAD   8.27s calls=2 tok=4771+907 cached=0 write=0 $0.0186 []
+dev-08 r1 OK    3.71s calls=2 tok=7674+429 cached=0 write=0 $0.0196 []
+dev-09 r1 OK    6.28s calls=2 tok=5582+787 cached=0 write=0 $0.0190 []
+dev-10 r1 BAD   7.92s calls=2 tok=11031+1084 cached=0 write=0 $0.0329 []
+dev-11 r1 OK    6.18s calls=2 tok=6528+890 cached=0 write=0 $0.0220 []
+dev-12 r1 OK    6.13s calls=2 tok=3655+578 cached=0 write=0 $0.0131 []
+dev-13 r1 OK     5.1s calls=2 tok=7260+704 cached=0 write=0 $0.0216 []
+dev-14 r1 OK    3.52s calls=2 tok=7690+267 cached=0 write=0 $0.0181 []
+dev-15 r1 OK    5.49s calls=2 tok=4557+599 cached=0 write=0 $0.0151 []
+  "accuracy": 0.6666666666666666,
+  "usd": 0.30543,
+  "addendum_total_usd": 0.7401724000000001,
+dev-01 r1 OK   11.52s calls=4 tok=9043+1074 cached=0 write=0 $0.0288 ['files=metrics.md']
+dev-02 r1 OK   10.73s calls=4 tok=9091+1088 cached=0 write=0 $0.0291 ['files=metrics.md']
+dev-03 r1 OK   16.87s calls=4 tok=9965+2090 cached=0 write=0 $0.0408 ['files=metrics.md']
+dev-04 r1 OK   19.13s calls=4 tok=9892+2177 cached=0 write=0 $0.0415 ['files=metrics.md']
+dev-05 r1 OK   13.83s calls=4 tok=25842+1514 cached=0 write=0 $0.0668 ['files=kpi_logistics.md,metrics.md']
+dev-06 r1 OK   12.33s calls=4 tok=9179+1365 cached=0 write=0 $0.0320 ['files=metrics.md']
+dev-07 r1 OK   16.49s calls=4 tok=9674+1986 cached=0 write=0 $0.0392 ['files=metrics.md']
+dev-08 r1 OK   14.14s calls=4 tok=23307+1450 cached=0 write=0 $0.0611 ['files=kpi_customer.md']
+dev-09 r1 OK   11.66s calls=4 tok=9499+1365 cached=0 write=0 $0.0326 ['files=metrics.md']
+dev-10 r1 OK   17.02s calls=4 tok=10176+2128 cached=0 write=0 $0.0416 ['files=metrics.md']
+dev-11 r1 OK   22.36s calls=6 tok=16313+2497 cached=0 write=0 $0.0576 ['files=metrics.md', 'review_fix']
+dev-12 r1 OK   16.37s calls=4 tok=24880+1749 cached=0 write=0 $0.0673 ['files=metrics.md,dictionary_sales.md']
+dev-13 r1 OK   18.16s calls=4 tok=25938+1979 cached=0 write=0 $0.0717 ['files=metrics.md,kpi_customer.md']
+dev-14 r1 OK   11.86s calls=4 tok=8871+1143 cached=0 write=0 $0.0292 ['files=metrics.md']
+dev-15 r1 OK    14.2s calls=4 tok=9723+1715 cached=0 write=0 $0.0366 ['files=metrics.md']
+  "accuracy": 1.0,
+  "usd": 0.67599,
+  "addendum_total_usd": 1.4161584,
