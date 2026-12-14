@@ -41,9 +41,9 @@ def test_counts_match_across_int_and_float():
     assert same_result([[3845499]], [["3845499.0"]])
 
 
-def test_strings_match_after_trim_only():
+def test_strings_match_after_trim_and_case():
     assert same_result([[" EMEA "]], [["EMEA"]])
-    assert not same_result([["emea"]], [["EMEA"]])
+    assert same_result([["emea"]], [["EMEA"]])  # case ignored since 14 Dec
 
 
 def test_rows_pair_up_in_any_order():
