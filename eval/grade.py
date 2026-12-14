@@ -28,7 +28,7 @@ def same_value(got, gold):
         tol = RATE_TOL if abs(gold) < 1 else MONEY_TOL
         return abs(got - gold) <= tol + 1e-12
     if isinstance(got, str) and isinstance(gold, str):
-        return got.strip() == gold.strip()
+        return got.strip().casefold() == gold.strip().casefold()  # label case is not a business error
     return got == gold
 
 

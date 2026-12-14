@@ -60,6 +60,20 @@ organized and maintained. We expect small runtime gaps there and larger change-c
 
 Hard cap: $100 for the whole study. Budget alert at $50 and $80. Small pilot before full runs.
 
+## Changes before the first full run
+
+Made after the untuned dev baseline (14 Dec 2026), before any test-set run:
+
+- Every question now names the columns to return. "Which segment..." had no column list, so a correct
+  one-column answer failed against a two-column gold answer.
+- Text values compare case-insensitively ("express" = "Express"). Numbers: rates within 0.00005,
+  money and counts within 0.005.
+- Sonnet 5.5 rejects a temperature setting, so Claude arms run at the model default.
+- The RAG arm uses an in-memory index over a Databricks embedding endpoint, not a Vector Search
+  endpoint (same retrieval, no fixed hourly cost).
+- Databricks-hosted Claude is blocked for this account; Claude runs on an external-model endpoint
+  with the author's Anthropic key. The open model is gpt-oss-120b (DeepSeek is not offered here).
+
 ## Changes after the first full run
 
 None yet.

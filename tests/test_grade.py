@@ -51,3 +51,7 @@ def test_rows_pair_up_in_any_order():
     gold = [["APAC", "15020984075.06"], ["Americas", "14944513305.12"], ["EMEA", "45109873681.69"]]
     assert same_result(got, gold)
     assert not same_result(got[:2], gold)
+
+
+def test_label_case_is_ignored():
+    assert same_result([("express", 1.0)], [("Express", 1.0)])

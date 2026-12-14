@@ -31,21 +31,21 @@ GROUPS = {"Americas": "r.r_name = 'AMERICA'",
 
 
 def t_net_rev(y):
-    return (f"What was net revenue in fiscal year {y}?",
+    return (f"What was net revenue in fiscal year {y}? Return net_revenue.",
             f"SELECT ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l "
             f"WHERE {NOT_RET} AND {FY} = {y}",
             ["net_revenue", "fiscal_year"])
 
 
 def t_gross_rev_cal(y):
-    return (f"What was gross revenue in calendar year {y}?",
+    return (f"What was gross revenue in calendar year {y}? Return gross_revenue.",
             f"SELECT ROUND(SUM(l.l_extendedprice), 2) AS gross_revenue FROM {T}.lineitem l "
             f"WHERE YEAR(l.l_shipdate) = {y}",
             ["gross_revenue", "calendar_year"])
 
 
 def t_rev_by_group(y):
-    return (f"Show net revenue by region group for {y}.",
+    return (f"Show net revenue by region group for {y}. Return region_group and net_revenue.",
             f"SELECT {RG} AS region_group, ROUND({NR}, 2) AS net_revenue "
             f"FROM {T}.lineitem l {CUST_GEO} WHERE {NOT_RET} AND {FY} = {y} "
             f"GROUP BY 1 ORDER BY 1",
@@ -53,7 +53,7 @@ def t_rev_by_group(y):
 
 
 def t_top_nations(y, k):
-    return (f"Which {k} nations had the highest net revenue in {y}?",
+    return (f"Which {k} nations had the highest net revenue in {y}? Return the nation name and net_revenue.",
             f"SELECT n.n_name, ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l {CUST_GEO} "
             f"WHERE {NOT_RET} AND {FY} = {y} GROUP BY n.n_nationkey, n.n_name "
             f"ORDER BY net_revenue DESC, n.n_nationkey LIMIT {k}",
@@ -61,28 +61,28 @@ def t_top_nations(y, k):
 
 
 def t_ontime_express(y):
-    return (f"What was the on-time rate for express shipments in {y}?",
+    return (f"What was the on-time rate for express shipments in {y}? Return on_time_rate.",
             f"SELECT ROUND(1 - COUNT_IF(l.l_receiptdate > l.l_commitdate) / COUNT(*), 4) "
             f"AS on_time_rate FROM {T}.lineitem l WHERE {EXPRESS} AND {FY} = {y}",
             ["on_time_rate", "express", "fiscal_year"])
 
 
 def t_aov(y):
-    return (f"What was the average order value in {y}?",
+    return (f"What was the average order value in {y}? Return aov.",
             f"SELECT ROUND({NR} / COUNT(DISTINCT l.l_orderkey), 2) AS aov "
             f"FROM {T}.lineitem l WHERE {NOT_RET} AND {FY} = {y}",
             ["aov", "net_revenue", "fiscal_year"])
 
 
 def t_margin(y):
-    return (f"What was gross margin in fiscal year {y}?",
+    return (f"What was gross margin in fiscal year {y}? Return gross_margin.",
             f"SELECT ROUND({GM}, 2) AS gross_margin FROM {T}.lineitem l {PS} "
             f"WHERE {NOT_RET} AND {FY} = {y}",
             ["gross_margin", "fiscal_year"])
 
 
 def t_priority_count_nation(nation):
-    return (f"How many priority accounts are in {nation.title()}?",
+    return (f"How many priority accounts are in {nation.title()}? Return the count.",
             f"SELECT COUNT(*) AS priority_accounts FROM {T}.customer c "
             f"JOIN {T}.nation n ON c.c_nationkey = n.n_nationkey "
             f"WHERE {PRIORITY} AND n.n_name = '{nation}'",
@@ -90,21 +90,21 @@ def t_priority_count_nation(nation):
 
 
 def t_priority_rev(y):
-    return (f"How much net revenue came from priority accounts in {y}?",
+    return (f"How much net revenue came from priority accounts in {y}? Return net_revenue.",
             f"SELECT ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l {CUST_GEO} "
             f"WHERE {NOT_RET} AND {PRIORITY} AND {FY} = {y}",
             ["net_revenue", "priority_accounts", "fiscal_year"])
 
 
 def t_ontime_by_mode(y):
-    return (f"Show the on-time rate by ship mode for {y}.",
+    return (f"Show the on-time rate by ship mode for {y}. Return ship mode and on_time_rate.",
             f"SELECT l.l_shipmode, ROUND(1 - COUNT_IF(l.l_receiptdate > l.l_commitdate) / COUNT(*), 4) "
             f"AS on_time_rate FROM {T}.lineitem l WHERE {FY} = {y} GROUP BY 1 ORDER BY 1",
             ["on_time_rate", "fiscal_year"])
 
 
 def t_top_suppliers(y, group):
-    return (f"Who were the top 3 suppliers by net revenue from {group} customers in {y}?",
+    return (f"Who were the top 3 suppliers by net revenue from {group} customers in {y}? Return supplier name and net_revenue.",
             f"SELECT s.s_name, ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l {CUST_GEO} "
             f"JOIN {T}.supplier s ON l.l_suppkey = s.s_suppkey "
             f"WHERE {NOT_RET} AND {GROUPS[group]} AND {FY} = {y} "
@@ -113,42 +113,42 @@ def t_top_suppliers(y, group):
 
 
 def t_monthly(y):
-    return (f"Show monthly net revenue for fiscal year {y}, by ship month (yyyy-MM).",
+    return (f"Show monthly net revenue for fiscal year {y}, by ship month (yyyy-MM). Return month and net_revenue.",
             f"SELECT DATE_FORMAT(l.l_shipdate, 'yyyy-MM') AS month, ROUND({NR}, 2) AS net_revenue "
             f"FROM {T}.lineitem l WHERE {NOT_RET} AND {FY} = {y} GROUP BY 1 ORDER BY 1",
             ["net_revenue", "fiscal_year"])
 
 
 def t_return_rate(y):
-    return (f"What was the return rate in {y}?",
+    return (f"What was the return rate in {y}? Return return_rate.",
             f"SELECT ROUND(COUNT_IF(l.l_returnflag = 'R') / COUNT(*), 4) AS return_rate "
             f"FROM {T}.lineitem l WHERE {FY} = {y}",
             ["return_rate", "fiscal_year"])
 
 
 def t_active_orders():
-    return ("How many active orders are there?",
+    return ("How many active orders are there? Return the count.",
             f"SELECT COUNT(DISTINCT o.o_orderkey) AS active_orders FROM {T}.orders o "
             f"WHERE o.o_orderstatus IN ('O', 'P')",
             ["active_orders"])
 
 
 def t_top_segment(y):
-    return (f"Which market segment had the highest net revenue in {y}?",
+    return (f"Which market segment had the highest net revenue in {y}? Return the segment and net_revenue.",
             f"SELECT c.c_mktsegment, ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l {CUST_GEO} "
             f"WHERE {NOT_RET} AND {FY} = {y} GROUP BY 1 ORDER BY net_revenue DESC, 1 LIMIT 1",
             ["net_revenue", "top_n", "fiscal_year"])
 
 
 def t_orders_placed(y):
-    return (f"How many orders were placed in calendar year {y}?",
+    return (f"How many orders were placed in calendar year {y}? Return the count.",
             f"SELECT COUNT(DISTINCT o.o_orderkey) AS orders FROM {T}.orders o "
             f"WHERE YEAR(o.o_orderdate) = {y}",
             ["order_count", "calendar_year", "order_date"])
 
 
 def t_express_vs_std(y):
-    return (f"Compare net revenue for express and standard shipping in {y}.",
+    return (f"Compare net revenue for express and standard shipping in {y}. Return shipping (express or standard) and net_revenue.",
             f"SELECT CASE WHEN {EXPRESS} THEN 'express' ELSE 'standard' END AS shipping, "
             f"ROUND({NR}, 2) AS net_revenue FROM {T}.lineitem l "
             f"WHERE {NOT_RET} AND {FY} = {y} GROUP BY 1 ORDER BY 1",
@@ -156,14 +156,14 @@ def t_express_vs_std(y):
 
 
 def t_return_by_group(y):
-    return (f"Show the return rate by region group for {y}.",
+    return (f"Show the return rate by region group for {y}. Return region_group and return_rate.",
             f"SELECT {RG} AS region_group, ROUND(COUNT_IF(l.l_returnflag = 'R') / COUNT(*), 4) "
             f"AS return_rate FROM {T}.lineitem l {CUST_GEO} WHERE {FY} = {y} GROUP BY 1 ORDER BY 1",
             ["return_rate", "region_group", "fiscal_year", "customer_region"])
 
 
 def t_top_brands_margin(y, k):
-    return (f"Which {k} brands had the highest gross margin in {y}?",
+    return (f"Which {k} brands had the highest gross margin in {y}? Return brand and gross_margin.",
             f"SELECT p.p_brand, ROUND({GM}, 2) AS gross_margin FROM {T}.lineitem l {PS} "
             f"JOIN {T}.part p ON l.l_partkey = p.p_partkey WHERE {NOT_RET} AND {FY} = {y} "
             f"GROUP BY 1 ORDER BY gross_margin DESC, 1 LIMIT {k}",
@@ -171,7 +171,7 @@ def t_top_brands_margin(y, k):
 
 
 def t_ontime_group_cal(y):
-    return (f"Show the on-time rate by region group for calendar year {y}.",
+    return (f"Show the on-time rate by region group for calendar year {y}. Return region_group and on_time_rate.",
             f"SELECT {RG} AS region_group, ROUND(1 - COUNT_IF(l.l_receiptdate > l.l_commitdate) / COUNT(*), 4) "
             f"AS on_time_rate FROM {T}.lineitem l {CUST_GEO} WHERE YEAR(l.l_shipdate) = {y} "
             f"GROUP BY 1 ORDER BY 1",
