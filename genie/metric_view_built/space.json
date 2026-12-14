@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "data_sources": {
+    "tables": [
+      {
+        "identifier": "icm_bench.dev_blanskiy_bench.g3_customer_metrics"
+      },
+      {
+        "identifier": "icm_bench.dev_blanskiy_bench.g3_lineitem_metrics"
+      },
+      {
+        "identifier": "icm_bench.dev_blanskiy_bench.g3_orders_metrics"
+      }
+    ]
+  },
+  "instructions": {
+    "text_instructions": [
+      {
+        "id": "9095cecdf9cb556ba7b67424a6b038c3",
+        "content": [
+          "- A sale's region is the customer's region, not the supplier's, unless the question says supplier.\n",
+          "- Money: round to 2 decimals.\n",
+          "- Rates: fraction 0-1, rounded to 4 decimals.\n",
+          "- Top-N: order by the metric descending, break ties by the key ascending (for example `n_nationkey`).\n",
+          "- Return only the columns the question asks for, in the order asked.\n",
+          "- Read-only. Only `SELECT` on `samples.tpch`.\n",
+          "- Never guess a definition. If a term is not in metrics.md or here, say so.\n",
+          "- Revenue, margin, late and return metrics are dated by ship date (`l_shipdate`).\n",
+          "- Order count and AOV by period are dated by order date (`o_orderdate`) only when the question says \"orders placed\".\n",
+          "- A year is a FISCAL year unless the question says \"calendar year\": filter with the fiscal_year dimension = <year>, not a date range.\n",
+          "- When a question names a metric, use MEASURE() of the measure with that name or synonym, and the matching dimensions; never recompute a metric from raw columns."
+        ]
+      }
+    ]
+  }
+}

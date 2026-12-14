@@ -8,5 +8,10 @@
     "title": "ICM bench G2 ICM-built",
     "space_id": "01f1f75721ec1d02a780ad2fa049cece",
     "warehouse_id": "b440b935db0296bf"
+  },
+  "g3_metric_views": {
+    "title": "ICM bench G3 metric views",
+    "space_id": "01f1f7d7a3341ea38869ee62e8a43274",
+    "warehouse_id": "b440b935db0296bf"
   }
 }

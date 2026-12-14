@@ -1,0 +1,90 @@
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/14 08:37:32 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+test-01 r1 OK   20.03s
+test-02 r1 OK   18.29s
+test-03 r1 OK   18.57s
+test-04 r1 OK    17.5s
+test-05 r1 OK   19.03s
+test-06 r1 OK   18.05s
+test-07 r1 OK   31.73s
+test-08 r1 OK   24.89s
+test-09 r1 OK   24.64s
+test-10 r1 OK   18.77s
+test-11 r1 OK   19.25s
+test-12 r1 OK   17.82s
+test-13 r1 OK   17.94s
+test-14 r1 OK   18.72s
+test-15 r1 OK   19.51s
+test-16 r1 OK   13.81s
+test-17 r1 OK   18.25s
+test-18 r1 OK   17.99s
+test-19 r1 OK   18.54s
+test-20 r1 OK   16.67s
+test-21 r1 OK   25.56s
+test-22 r1 OK   23.55s
+test-23 r1 OK    25.3s
+test-24 r1 OK    13.4s
+test-25 r1 OK   12.67s
+test-26 r1 OK   13.77s
+test-27 r1 OK   17.55s
+test-28 r1 BAD  18.47s
+test-29 r1 OK   18.36s
+test-30 r1 OK   17.99s
+test-31 r1 OK   16.66s
+test-32 r1 OK   17.38s
+test-33 r1 OK   18.33s
+test-34 r1 OK   18.21s
+test-35 r1 OK   19.13s
+test-36 r1 OK   17.01s
+test-37 r1 OK   25.46s
+test-38 r1 OK    24.9s
+test-39 r1 OK   24.32s
+test-40 r1 OK   19.26s
+test-01 r2 OK   12.57s
+test-02 r2 OK   17.53s
+test-03 r2 OK   17.68s
+test-04 r2 OK    17.5s
+test-05 r2 OK   19.42s
+test-06 r2 OK   18.28s
+test-07 r2 OK   33.69s
+test-08 r2 OK   25.21s
+test-09 r2 OK   18.59s
+test-10 r2 OK   19.13s
+test-11 r2 OK   17.88s
+test-12 r2 OK   16.88s
+test-13 r2 OK   11.71s
+test-14 r2 OK   17.93s
+test-15 r2 OK   17.62s
+test-16 r2 OK   18.45s
+test-17 r2 OK   17.69s
+test-18 r2 OK   16.98s
+test-19 r2 OK   17.28s
+test-20 r2 OK   18.04s
+test-21 r2 OK   31.66s
+test-22 r2 OK   32.35s
+test-23 r2 BAD  17.38s
+test-24 r2 OK   17.32s
+test-25 r2 OK   17.11s
+test-26 r2 OK   12.99s
+test-27 r2 OK   18.28s
+test-28 r2 BAD  17.65s
+test-29 r2 OK   18.84s
+test-30 r2 OK   18.24s
+test-31 r2 OK   18.11s
+test-32 r2 OK   18.82s
+test-33 r2 OK   18.83s
+test-34 r2 OK   18.11s
+test-35 r2 OK   18.22s
+test-36 r2 OK   18.91s
+test-37 r2 OK   24.07s
+test-38 r2 OK   18.64s
+test-39 r2 OK   17.36s
+test-40 r2 OK   17.04s
+🏃 View run g3-test-genie-20261214T160914 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/917a3ee3458c472abb2e5e3d0f956400
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+{
+  "run": "g3-test-genie-20261214T160914",
+  "accuracy": 0.9625,
+  "avg_seconds": 19.215875,
+  "avg_calls": 1.0
+}

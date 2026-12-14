@@ -136,3 +136,22 @@ Everything lives in `addendum/governance/`. No Claude.
   (files, lines, commands) and checked on 3 FY questions; cross-agent consistency on
   shared-metric questions. The original rule is restored afterwards; the 6 spaces stay
   (ids in `addendum/governance/spaces.json`).
+
+## Addendum C: metric views (added after lock, approved by Bruce 14 Dec)
+
+Question: does a Genie Agent built on Unity Catalog metric views, generated from the same ICM
+files, match or beat G2? The locked arms are unchanged.
+
+- `genie/metric_view_built/build.py` reads `icm/reference/*.md` with the G2 parsers and creates
+  three metric views in `icm_bench.dev_blanskiy_bench` (`g3_lineitem_metrics`,
+  `g3_orders_metrics`, `g3_customer_metrics`): measures from metrics.md (definition as comment,
+  name synonyms), row-condition metrics as filtered counts, the fiscal-year rule and the segment
+  rules as dimensions, the schema joins as a snowflake join tree, schema columns as dimensions.
+  The generated SQL is kept in `genie/metric_view_built/views/`.
+- Genie space "ICM bench G3 metric views": only the three metric views as data sources, and
+  G2's short instruction with the fiscal-year line pointing at the `fiscal_year` dimension and
+  the closing line naming `MEASURE()`. No tables, no pasted rules.
+- Pages (vocabulary) are not generated: they need an account-level domain and cannot be
+  attached to a Genie space; term definitions sit in the metric view comments instead.
+- Runs: dev 15 x 1 (crash check, no tuning), then test 40 x 2 with `eval/run_genie.py --arm g3`
+  and the same grader.

@@ -20,7 +20,7 @@ from agents.common import ROOT, Env
 from eval.grade import same_result
 from eval.run_arms import EXPERIMENT, load
 
-ARMS = {"g1": "g1_hand_built", "g2": "g2_icm_built"}
+ARMS = {"g1": "g1_hand_built", "g2": "g2_icm_built", "g3": "g3_metric_views"}
 
 
 @mlflow.trace(span_type="AGENT")
