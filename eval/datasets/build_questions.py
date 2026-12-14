@@ -2,6 +2,9 @@
 
 Questions come from templates with different parameters. Dev questions are for tuning.
 Test questions are for results. Run: python eval/datasets/build_questions.py
+
+Note: TPC-H marks lines returned only up to receipt date 1995-06-17. Questions that use the
+"exclude returned lines" rule therefore use fiscal years up to 1996, so the rule really matters.
 """
 
 import json
@@ -183,17 +186,17 @@ DEV = [
 ]
 
 TEST = [
-    t_net_rev(1995), t_net_rev(1997), t_gross_rev_cal(1995), t_gross_rev_cal(1997),
-    t_rev_by_group(1995), t_rev_by_group(1997), t_top_nations(1995, 5), t_top_nations(1997, 3),
-    t_ontime_express(1995), t_ontime_express(1997), t_aov(1995), t_aov(1997),
+    t_net_rev(1995), t_net_rev(1994), t_gross_rev_cal(1995), t_gross_rev_cal(1997),
+    t_rev_by_group(1995), t_rev_by_group(1994), t_top_nations(1995, 5), t_top_nations(1994, 3),
+    t_ontime_express(1995), t_ontime_express(1997), t_aov(1995), t_aov(1994),
     t_margin(1995), t_margin(1996), t_priority_count_nation("BRAZIL"),
-    t_priority_count_nation("JAPAN"), t_priority_rev(1995), t_priority_rev(1997),
+    t_priority_count_nation("JAPAN"), t_priority_rev(1995), t_priority_rev(1994),
     t_ontime_by_mode(1995), t_ontime_by_mode(1997), t_top_suppliers(1995, "EMEA"),
-    t_top_suppliers(1996, "APAC"), t_monthly(1996), t_return_rate(1995), t_return_rate(1997),
-    t_active_orders(), t_top_segment(1995), t_top_segment(1997), t_orders_placed(1995),
+    t_top_suppliers(1996, "APAC"), t_monthly(1996), t_return_rate(1995), t_return_rate(1994),
+    t_active_orders(), t_top_segment(1995), t_top_segment(1994), t_orders_placed(1995),
     t_orders_placed(1997), t_express_vs_std(1995), t_express_vs_std(1996),
     t_return_by_group(1995), t_return_by_group(1996), t_top_brands_margin(1995, 5),
-    t_top_brands_margin(1997, 3), t_ontime_group_cal(1995), t_ontime_group_cal(1996),
+    t_top_brands_margin(1994, 3), t_ontime_group_cal(1995), t_ontime_group_cal(1996),
     t_rev_by_group(1996), t_ontime_by_mode(1996),
 ]
 
