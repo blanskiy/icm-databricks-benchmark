@@ -19,5 +19,5 @@ Business metric definitions for the TPC-H company. Every arm uses this text.
 - **Revenue, margin, late and return metrics are dated by ship date** (`l_shipdate`).
 - **Order count and AOV by period are dated by order date** (`o_orderdate`) only when the question says "orders placed".
 - **"Year" means fiscal year** unless the question says "calendar year".
-- **Fiscal year N runs 1 Feb of N-1 to 31 Jan of N.** FY1995 = 1994-02-01 to 1995-01-31.
-  SQL: `YEAR(ADD_MONTHS(l_shipdate, 11)) = 1995`.
+- **Fiscal year N runs 1 Mar of N-1 to the end of Feb of N.** FY1995 = 1994-03-01 to 1995-02-28.
+  SQL: `YEAR(ADD_MONTHS(l_shipdate, 10)) = 1995`.

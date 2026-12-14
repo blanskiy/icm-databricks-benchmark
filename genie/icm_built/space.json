@@ -55,7 +55,7 @@
   "instructions": {
     "text_instructions": [
       {
-        "id": "4efc120310d75aa6b436f17d6bfaee79",
+        "id": "23a47598cb3e50d39c471183c21d5ddb",
         "content": [
           "- A sale's region is the customer's region, not the supplier's, unless the question says supplier.\n",
           "- Money: round to 2 decimals.\n",
@@ -66,7 +66,7 @@
           "- Never guess a definition. If a term is not in metrics.md or here, say so.\n",
           "- Revenue, margin, late and return metrics are dated by ship date (`l_shipdate`).\n",
           "- Order count and AOV by period are dated by order date (`o_orderdate`) only when the question says \"orders placed\".\n",
-          "- A year is a FISCAL year unless the question says \"calendar year\": filter with YEAR(ADD_MONTHS(lineitem.l_shipdate, 11)) = <year>, not a date range.\n",
+          "- A year is a FISCAL year unless the question says \"calendar year\": filter with YEAR(ADD_MONTHS(lineitem.l_shipdate, 10)) = <year>, not a date range.\n",
           "- When a question names a metric, use the SQL measure with that name or synonym, and the matching filters and expressions; never recompute a metric from raw columns."
         ]
       }
@@ -253,6 +253,17 @@
       ],
       "expressions": [
         {
+          "id": "30a3ad0e2fbe584fae236ba3fae52201",
+          "alias": "fiscal_year",
+          "sql": [
+            "YEAR(ADD_MONTHS(lineitem.l_shipdate, 10))"
+          ],
+          "display_name": "Fiscal year",
+          "instruction": [
+            "Fiscal year N runs 1 Mar of N-1 to the end of Feb of N. 'Year' means fiscal year unless the question says calendar year."
+          ]
+        },
+        {
           "id": "8dbdfa41d5955d65b8b8c84529cd73de",
           "alias": "region_group",
           "sql": [
@@ -272,17 +283,6 @@
           "display_name": "Shipping class",
           "instruction": [
             "express or standard shipping."
-          ]
-        },
-        {
-          "id": "f7d580990f6659078ca2c5cedb6ed046",
-          "alias": "fiscal_year",
-          "sql": [
-            "YEAR(ADD_MONTHS(lineitem.l_shipdate, 11))"
-          ],
-          "display_name": "Fiscal year",
-          "instruction": [
-            "Fiscal year N runs 1 Feb of N-1 to 31 Jan of N. 'Year' means fiscal year unless the question says calendar year."
           ]
         }
       ],

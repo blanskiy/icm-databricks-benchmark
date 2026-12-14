@@ -1,0 +1,55 @@
+{"id": "dev-01", "columns": ["net_revenue"], "rows": [["79011376035.78"]], "row_count": 1, "seconds": 12.32}
+{"id": "dev-02", "columns": ["gross_revenue"], "rows": [["174330242805.99"]], "row_count": 1, "seconds": 1.01}
+{"id": "dev-03", "columns": ["region_group", "net_revenue"], "rows": [["APAC", "15796140594.71"], ["Americas", "15717300825.03"], ["EMEA", "47497934616.04"]], "row_count": 3, "seconds": 3.67}
+{"id": "dev-04", "columns": ["n_name", "net_revenue"], "rows": [["ARGENTINA", "3204255638.25"], ["IRAQ", "3202222134.96"], ["GERMANY", "3201757140.66"], ["INDONESIA", "3196579198.25"], ["FRANCE", "3193058982.17"]], "row_count": 5, "seconds": 2.17}
+{"id": "dev-05", "columns": ["on_time_rate"], "rows": [["0.3839"]], "row_count": 1, "seconds": 1.4}
+{"id": "dev-06", "columns": ["aov"], "rows": [["78498.47"]], "row_count": 1, "seconds": 1.23}
+{"id": "dev-07", "columns": ["gross_margin"], "rows": [["51241512209.13"]], "row_count": 1, "seconds": 2.26}
+{"id": "dev-08", "columns": ["priority_accounts"], "rows": [["5390"]], "row_count": 1, "seconds": 0.6}
+{"id": "dev-09", "columns": ["net_revenue"], "rows": [["14397641197.22"]], "row_count": 1, "seconds": 1.8}
+{"id": "dev-10", "columns": ["s_name", "net_revenue"], "rows": [["Supplier#000025497", "1090132.42"], ["Supplier#000041439", "1076947.81"], ["Supplier#000029956", "995926.84"]], "row_count": 3, "seconds": 2.46}
+{"id": "dev-11", "columns": ["month", "net_revenue"], "rows": [["1992-03", "4350032853.92"], ["1992-04", "5906766322.65"], ["1992-05", "7003618606.63"], ["1992-06", "6788678282.63"], ["1992-07", "6999424021.87"], ["1992-08", "7027969282.66"], ["1992-09", "6757319346.54"], ["1992-10", "7000871504.19"], ["1992-11", "6792074162.96"], ["1992-12", "7006349484.67"], ["1993-01", "7009073727.02"], ["1993-02", "6369198440.04"]], "row_count": 12, "seconds": 1.12}
+{"id": "dev-12", "columns": ["return_rate"], "rows": [["0.4999"]], "row_count": 1, "seconds": 1.01}
+{"id": "dev-13", "columns": ["c_mktsegment", "net_revenue"], "rows": [["FURNITURE", "15935470115.96"]], "row_count": 1, "seconds": 1.74}
+{"id": "dev-14", "columns": ["orders"], "rows": [["1138893"]], "row_count": 1, "seconds": 0.55}
+{"id": "dev-15", "columns": ["shipping", "net_revenue"], "rows": [["express", "22603389258.19"], ["standard", "56407986777.59"]], "row_count": 2, "seconds": 1.06}
+{"id": "test-01", "columns": ["net_revenue"], "rows": [["82707456799.08"]], "row_count": 1, "seconds": 1.04}
+{"id": "test-02", "columns": ["net_revenue"], "rows": [["82762580558.43"]], "row_count": 1, "seconds": 0.94}
+{"id": "test-03", "columns": ["gross_revenue"], "rows": [["173826197827.03"]], "row_count": 1, "seconds": 0.62}
+{"id": "test-04", "columns": ["gross_revenue"], "rows": [["174092129887.56"]], "row_count": 1, "seconds": 0.55}
+{"id": "test-05", "columns": ["region_group", "net_revenue"], "rows": [["APAC", "16570287774.46"], ["Americas", "16485230433.00"], ["EMEA", "49651938591.62"]], "row_count": 3, "seconds": 1.87}
+{"id": "test-06", "columns": ["region_group", "net_revenue"], "rows": [["APAC", "16585629686.14"], ["Americas", "16449790037.74"], ["EMEA", "49727160834.55"]], "row_count": 3, "seconds": 1.77}
+{"id": "test-07", "columns": ["n_name", "net_revenue"], "rows": [["IRAQ", "3364964850.82"], ["GERMANY", "3358644487.35"], ["FRANCE", "3347846994.90"], ["ETHIOPIA", "3346670537.54"], ["IRAN", "3341874354.47"]], "row_count": 5, "seconds": 5.63}
+{"id": "test-08", "columns": ["n_name", "net_revenue"], "rows": [["GERMANY", "3353631807.46"], ["INDONESIA", "3352646996.54"], ["IRAQ", "3351060846.96"]], "row_count": 3, "seconds": 1.7}
+{"id": "test-09", "columns": ["on_time_rate"], "rows": [["0.3669"]], "row_count": 1, "seconds": 1.27}
+{"id": "test-10", "columns": ["on_time_rate"], "rows": [["0.3674"]], "row_count": 1, "seconds": 1.01}
+{"id": "test-11", "columns": ["aov"], "rows": [["76724.70"]], "row_count": 1, "seconds": 1.17}
+{"id": "test-12", "columns": ["aov"], "rows": [["76655.65"]], "row_count": 1, "seconds": 1.12}
+{"id": "test-13", "columns": ["gross_margin"], "rows": [["53646072660.97"]], "row_count": 1, "seconds": 1.42}
+{"id": "test-14", "columns": ["gross_margin"], "rows": [["93577344474.70"]], "row_count": 1, "seconds": 1.3}
+{"id": "test-15", "columns": ["priority_accounts"], "rows": [["5409"]], "row_count": 1, "seconds": 0.63}
+{"id": "test-16", "columns": ["priority_accounts"], "rows": [["5428"]], "row_count": 1, "seconds": 0.53}
+{"id": "test-17", "columns": ["net_revenue"], "rows": [["15096755941.18"]], "row_count": 1, "seconds": 1.48}
+{"id": "test-18", "columns": ["net_revenue"], "rows": [["15086876694.42"]], "row_count": 1, "seconds": 2.63}
+{"id": "test-19", "columns": ["l_shipmode", "on_time_rate"], "rows": [["AIR", "0.3664"], ["FOB", "0.3682"], ["MAIL", "0.3681"], ["RAIL", "0.3677"], ["REG AIR", "0.3674"], ["SHIP", "0.3674"], ["TRUCK", "0.3677"]], "row_count": 7, "seconds": 2.69}
+{"id": "test-20", "columns": ["l_shipmode", "on_time_rate"], "rows": [["AIR", "0.3676"], ["FOB", "0.3684"], ["MAIL", "0.3678"], ["RAIL", "0.3671"], ["REG AIR", "0.3672"], ["SHIP", "0.3687"], ["TRUCK", "0.3677"]], "row_count": 7, "seconds": 0.87}
+{"id": "test-21", "columns": ["s_name", "net_revenue"], "rows": [["Supplier#000022463", "2177283.03"], ["Supplier#000025996", "2156145.77"], ["Supplier#000045445", "2153048.03"]], "row_count": 3, "seconds": 2.37}
+{"id": "test-22", "columns": ["s_name", "net_revenue"], "rows": [["Supplier#000048452", "1427113.40"], ["Supplier#000023868", "1384958.87"], ["Supplier#000022974", "1343072.56"]], "row_count": 3, "seconds": 1.78}
+{"id": "test-23", "columns": ["month", "net_revenue"], "rows": [["1995-03", "7023482228.06"], ["1995-04", "6808315616.87"], ["1995-05", "7684134815.46"], ["1995-06", "12531133333.06"], ["1995-07", "14026205559.66"], ["1995-08", "14005836298.36"], ["1995-09", "13607683599.32"], ["1995-10", "13999017799.45"], ["1995-11", "13513904528.19"], ["1995-12", "13956429222.78"], ["1996-01", "14016741015.31"], ["1996-02", "13100332278.03"]], "row_count": 12, "seconds": 0.93}
+{"id": "test-24", "columns": ["return_rate"], "rows": [["0.5002"]], "row_count": 1, "seconds": 0.86}
+{"id": "test-25", "columns": ["return_rate"], "rows": [["0.5"]], "row_count": 1, "seconds": 0.8}
+{"id": "test-26", "columns": ["active_orders"], "rows": [["3845499"]], "row_count": 1, "seconds": 0.53}
+{"id": "test-27", "columns": ["c_mktsegment", "net_revenue"], "rows": [["BUILDING", "16595916770.16"]], "row_count": 1, "seconds": 1.39}
+{"id": "test-28", "columns": ["c_mktsegment", "net_revenue"], "rows": [["BUILDING", "16648362831.67"]], "row_count": 1, "seconds": 1.37}
+{"id": "test-29", "columns": ["orders"], "rows": [["1136308"]], "row_count": 1, "seconds": 0.58}
+{"id": "test-30", "columns": ["orders"], "rows": [["1137325"]], "row_count": 1, "seconds": 0.64}
+{"id": "test-31", "columns": ["shipping", "net_revenue"], "rows": [["express", "23650249444.87"], ["standard", "59057207354.20"]], "row_count": 2, "seconds": 0.9}
+{"id": "test-32", "columns": ["shipping", "net_revenue"], "rows": [["express", "41264691749.07"], ["standard", "103008524545.47"]], "row_count": 2, "seconds": 0.89}
+{"id": "test-33", "columns": ["region_group", "return_rate"], "rows": [["APAC", "0.4998"], ["Americas", "0.5001"], ["EMEA", "0.5004"]], "row_count": 3, "seconds": 1.44}
+{"id": "test-34", "columns": ["region_group", "return_rate"], "rows": [["APAC", "0.1272"], ["Americas", "0.1279"], ["EMEA", "0.1285"]], "row_count": 3, "seconds": 1.54}
+{"id": "test-35", "columns": ["p_brand", "gross_margin"], "rows": [["Brand#33", "2179971772.76"], ["Brand#12", "2173956777.17"], ["Brand#44", "2172291522.02"], ["Brand#35", "2165189340.44"], ["Brand#23", "2162409816.35"]], "row_count": 5, "seconds": 1.6}
+{"id": "test-36", "columns": ["p_brand", "gross_margin"], "rows": [["Brand#51", "2179821282.48"], ["Brand#12", "2174883680.17"], ["Brand#35", "2174156486.38"]], "row_count": 3, "seconds": 1.27}
+{"id": "test-37", "columns": ["region_group", "on_time_rate"], "rows": [["APAC", "0.3675"], ["Americas", "0.3675"], ["EMEA", "0.3683"]], "row_count": 3, "seconds": 0.56}
+{"id": "test-38", "columns": ["region_group", "on_time_rate"], "rows": [["APAC", "0.3684"], ["Americas", "0.3679"], ["EMEA", "0.3676"]], "row_count": 3, "seconds": 0.6}
+{"id": "test-39", "columns": ["region_group", "net_revenue"], "rows": [["APAC", "28948085130.83"], ["Americas", "28709007880.41"], ["EMEA", "86616123283.30"]], "row_count": 3, "seconds": 1.45}
+{"id": "test-40", "columns": ["l_shipmode", "on_time_rate"], "rows": [["AIR", "0.3673"], ["FOB", "0.3689"], ["MAIL", "0.369"], ["RAIL", "0.3678"], ["REG AIR", "0.3672"], ["SHIP", "0.3678"], ["TRUCK", "0.3685"]], "row_count": 7, "seconds": 0.97}
