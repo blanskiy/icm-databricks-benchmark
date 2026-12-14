@@ -11,6 +11,7 @@ import argparse
 import json
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 
 import mlflow
 
@@ -24,8 +25,9 @@ ARMS = {"mono": mono, "rag": rag, "icm": icm}
 EXPERIMENT = "/Users/blanskiy@gmail.com/[dev blanskiy] icm-benchmark-dev"
 
 
-def load(split, ids):
-    data = ROOT / "eval" / "datasets"
+def load(split, ids, data=None):
+    """data: a folder with questions.jsonl and gold_results.jsonl (default: the locked set)."""
+    data = Path(data) if data else ROOT / "eval" / "datasets"
     qs = [json.loads(x) for x in (data / "questions.jsonl").read_text().splitlines()]
     gold = {g["id"]: g for g in map(json.loads, (data / "gold_results.jsonl").read_text().splitlines())}
     qs = [q for q in qs if q["split"] == split and (not ids or q["id"] in ids)]
@@ -40,16 +42,18 @@ def main():
     ap.add_argument("--repeats", type=int, default=1)
     ap.add_argument("--endpoint", default="dev_blanskiy_icm-claude-sonnet-5-5")
     ap.add_argument("--temperature", type=float, default=None)
+    ap.add_argument("--data", default=None, help="folder with questions.jsonl + gold_results.jsonl")
+    ap.add_argument("--tag", default="", help="extra run-name tag, e.g. h5c1")
     args = ap.parse_args()
 
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(EXPERIMENT)
     mlflow.openai.autolog()
     env = Env(args.endpoint, args.temperature)
-    qs, gold = load(args.split, set(filter(None, args.ids.split(","))))
+    qs, gold = load(args.split, set(filter(None, args.ids.split(","))), args.data)
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
-    run_name = f"{args.arm}-{args.split}-{args.endpoint.split('_')[-1]}-{stamp}"
+    run_name = f"{args.arm}-{args.split}{'-' + args.tag if args.tag else ''}-{args.endpoint.split('_')[-1]}-{stamp}"
     out_path = ROOT / "results" / "raw" / f"{run_name}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = []

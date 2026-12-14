@@ -33,15 +33,17 @@ def run(w, warehouse, sql):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--warehouse", required=True)
+    ap.add_argument("--questions", default=str(HERE / "questions.jsonl"))
+    ap.add_argument("--out", default=str(HERE / "gold_results.jsonl"))
     args = ap.parse_args()
     w = WorkspaceClient()
-    qs = [json.loads(line) for line in (HERE / "questions.jsonl").read_text().splitlines()]
+    qs = [json.loads(line) for line in Path(args.questions).read_text().splitlines()]
     out = []
     for q in qs:
         res = run(w, args.warehouse, q["gold_sql"])
         out.append({"id": q["id"], **res})
         print(q["id"], res.get("row_count"), res.get("seconds"), res.get("error", ""))
-    (HERE / "gold_results.jsonl").write_text(
+    Path(args.out).write_text(
         "\n".join(json.dumps(o) for o in out) + "\n", encoding="utf-8")
 
 

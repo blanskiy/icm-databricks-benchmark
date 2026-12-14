@@ -51,6 +51,8 @@ def main():
     ap.add_argument("--split", default="dev")
     ap.add_argument("--ids", default="")
     ap.add_argument("--repeats", type=int, default=1)
+    ap.add_argument("--data", default=None, help="folder with questions.jsonl + gold_results.jsonl")
+    ap.add_argument("--tag", default="", help="extra run-name tag, e.g. h5c1")
     args = ap.parse_args()
 
     spaces = json.loads((ROOT / "genie" / "spaces.json").read_text())
@@ -58,10 +60,10 @@ def main():
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(EXPERIMENT)
     env = Env(endpoint=None)  # only its warehouse client is used
-    qs, gold = load(args.split, set(filter(None, args.ids.split(","))))
+    qs, gold = load(args.split, set(filter(None, args.ids.split(","))), args.data)
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
-    run_name = f"{args.arm}-{args.split}-genie-{stamp}"
+    run_name = f"{args.arm}-{args.split}{'-' + args.tag if args.tag else ''}-genie-{stamp}"
     out_path = ROOT / "results" / "raw" / f"{run_name}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = []

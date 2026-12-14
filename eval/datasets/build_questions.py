@@ -7,6 +7,7 @@ Note: TPC-H marks lines returned only up to receipt date 1995-06-17. Questions t
 "exclude returned lines" rule therefore use fiscal years up to 1996, so the rule really matters.
 """
 
+import argparse
 import json
 from pathlib import Path
 
@@ -178,14 +179,16 @@ def t_ontime_group_cal(y):
             ["on_time_rate", "region_group", "calendar_year", "customer_region"])
 
 
-DEV = [
+def dev_items():
+    return [
     t_net_rev(1993), t_gross_rev_cal(1993), t_rev_by_group(1993), t_top_nations(1993, 5),
     t_ontime_express(1993), t_aov(1993), t_margin(1993), t_priority_count_nation("GERMANY"),
     t_priority_rev(1993), t_top_suppliers(1993, "Americas"), t_monthly(1993), t_return_rate(1993),
     t_top_segment(1993), t_orders_placed(1993), t_express_vs_std(1993),
 ]
 
-TEST = [
+def test_items():
+    return [
     t_net_rev(1995), t_net_rev(1994), t_gross_rev_cal(1995), t_gross_rev_cal(1997),
     t_rev_by_group(1995), t_rev_by_group(1994), t_top_nations(1995, 5), t_top_nations(1994, 3),
     t_ontime_express(1995), t_ontime_express(1997), t_aov(1995), t_aov(1994),
@@ -202,9 +205,20 @@ TEST = [
 
 
 def main():
-    out = Path(__file__).with_name("questions.jsonl")
+    """Defaults reproduce the locked question set. H5 change tests override the two rules:
+    --fy-offset 10 (fiscal year starts 1 Mar), --priority-min 7500, --out <other file>."""
+    global FY, PRIORITY
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fy-offset", type=int, default=11)
+    ap.add_argument("--priority-min", type=int, default=5000)
+    ap.add_argument("--out", default=str(Path(__file__).with_name("questions.jsonl")))
+    a = ap.parse_args()
+    FY = f"YEAR(ADD_MONTHS(l.l_shipdate, {a.fy_offset}))"
+    PRIORITY = f"c.c_acctbal > {a.priority_min} AND c.c_mktsegment IN ('BUILDING', 'MACHINERY')"
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
     rows = []
-    for split, items in (("dev", DEV), ("test", TEST)):
+    for split, items in (("dev", dev_items()), ("test", test_items())):
         for i, (q, sql, rules) in enumerate(items, 1):
             rows.append({"id": f"{split}-{i:02d}", "split": split, "question": q,
                          "gold_sql": sql, "rules": rules})
