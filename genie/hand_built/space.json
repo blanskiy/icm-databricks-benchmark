@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "data_sources": {
+    "tables": [
+      {
+        "identifier": "samples.tpch.customer"
+      },
+      {
+        "identifier": "samples.tpch.lineitem"
+      },
+      {
+        "identifier": "samples.tpch.nation"
+      },
+      {
+        "identifier": "samples.tpch.orders"
+      },
+      {
+        "identifier": "samples.tpch.part"
+      },
+      {
+        "identifier": "samples.tpch.partsupp"
+      },
+      {
+        "identifier": "samples.tpch.region"
+      },
+      {
+        "identifier": "samples.tpch.supplier"
+      }
+    ]
+  },
+  "instructions": {
+    "text_instructions": [
+      {
+        "id": "b68ef0ffe7d85ab6b354661cb8300550",
+        "content": [
+          "# Metrics\n",
+          "\n",
+          "Business metric definitions for the TPC-H company. Every arm uses this text.\n",
+          "\n",
+          "| Metric | Definition | SQL |\n",
+          "| --- | --- | --- |\n",
+          "| Net revenue | Money kept after discount, returned lines excluded | `SUM(l_extendedprice * (1 - l_discount))` where `l_returnflag <> 'R'` |\n",
+          "| Gross revenue | List price before discount, returned lines included | `SUM(l_extendedprice)` |\n",
+          "| Gross margin | Net revenue minus supply cost of what was sold | net revenue \u2212 `SUM(ps_supplycost * l_quantity)`, join `partsupp` on part and supplier |\n",
+          "| Order count | Distinct orders | `COUNT(DISTINCT o_orderkey)` |\n",
+          "| Active orders | Orders not yet fully shipped | `o_orderstatus IN ('O', 'P')` |\n",
+          "| Average order value (AOV) | Net revenue per order | net revenue / `COUNT(DISTINCT l_orderkey)` over the same lines |\n",
+          "| Late line | Line received after the date promised | `l_receiptdate > l_commitdate` |\n",
+          "| On-time rate | Share of lines not late | `1 - late lines / all lines`, as a fraction 0-1 |\n",
+          "| Return rate | Share of lines returned | `COUNT_IF(l_returnflag = 'R') / COUNT(*)` |\n",
+          "\n",
+          "## Time\n",
+          "\n",
+          "- **Revenue, margin, late and return metrics are dated by ship date** (`l_shipdate`).\n",
+          "- **Order count and AOV by period are dated by order date** (`o_orderdate`) only when the question says \"orders placed\".\n",
+          "- **\"Year\" means fiscal year** unless the question says \"calendar year\".\n",
+          "- **Fiscal year N runs 1 Feb of N-1 to 31 Jan of N.** FY1995 = 1994-02-01 to 1995-01-31.\n",
+          "  SQL: `YEAR(ADD_MONTHS(l_shipdate, 11)) = 1995`.\n",
+          "\n",
+          "# Rules\n",
+          "\n",
+          "Rules every answer must follow. Every arm uses this text.\n",
+          "\n",
+          "## Segments\n",
+          "- **Region groups:** Americas = `AMERICA`. EMEA = `EUROPE`, `MIDDLE EAST`, `AFRICA`. APAC = `ASIA`.\n",
+          "- **Priority accounts:** customers with `c_acctbal > 5000` in segment `BUILDING` or `MACHINERY`.\n",
+          "- **Express shipping:** `l_shipmode IN ('AIR', 'REG AIR')`. Everything else is standard.\n",
+          "- A sale's region is the **customer's** region, not the supplier's, unless the question says supplier.\n",
+          "\n",
+          "## Output\n",
+          "- Money: round to 2 decimals.\n",
+          "- Rates: fraction 0-1, rounded to 4 decimals.\n",
+          "- Top-N: order by the metric descending, break ties by the key ascending (for example `n_nationkey`).\n",
+          "- Return only the columns the question asks for, in the order asked.\n",
+          "\n",
+          "## Safety\n",
+          "- Read-only. Only `SELECT` on `samples.tpch`.\n",
+          "- Never guess a definition. If a term is not in metrics.md or here, say so.\n"
+        ]
+      }
+    ]
+  }
+}

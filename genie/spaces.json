@@ -1,0 +1,12 @@
+{
+  "g1_hand_built": {
+    "title": "ICM bench G1 hand-built",
+    "space_id": "01f1f7571d5b151aa636f45276b390c3",
+    "warehouse_id": "b440b935db0296bf"
+  },
+  "g2_icm_built": {
+    "title": "ICM bench G2 ICM-built",
+    "space_id": "01f1f75721ec1d02a780ad2fa049cece",
+    "warehouse_id": "b440b935db0296bf"
+  }
+}
