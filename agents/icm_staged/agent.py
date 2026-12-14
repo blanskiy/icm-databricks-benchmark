@@ -8,7 +8,7 @@ import json
 
 import mlflow
 
-from agents.common import FINAL_FORMAT, ROOT, Usage, parse_final, ref, tool_loop
+from agents.common import FINAL_FORMAT, ROOT, Usage, parse_final, ref, text_of, tool_loop
 
 ICM = ROOT / "icm"
 
@@ -28,7 +28,7 @@ def plan(env, question, usage):
               + "\n\nWrite plan.md as short plain text: metric, tables, filters, grain, assumptions.")
     msg = env.chat([{"role": "system", "content": system},
                     {"role": "user", "content": question}], usage)
-    return msg.content or ""
+    return text_of(msg.content)
 
 
 @mlflow.trace(span_type="AGENT")
@@ -53,7 +53,8 @@ def review(env, question, built, usage):
     user = (f"Question: {question}\n\n# 02_build/output/query.sql\n{built.get('sql')}\n\n"
             f"# 02_build/output/result.json\n{json.dumps(result)[:3000]}")
     text = env.chat([{"role": "system", "content": system},
-                     {"role": "user", "content": user}], usage).content or ""
+                     {"role": "user", "content": user}], usage).content
+    text = text_of(text)
     try:
         start, end = text.index("{"), text.rindex("}") + 1
         return json.loads(text[start:end])

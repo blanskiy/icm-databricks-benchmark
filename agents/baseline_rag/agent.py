@@ -14,6 +14,7 @@ from agents.common import FINAL_FORMAT, Usage, parse_final, ref, tool_loop
 
 EMBED_ENDPOINT = "databricks-gte-large-en"
 TOP_K = 5
+EMBED_BATCH = 8  # the pay-per-token endpoint answers 429 for a batch of 17 inputs
 
 
 def chunks():
@@ -46,8 +47,11 @@ class Index:
         self.vecs = self._embed(self.chunks)
 
     def _embed(self, texts):
-        resp = self.env.client.embeddings.create(model=EMBED_ENDPOINT, input=texts)
-        return [d.embedding for d in resp.data]
+        vecs = []
+        for i in range(0, len(texts), EMBED_BATCH):
+            resp = self.env.client.embeddings.create(model=EMBED_ENDPOINT, input=texts[i:i + EMBED_BATCH])
+            vecs += [d.embedding for d in resp.data]
+        return vecs
 
     @mlflow.trace(span_type="RETRIEVER")
     def search(self, question, k=TOP_K):

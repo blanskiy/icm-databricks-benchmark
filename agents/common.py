@@ -40,6 +40,15 @@ SQL_TOOL = {
 }
 
 
+def text_of(content):
+    """Message content as plain text. Claude can return a list of blocks
+    (reasoning + text) instead of a string; keep only the text blocks."""
+    if isinstance(content, list):
+        return "".join(b.get("text", "") for b in content
+                       if isinstance(b, dict) and b.get("type") == "text")
+    return content or ""
+
+
 def ref(name):
     return (REF / name).read_text(encoding="utf-8")
 
@@ -100,7 +109,7 @@ def tool_loop(env, messages, usage):
     for _ in range(MAX_STEPS):
         msg = env.chat(messages, usage, tools=[SQL_TOOL])
         if not msg.tool_calls:
-            return msg.content or ""
+            return text_of(msg.content)
         messages.append({"role": "assistant", "content": msg.content or "",
                          "tool_calls": [tc.model_dump() for tc in msg.tool_calls]})
         for tc in msg.tool_calls:
@@ -114,7 +123,7 @@ def tool_loop(env, messages, usage):
                              "content": json.dumps(result)[:6000]})
     usage.notes.append("max_steps")
     messages.append({"role": "user", "content": "Stop using tools now. " + FINAL_FORMAT})
-    return env.chat(messages, usage).content or ""
+    return text_of(env.chat(messages, usage).content)
 
 
 def parse_final(text):
