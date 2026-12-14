@@ -13,7 +13,7 @@ import mlflow
 from agents.common import FINAL_FORMAT, Usage, parse_final, ref, tool_loop
 
 EMBED_ENDPOINT = "databricks-gte-large-en"
-TOP_K = 5
+TOP_K = 8  # round 1: was 5; dev misses lacked the net-revenue and fiscal-year chunks
 EMBED_BATCH = 8  # the pay-per-token endpoint answers 429 for a batch of 17 inputs
 
 

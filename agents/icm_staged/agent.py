@@ -41,7 +41,15 @@ def build(env, question, plan_md, usage, feedback=None):
     if feedback:
         user += f"\n\n# Review feedback (fix this)\n{feedback}"
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    return parse_final(tool_loop(env, messages, usage))
+    text = tool_loop(env, messages, usage)
+    final = parse_final(text)
+    if not final.get("sql"):
+        # Contract: build always ends with the final JSON. Ask once more if it didn't.
+        usage.notes.append("json_retry")
+        messages += [{"role": "assistant", "content": text or "(no reply)"},
+                     {"role": "user", "content": "Reply now with " + FINAL_FORMAT}]
+        final = parse_final(text_of(env.chat(messages, usage).content))
+    return final
 
 
 @mlflow.trace(span_type="AGENT")
@@ -49,6 +57,7 @@ def review(env, question, built, usage):
     result = env.run_sql(built["sql"], max_rows=10) if built.get("sql") else {"error": "no SQL"}
     system = ("You are running stage 03_review only.\n\n" + contract("03_review")
               + "\n\n# reference/rules.md\n" + ref("rules.md")
+              + "\n\n# reference/metrics.md\n" + ref("metrics.md")
               + '\n\nReply with ONLY JSON: {"verdict": "PASS"} or {"verdict": "FIX", "reason": "..."}')
     user = (f"Question: {question}\n\n# 02_build/output/query.sql\n{built.get('sql')}\n\n"
             f"# 02_build/output/result.json\n{json.dumps(result)[:3000]}")

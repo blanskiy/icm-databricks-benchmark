@@ -189,6 +189,14 @@ def parse_time(md: str):
                                                 "'Year' means fiscal year unless the question says calendar year."]})
         elif line.startswith("- ") and "Fiscal year N runs" not in line:
             lines.append(line[2:].replace("**", ""))
+    # Round 1: G2 once filtered "1993" as a calendar date range. Tie the
+    # "year means fiscal year" rule to the generated expression, loudly.
+    if expressions:
+        fy = expressions[0]["sql"][0]
+        lines = [(f'IMPORTANT: every year in a question is a FISCAL year unless it says "calendar year". '
+                  f"Filter it with the Fiscal year expression: {fy} = <year>. "
+                  f"Never use a calendar date range such as l_shipdate >= 'YYYY-01-01' for it.")
+                 if "means fiscal year" in ln else ln for ln in lines]
     return expressions, lines
 
 

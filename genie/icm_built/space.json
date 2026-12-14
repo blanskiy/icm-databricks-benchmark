@@ -55,7 +55,7 @@
   "instructions": {
     "text_instructions": [
       {
-        "id": "d3b6367e9355519fad28bbe54395cdf8",
+        "id": "58778981fac35aa08b93ea4f1d24f66e",
         "content": [
           "- A sale's region is the customer's region, not the supplier's, unless the question says supplier.\n",
           "- Money: round to 2 decimals.\n",
@@ -66,7 +66,7 @@
           "- Never guess a definition. If a term is not in metrics.md or here, say so.\n",
           "- Revenue, margin, late and return metrics are dated by ship date (`l_shipdate`).\n",
           "- Order count and AOV by period are dated by order date (`o_orderdate`) only when the question says \"orders placed\".\n",
-          "- \"Year\" means fiscal year unless the question says \"calendar year\".\n",
+          "- IMPORTANT: every year in a question is a FISCAL year unless it says \"calendar year\". Filter it with the Fiscal year expression: YEAR(ADD_MONTHS(lineitem.l_shipdate, 11)) = <year>. Never use a calendar date range such as l_shipdate >= 'YYYY-01-01' for it.\n",
           "- Use the SQL measures, filters and expressions of this space for every metric, segment and fiscal year; don't re-derive them."
         ]
       }
