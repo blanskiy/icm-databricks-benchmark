@@ -12,7 +12,14 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from common import create_or_update, export_space, newid, read_ref, record_space, table_sources  # noqa: E402
+from common import (  # noqa: E402
+    create_or_update,
+    export_space,
+    newid,
+    read_ref,
+    record_space,
+    table_sources,
+)
 
 TITLE = "ICM bench G1 hand-built"
 DESCRIPTION = "ICM benchmark arm G1: TPC-H tables with the metric, rule and schema files pasted as one instruction block."

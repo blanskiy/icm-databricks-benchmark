@@ -26,7 +26,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from common import (  # noqa: E402
-    create_or_update, export_space, newid, read_ref, record_space, sort_ids, table_sources)
+    create_or_update,
+    export_space,
+    newid,
+    read_ref,
+    record_space,
+    sort_ids,
+    table_sources,
+)
 
 TITLE = "ICM bench G2 ICM-built"
 DESCRIPTION = ("ICM benchmark arm G2: TPC-H tables with metrics, segments and joins "

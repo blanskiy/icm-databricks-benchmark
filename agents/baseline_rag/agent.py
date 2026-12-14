@@ -1,0 +1,75 @@
+"""Arm B, RAG: one agent, rule chunks retrieved by embedding similarity per question.
+
+Chunks: each section of the reference files, and each row of the metrics table with its header.
+Embeddings come from a Databricks embedding endpoint; the index is built in memory once per run
+(a Vector Search endpoint would add a fixed hourly cost for 30-odd chunks).
+"""
+
+import math
+import re
+
+import mlflow
+
+from agents.common import FINAL_FORMAT, Usage, parse_final, ref, tool_loop
+
+EMBED_ENDPOINT = "databricks-gte-large-en"
+TOP_K = 5
+
+
+def chunks():
+    out = []
+    for name in ("metrics.md", "rules.md", "schema.md"):
+        text = ref(name)
+        for sec in re.split(r"\n(?=## )", text):
+            lines = sec.strip().splitlines()
+            table = [ln for ln in lines if ln.startswith("|")]
+            if name == "metrics.md" and len(table) > 2:
+                head = "\n".join(table[:2])
+                out += [f"{head}\n{row}" for row in table[2:]]
+                rest = "\n".join(ln for ln in lines if not ln.startswith("|")).strip()
+                if rest:
+                    out.append(rest)
+            else:
+                out.append(sec.strip())
+    return [c for c in out if c]
+
+
+def _cos(a, b):
+    dot = sum(x * y for x, y in zip(a, b))
+    return dot / (math.sqrt(sum(x * x for x in a)) * math.sqrt(sum(y * y for y in b)) or 1)
+
+
+class Index:
+    def __init__(self, env):
+        self.env = env
+        self.chunks = chunks()
+        self.vecs = self._embed(self.chunks)
+
+    def _embed(self, texts):
+        resp = self.env.client.embeddings.create(model=EMBED_ENDPOINT, input=texts)
+        return [d.embedding for d in resp.data]
+
+    @mlflow.trace(span_type="RETRIEVER")
+    def search(self, question, k=TOP_K):
+        q = self._embed([question])[0]
+        ranked = sorted(zip(self.chunks, self.vecs), key=lambda cv: -_cos(q, cv[1]))
+        return [c for c, _ in ranked[:k]]
+
+
+_INDEX = {}
+
+
+@mlflow.trace(name="arm_b_rag")
+def answer(env, question):
+    if env.endpoint not in _INDEX:
+        _INDEX[env.endpoint] = Index(env)
+    context = "\n\n---\n\n".join(_INDEX[env.endpoint].search(question))
+    system = (
+        "You are a data analyst. Answer business questions about the TPC-H data in samples.tpch "
+        "with one correct SQL query. Use the run_sql tool to check your query.\n\n"
+        "Relevant business definitions and rules:\n\n" + context + "\n\n" + FINAL_FORMAT
+    )
+    usage = Usage()
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": question}]
+    final = parse_final(tool_loop(env, messages, usage))
+    return final, usage
