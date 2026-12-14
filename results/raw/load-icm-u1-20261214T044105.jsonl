@@ -1,0 +1,8 @@
+{"user": 0, "id": "test-29", "start": 1.29, "end": 13.41, "seconds": 11.62, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 7696, "completion_tokens": 889}
+{"user": 0, "id": "test-28", "start": 13.41, "end": 31.84, "seconds": 17.96, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 8568, "completion_tokens": 2229}
+{"user": 0, "id": "test-27", "start": 31.84, "end": 46.73, "seconds": 14.44, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 8327, "completion_tokens": 1824}
+{"user": 0, "id": "test-40", "start": 46.73, "end": 61.93, "seconds": 14.76, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 8235, "completion_tokens": 1977}
+{"user": 0, "id": "test-24", "start": 61.93, "end": 77.43, "seconds": 15.08, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 7756, "completion_tokens": 1763}
+{"user": 0, "id": "test-39", "start": 77.43, "end": 94.91, "seconds": 16.99, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 8474, "completion_tokens": 2237}
+{"user": 0, "id": "test-23", "start": 94.91, "end": 119.19, "seconds": 23.86, "correct": true, "error": null, "is_429": false, "calls": 6, "prompt_tokens": 13965, "completion_tokens": 3105}
+{"user": 0, "id": "test-15", "start": 119.19, "end": 135.37, "seconds": 15.71, "correct": true, "error": null, "is_429": false, "calls": 4, "prompt_tokens": 7860, "completion_tokens": 1838}
