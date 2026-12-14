@@ -55,3 +55,42 @@ expression and forbids calendar date ranges for a year. Still generated from
 metrics.md: the expression text comes from its Time section.
 
 ### G1: no change
+
+### Round 1 result, dev, 1 repeat
+
+| Arm | Dev accuracy |
+| --- | --- |
+| mono | 15/15 |
+| rag | 12/15 |
+| icm | 15/15 |
+| G1 | 15/15 |
+| G2 | 14/15 |
+
+rag still missed the returned-lines rule (dev-06, dev-07, dev-10). G2 dev-06 averaged
+`orders.o_totalprice` instead of using its AOV measure.
+
+## Round 2 (last round; mono, icm and G1 frozen after round 1)
+
+### rag: hybrid retrieval (agents/baseline_rag/agent.py)
+Keeps the top 8 chunks by embedding, and always adds every chunk whose name appears in
+the question. A chunk's names are its metric name (first cell of a metrics row, with
+any "(abbreviation)" also a name) or its rule headings (`## heading` and `**Label:**`
+rule labels). Question and names get the same normalization (lower case, words only,
+crude singular). One generic hop on top of what was asked for: a matched metric row
+whose own text names another metric pulls that row in too, because gross margin and
+AOV are defined from net revenue and the misses were exactly those. No fixed sections.
+
+### G2: measures easier to pick (genie/icm_built/build.py)
+Each measure keeps its metrics.md name as display name and now gets synonyms from that
+name ("Average order value (AOV)" -> "average order value", "aov"). The closing
+instruction now says a named metric must use the measure with that name or synonym and
+never be recomputed from raw columns. The fiscal-year line is shortened to one clause.
+
+### Round 2 result, dev, 1 repeat
+
+| Arm | Dev accuracy |
+| --- | --- |
+| rag | 15/15 |
+| G2 | 15/15 |
+
+All five arms are now frozen (tag `protocol-locked`).

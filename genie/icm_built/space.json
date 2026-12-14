@@ -55,7 +55,7 @@
   "instructions": {
     "text_instructions": [
       {
-        "id": "58778981fac35aa08b93ea4f1d24f66e",
+        "id": "4efc120310d75aa6b436f17d6bfaee79",
         "content": [
           "- A sale's region is the customer's region, not the supplier's, unless the question says supplier.\n",
           "- Money: round to 2 decimals.\n",
@@ -66,8 +66,8 @@
           "- Never guess a definition. If a term is not in metrics.md or here, say so.\n",
           "- Revenue, margin, late and return metrics are dated by ship date (`l_shipdate`).\n",
           "- Order count and AOV by period are dated by order date (`o_orderdate`) only when the question says \"orders placed\".\n",
-          "- IMPORTANT: every year in a question is a FISCAL year unless it says \"calendar year\". Filter it with the Fiscal year expression: YEAR(ADD_MONTHS(lineitem.l_shipdate, 11)) = <year>. Never use a calendar date range such as l_shipdate >= 'YYYY-01-01' for it.\n",
-          "- Use the SQL measures, filters and expressions of this space for every metric, segment and fiscal year; don't re-derive them."
+          "- A year is a FISCAL year unless the question says \"calendar year\": filter with YEAR(ADD_MONTHS(lineitem.l_shipdate, 11)) = <year>, not a date range.\n",
+          "- When a question names a metric, use the SQL measure with that name or synonym, and the matching filters and expressions; never recompute a metric from raw columns."
         ]
       }
     ],
@@ -288,62 +288,7 @@
       ],
       "measures": [
         {
-          "id": "31054779fbd258c48207fca6152d68c0",
-          "alias": "net_revenue",
-          "sql": [
-            "SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)"
-          ],
-          "display_name": "Net revenue",
-          "instruction": [
-            "Money kept after discount, returned lines excluded"
-          ]
-        },
-        {
-          "id": "7124f6d994b758e48c15a446a394930b",
-          "alias": "return_rate",
-          "sql": [
-            "COUNT_IF(lineitem.l_returnflag = 'R') / COUNT(*)"
-          ],
-          "display_name": "Return rate",
-          "instruction": [
-            "Share of lines returned"
-          ]
-        },
-        {
-          "id": "90096ab88c97562d860cc3121eb1e0f0",
-          "alias": "gross_revenue",
-          "sql": [
-            "SUM(lineitem.l_extendedprice)"
-          ],
-          "display_name": "Gross revenue",
-          "instruction": [
-            "List price before discount, returned lines included"
-          ]
-        },
-        {
-          "id": "b8d495461bd85f75abd06cbe80f02257",
-          "alias": "order_count",
-          "sql": [
-            "COUNT(DISTINCT orders.o_orderkey)"
-          ],
-          "display_name": "Order count",
-          "instruction": [
-            "Distinct orders"
-          ]
-        },
-        {
-          "id": "b915c643953f566cb900b42f0b2b339c",
-          "alias": "gross_margin",
-          "sql": [
-            "(SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)) - SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN partsupp.ps_supplycost * lineitem.l_quantity END)"
-          ],
-          "display_name": "Gross margin",
-          "instruction": [
-            "Net revenue minus supply cost of what was sold"
-          ]
-        },
-        {
-          "id": "d0573cf2a1df5f6a93296e7e4c505548",
+          "id": "0c80e5fb1ed55cd3bebe63a5bd71f91b",
           "alias": "average_order_value_aov",
           "sql": [
             "(SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)) / COUNT(DISTINCT CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_orderkey END)"
@@ -351,10 +296,29 @@
           "display_name": "Average order value (AOV)",
           "instruction": [
             "Net revenue per order"
+          ],
+          "synonyms": [
+            "aov",
+            "average order value",
+            "average order value (aov)"
           ]
         },
         {
-          "id": "d0b0f00101015b47be205c92b8fc3f48",
+          "id": "2e58d361d0715cd9a59f12312b51b888",
+          "alias": "net_revenue",
+          "sql": [
+            "SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)"
+          ],
+          "display_name": "Net revenue",
+          "instruction": [
+            "Money kept after discount, returned lines excluded"
+          ],
+          "synonyms": [
+            "net revenue"
+          ]
+        },
+        {
+          "id": "455a2530ab6952d692e2a51a9312d0f9",
           "alias": "on_time_rate",
           "sql": [
             "1 - COUNT_IF(lineitem.l_receiptdate > lineitem.l_commitdate) / COUNT(*)"
@@ -362,6 +326,65 @@
           "display_name": "On-time rate",
           "instruction": [
             "Share of lines not late"
+          ],
+          "synonyms": [
+            "on-time rate"
+          ]
+        },
+        {
+          "id": "9e147e1b1e8153cdb19e4169c37a3d31",
+          "alias": "return_rate",
+          "sql": [
+            "COUNT_IF(lineitem.l_returnflag = 'R') / COUNT(*)"
+          ],
+          "display_name": "Return rate",
+          "instruction": [
+            "Share of lines returned"
+          ],
+          "synonyms": [
+            "return rate"
+          ]
+        },
+        {
+          "id": "c23c4d6bc4fe5681956ab91091caaeeb",
+          "alias": "gross_revenue",
+          "sql": [
+            "SUM(lineitem.l_extendedprice)"
+          ],
+          "display_name": "Gross revenue",
+          "instruction": [
+            "List price before discount, returned lines included"
+          ],
+          "synonyms": [
+            "gross revenue"
+          ]
+        },
+        {
+          "id": "cf50c4fabb2359ceb53096ded019d5c0",
+          "alias": "order_count",
+          "sql": [
+            "COUNT(DISTINCT orders.o_orderkey)"
+          ],
+          "display_name": "Order count",
+          "instruction": [
+            "Distinct orders"
+          ],
+          "synonyms": [
+            "order count"
+          ]
+        },
+        {
+          "id": "fd609b2d3a785e5a99e931efbe01fdc0",
+          "alias": "gross_margin",
+          "sql": [
+            "(SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN lineitem.l_extendedprice * (1 - lineitem.l_discount) END)) - SUM(CASE WHEN lineitem.l_returnflag <> 'R' THEN partsupp.ps_supplycost * lineitem.l_quantity END)"
+          ],
+          "display_name": "Gross margin",
+          "instruction": [
+            "Net revenue minus supply cost of what was sold"
+          ],
+          "synonyms": [
+            "gross margin"
           ]
         }
       ]

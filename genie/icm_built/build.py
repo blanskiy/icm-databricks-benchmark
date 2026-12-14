@@ -150,9 +150,18 @@ def translate_metrics(rows):
             fallbacks.append((name, definition, sql_text))
             continue
         measures.append({"id": newid(), "alias": slug(name), "display_name": name,
+                         "synonyms": metric_synonyms(name),
                          "sql": [expr], "instruction": [definition]})
         known[name.lower()] = ("measure", expr, cond)
     return measures, filters, fallbacks
+
+
+def metric_synonyms(name: str) -> list[str]:
+    """Round 2: the words a question uses for a metric, from its metrics.md name.
+    'Average order value (AOV)' -> ['average order value', 'aov', 'average order value (aov)']."""
+    base = re.sub(r"\s*\(.*?\)", "", name).strip()
+    out = [base.lower()] + [a.lower() for a in re.findall(r"\((.*?)\)", name)] + [name.lower()]
+    return sorted(set(out))
 
 
 def wrap_aggs_except(sql: str, cond: str) -> str:
@@ -193,9 +202,8 @@ def parse_time(md: str):
     # "year means fiscal year" rule to the generated expression, loudly.
     if expressions:
         fy = expressions[0]["sql"][0]
-        lines = [(f'IMPORTANT: every year in a question is a FISCAL year unless it says "calendar year". '
-                  f"Filter it with the Fiscal year expression: {fy} = <year>. "
-                  f"Never use a calendar date range such as l_shipdate >= 'YYYY-01-01' for it.")
+        lines = [(f'A year is a FISCAL year unless the question says "calendar year": '
+                  f"filter with {fy} = <year>, not a date range.")
                  if "means fiscal year" in ln else ln for ln in lines]
     return expressions, lines
 
@@ -284,8 +292,8 @@ def build():
     # Pieces with no structured Genie place go to the instruction, verbatim.
     for name, definition, sql_text in fallbacks:
         lines.append(f"{name}: {definition}. SQL: {sql_text.replace('`', '')}")
-    lines.append("Use the SQL measures, filters and expressions of this space for every metric, "
-                 "segment and fiscal year; don't re-derive them.")
+    lines.append("When a question names a metric, use the SQL measure with that name or synonym, "
+                 "and the matching filters and expressions; never recompute a metric from raw columns.")
 
     space = {
         "version": 2,

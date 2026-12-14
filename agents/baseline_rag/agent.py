@@ -35,6 +35,28 @@ def chunks():
     return [c for c in out if c]
 
 
+def _norm(text):
+    """Lower case, words only, crude singular: 'Priority accounts' -> 'priority account'."""
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+                    for w in words)
+
+
+def _is_metric_row(chunk):
+    return chunk.startswith("| Metric |")
+
+
+def _names(chunk):
+    """Names a question can use for this chunk."""
+    names = []
+    if _is_metric_row(chunk):
+        cell = chunk.splitlines()[2].strip("|").split("|")[0].strip()
+        names += [cell, re.sub(r"\(.*?\)", "", cell)] + re.findall(r"\((.*?)\)", cell)
+    names += re.findall(r"^#+ (.+)$", chunk, re.M)
+    names += re.findall(r"\*\*([^*]{1,40}):\*\*", chunk)
+    return {n for n in (_norm(x) for x in names) if n}
+
+
 def _cos(a, b):
     dot = sum(x * y for x, y in zip(a, b))
     return dot / (math.sqrt(sum(x * x for x in a)) * math.sqrt(sum(y * y for y in b)) or 1)
@@ -55,9 +77,26 @@ class Index:
 
     @mlflow.trace(span_type="RETRIEVER")
     def search(self, question, k=TOP_K):
+        """Hybrid: top-k by embedding, plus every chunk whose name appears in the question.
+
+        A chunk's names are its metric name (first cell of a metrics row) or its rule
+        headings (## heading, **Label:** rule labels). One hop: a metric row whose own
+        text names another metric pulls that metric's row in too (gross margin and AOV
+        are defined from net revenue). Same normalization on both sides.
+        """
         q = self._embed([question])[0]
         ranked = sorted(zip(self.chunks, self.vecs), key=lambda cv: -_cos(q, cv[1]))
-        return [c for c, _ in ranked[:k]]
+        picked = [c for c, _ in ranked[:k]]
+        qn = f" {_norm(question)} "
+        named = [c for c in self.chunks if any(f" {n} " in qn for n in _names(c))]
+        for c in list(named):
+            body = f" {_norm(c)} "
+            named += [m for m in self.chunks if _is_metric_row(m) and m is not c
+                      and any(f" {n} " in body for n in _names(m))]
+        for c in named:
+            if c not in picked:
+                picked.append(c)
+        return picked
 
 
 _INDEX = {}
