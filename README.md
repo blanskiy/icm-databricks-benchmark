@@ -3,7 +3,13 @@
 Does ICM make AI agents on Azure Databricks better, cheaper or faster?
 This repo tests it. The result may prove ICM or question it. Both get published.
 
-> **Status:** setup. No results yet. Protocol is in [docs/protocol.md](docs/protocol.md).
+> **Status:** complete. Results are in [results/](results/), starting with [results/test_summary.md](results/test_summary.md). Protocol: [docs/protocol.md](docs/protocol.md).
+
+## Reuse it: icm2mv
+
+[`toolkit/icm2mv`](toolkit/icm2mv/) is a standalone tool from this study. It turns business rules kept
+in Markdown into Unity Catalog metric views and a Genie Agent. It has a 15-minute quickstart on the
+`samples.tpch` data that every workspace has.
 
 ## What is ICM?
 

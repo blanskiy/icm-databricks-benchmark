@@ -15,7 +15,15 @@ from pathlib import Path
 
 import mlflow
 
-from agents.baseline_rag.agent import EMBED_BATCH, EMBED_ENDPOINT, TOP_K, _cos, _is_metric_row, _names, _norm
+from agents.baseline_rag.agent import (
+    EMBED_BATCH,
+    EMBED_ENDPOINT,
+    TOP_K,
+    _cos,
+    _is_metric_row,
+    _names,
+    _norm,
+)
 from agents.common import FINAL_FORMAT, Usage, parse_final, text_of, tool_loop
 
 HERE = Path(__file__).resolve().parent

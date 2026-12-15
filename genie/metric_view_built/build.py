@@ -34,9 +34,22 @@ from databricks.sdk.service.sql import StatementState
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE.parent / "icm_built"))
-from common import WAREHOUSE_ID, create_or_update, export_space, newid, read_ref, record_space  # noqa: E402
-from build import (code, parse_metrics, parse_rules, parse_schema, parse_time,  # noqa: E402
-                   translate_metrics)
+from build import (  # noqa: E402
+    code,
+    parse_metrics,
+    parse_rules,
+    parse_schema,
+    parse_time,
+    translate_metrics,
+)
+from common import (  # noqa: E402
+    WAREHOUSE_ID,
+    create_or_update,
+    export_space,
+    newid,
+    read_ref,
+    record_space,
+)
 
 TARGET = "icm_bench.dev_blanskiy_bench"
 SRC = "samples.tpch"

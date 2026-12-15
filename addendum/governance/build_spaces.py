@@ -22,8 +22,14 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "genie"))
 sys.path.insert(0, str(ROOT / "genie" / "icm_built"))
+from build import (  # noqa: E402
+    parse_metrics,
+    parse_rules,
+    parse_schema,
+    parse_time,
+    translate_metrics,
+)
 from common import CATALOG_SCHEMA, create_or_update, export_space, newid, sort_ids  # noqa: E402
-from build import parse_metrics, parse_rules, parse_schema, parse_time, translate_metrics  # noqa: E402
 
 ICM = HERE / "icm"
 HAND = HERE / "hand"
