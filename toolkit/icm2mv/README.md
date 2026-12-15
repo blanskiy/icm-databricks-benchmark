@@ -54,7 +54,7 @@ python icm2mv.py build example/semantic --target main.icm_demo   # writes out/*.
 `check` reports problems in plain words, such as an unknown table or a metric that cannot reach
 a table through the joins.
 
-**4. Create the views and the agent (3 min).** Find your warehouse id under SQL Warehouses,
+**4. Create the views and the agent (1 min).** Find your warehouse id under SQL Warehouses,
 in the warehouse's Overview tab. Use a schema you own instead of `main.icm_demo`.
 
 ```bash
@@ -63,7 +63,8 @@ python icm2mv.py apply example/semantic --target main.icm_demo --warehouse <ware
 ```
 
 It creates `lineitem_metrics`, `orders_metrics` and `customer_metrics`, creates or updates the
-Genie Agent, and then queries every measure once to prove the views work.
+Genie Agent, and then queries every measure once to prove the views work. On a serverless
+warehouse the whole step took about 15 seconds. Only `build` writes `out/`; `apply` creates the objects directly.
 
 **5. Ask Genie (3 min).** Open the agent under Genie and ask:
 - "What was net revenue by region group in fiscal year 1995?"
@@ -72,7 +73,7 @@ Genie Agent, and then queries every measure once to prove the views work.
 
 **6. Change a rule (3 min).** Your fiscal year now starts on 1 March. In `dimensions.md`,
 change `ADD_MONTHS(lineitem.l_shipdate, 11)` to `ADD_MONTHS(lineitem.l_shipdate, 10)`.
-Run step 4 again and ask the same question. One line changed, and every view and the agent
+Run step 4 again (about 15 seconds) and ask the same question: net revenue for fiscal 1995 moves, because the year now starts a month later. One line changed, and every view and the agent
 follow. In Git, the change has an author, a review and a history.
 
 ## Use your own data

@@ -25,3 +25,8 @@ Thumbs.db
 
 # Raw run output (only exported summaries in results/ are committed)
 results/raw/
+
+# icm2mv build output and local MLflow files
+toolkit/icm2mv/out/
+mlflow.db
+mlruns/
