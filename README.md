@@ -3,7 +3,7 @@
 Does ICM make AI agents on Azure Databricks better, cheaper or faster?
 This repo tests it. The result may prove ICM or question it. Both get published.
 
-> **Read the article:** [Interpretable Context Methodology for Enterprise AI Agents: An Empirical Evaluation on Azure Databricks](https://medium.com/@blanskiy/icm-for-enterprise-ai-agents-an-empirical-evaluation-on-azure-databricks-48c1d9aeaf77) (Medium)
+> **Read the article:** [Interpretable Context Methodology for Enterprise AI Agents: An Empirical Evaluation on Azure Databricks](https://medium.com/@blanskiy/icm-for-enterprise-ai-agents-an-empirical-evaluation-on-azure-databricks-48c1d9aeaf77) (Medium, 15 Dec 2026)
 
 > **Status:** complete. Results are in [results/](results/), starting with [results/test_summary.md](results/test_summary.md). Protocol: [docs/protocol.md](docs/protocol.md).
 
