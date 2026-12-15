@@ -1,17 +1,14 @@
 {
   "g1_hand_built": {
     "title": "ICM bench G1 hand-built",
-    "space_id": "01f1f7571d5b151aa636f45276b390c3",
-    "warehouse_id": "b440b935db0296bf"
+    "space_id": "01f1f7571d5b151aa636f45276b390c3"
   },
   "g2_icm_built": {
     "title": "ICM bench G2 ICM-built",
-    "space_id": "01f1f75721ec1d02a780ad2fa049cece",
-    "warehouse_id": "b440b935db0296bf"
+    "space_id": "01f1f75721ec1d02a780ad2fa049cece"
   },
   "g3_metric_views": {
     "title": "ICM bench G3 metric views",
-    "space_id": "01f1f7d7a3341ea38869ee62e8a43274",
-    "warehouse_id": "b440b935db0296bf"
+    "space_id": "01f1f7d7a3341ea38869ee62e8a43274"
   }
 }

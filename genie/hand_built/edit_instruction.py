@@ -19,7 +19,7 @@ from pathlib import Path
 from databricks.sdk import WorkspaceClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from common import SPACES_FILE, WAREHOUSE_ID, export_space  # noqa: E402
+from common import SPACES_FILE, export_space, warehouse_id  # noqa: E402
 
 
 def main():
@@ -41,7 +41,7 @@ def main():
         print(f"step {i}: replaced {old!r} -> {new!r}")
     changed = sum(1 for d in difflib.ndiff(before.splitlines(), after.splitlines()) if d.startswith("- "))
     block["content"] = [after]
-    w.genie.update_space(space_id, serialized_space=json.dumps(space), warehouse_id=WAREHOUSE_ID)
+    w.genie.update_space(space_id, serialized_space=json.dumps(space), warehouse_id=warehouse_id())
     export_space(space_id, Path(__file__).parent / "space.json")
     print(f"saved {space_id}: {len(a.replace)} text edits, {changed} lines of the block changed")
 

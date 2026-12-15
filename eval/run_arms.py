@@ -20,9 +20,9 @@ from agents.baseline_rag import agent as rag
 from agents.common import ROOT, Env
 from agents.icm_staged import agent as icm
 from eval.grade import same_result
+from settings import experiment
 
 ARMS = {"mono": mono, "rag": rag, "icm": icm}
-EXPERIMENT = "/Users/blanskiy@gmail.com/[dev blanskiy] icm-benchmark-dev"
 
 
 def load(split, ids, data=None):
@@ -47,7 +47,7 @@ def main():
     args = ap.parse_args()
 
     mlflow.set_tracking_uri("databricks")
-    mlflow.set_experiment(EXPERIMENT)
+    mlflow.set_experiment(experiment())
     mlflow.openai.autolog()
     env = Env(args.endpoint, args.temperature)
     qs, gold = load(args.split, set(filter(None, args.ids.split(","))), args.data)

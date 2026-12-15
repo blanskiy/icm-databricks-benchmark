@@ -43,12 +43,12 @@ from build import (  # noqa: E402
     translate_metrics,
 )
 from common import (  # noqa: E402
-    WAREHOUSE_ID,
     create_or_update,
     export_space,
     newid,
     read_ref,
     record_space,
+    warehouse_id,
 )
 
 TARGET = "icm_bench.dev_blanskiy_bench"
@@ -204,7 +204,7 @@ def ddl(name, spec):
 
 
 def run_sql(w, sql):
-    r = w.statement_execution.execute_statement(statement=sql, warehouse_id=WAREHOUSE_ID, wait_timeout="50s")
+    r = w.statement_execution.execute_statement(statement=sql, warehouse_id=warehouse_id(), wait_timeout="50s")
     while r.status.state in (StatementState.PENDING, StatementState.RUNNING):
         time.sleep(1)
         r = w.statement_execution.get_statement(r.statement_id)

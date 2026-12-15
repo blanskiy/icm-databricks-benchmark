@@ -82,7 +82,7 @@ Two tuning rounds on the dev split, logged with reasons in docs/tuning.md. No ed
 ## Final arm configurations (locked, tag `protocol-locked`)
 
 Shared by every code-agent arm (`agents/common.py`): the same OpenAI-compatible client, the
-same `run_sql` tool on warehouse `b440b935db0296bf` (read-only SELECT, 30 rows shown),
+same `run_sql` tool on the Serverless Starter SQL warehouse (read-only SELECT, 30 rows shown),
 at most 6 tool turns per call, max_tokens 1500, and the same final JSON format
 (`{"sql", "answer"}`). Grading runs the final SQL and compares with the gold rows.
 

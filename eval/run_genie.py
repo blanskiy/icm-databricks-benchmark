@@ -18,7 +18,8 @@ import mlflow
 
 from agents.common import ROOT, Env
 from eval.grade import same_result
-from eval.run_arms import EXPERIMENT, load
+from eval.run_arms import load
+from settings import experiment
 
 ARMS = {"g1": "g1_hand_built", "g2": "g2_icm_built", "g3": "g3_metric_views"}
 
@@ -58,7 +59,7 @@ def main():
     spaces = json.loads((ROOT / "genie" / "spaces.json").read_text())
     space = spaces[ARMS[args.arm]]
     mlflow.set_tracking_uri("databricks")
-    mlflow.set_experiment(EXPERIMENT)
+    mlflow.set_experiment(experiment())
     env = Env(endpoint=None)  # only its warehouse client is used
     qs, gold = load(args.split, set(filter(None, args.ids.split(","))), args.data)
 

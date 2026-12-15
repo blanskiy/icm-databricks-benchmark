@@ -80,8 +80,8 @@ test-37 r2 OK   24.07s
 test-38 r2 OK   18.64s
 test-39 r2 OK   17.36s
 test-40 r2 OK   17.04s
-🏃 View run g3-test-genie-20261214T160914 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/917a3ee3458c472abb2e5e3d0f956400
-🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+🏃 View run g3-test-genie-20261214T160914 at: https://<workspace>/ml/experiments/1762729423971483/runs/917a3ee3458c472abb2e5e3d0f956400
+🧪 View experiment at: https://<workspace>/ml/experiments/1762729423971483
 {
   "run": "g3-test-genie-20261214T160914",
   "accuracy": 0.9625,

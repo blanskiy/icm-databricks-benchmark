@@ -14,9 +14,10 @@ from databricks.sdk import WorkspaceClient
 from databricks.sdk.service.sql import StatementState
 from openai import OpenAI
 
+from settings import warehouse_id
+
 ROOT = Path(__file__).resolve().parent.parent
 REF = ROOT / "icm" / "reference"
-WAREHOUSE = "b440b935db0296bf"
 MAX_STEPS = 6          # tool-loop turns per call
 MAX_TOKENS = 1500
 MAX_ROWS = 30          # rows the SQL tool shows the model
@@ -93,7 +94,7 @@ class Env:
         if not re.match(r"^\s*(WITH|SELECT)\b", query, re.I) or ";" in query.strip().rstrip(";"):
             return {"error": "Only one read-only SELECT is allowed."}
         r = self.w.statement_execution.execute_statement(
-            statement=query, warehouse_id=WAREHOUSE, wait_timeout="50s")
+            statement=query, warehouse_id=warehouse_id(), wait_timeout="50s")
         while r.status.state in (StatementState.PENDING, StatementState.RUNNING):
             time.sleep(1)
             r = self.w.statement_execution.get_statement(r.statement_id)

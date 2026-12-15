@@ -7,21 +7,24 @@ MLflow trace in the dev experiment and prints the reply, token usage and trace i
 """
 
 import sys
+from pathlib import Path
 
 import mlflow
 from databricks.sdk import WorkspaceClient
 from openai import OpenAI
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from settings import experiment  # noqa: E402
+
 # Names as the dev bundle target deploys them (development mode adds the
 # "dev_blanskiy_" / "[dev blanskiy] " prefixes). The endpoint calls Claude
-# through Bruce's own Anthropic key (resources/claude_endpoint.yml).
+# through your own Anthropic key (resources/claude_endpoint.yml).
 ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
-EXPERIMENT = "/Users/blanskiy@gmail.com/[dev blanskiy] icm-benchmark-dev"
 
 
 def main(endpoint: str = ENDPOINT) -> None:
     mlflow.set_tracking_uri("databricks")
-    mlflow.set_experiment(EXPERIMENT)
+    mlflow.set_experiment(experiment())
     mlflow.openai.autolog()
 
     # serving_endpoints.get_open_ai_client() needs httpx, which openai>=3 no

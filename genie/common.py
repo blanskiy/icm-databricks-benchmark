@@ -8,17 +8,19 @@ Uses the Databricks CLI login (profile DEFAULT). Run from the repo root.
 """
 
 import json
+import sys
 import uuid
 from pathlib import Path
 
 from databricks.sdk import WorkspaceClient
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from settings import genie_folder, warehouse_id  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 REF = ROOT / "icm" / "reference"
 SPACES_FILE = ROOT / "genie" / "spaces.json"
 
-WAREHOUSE_ID = "b440b935db0296bf"  # Serverless Starter Warehouse
-PARENT_PATH = "/Workspace/Users/blanskiy@gmail.com/icm-benchmark/genie"
 CATALOG_SCHEMA = "samples.tpch"
 TABLES = ["customer", "lineitem", "nation", "orders", "part", "partsupp", "region", "supplier"]
 
@@ -87,12 +89,12 @@ def create_or_update(title: str, description: str, space: dict) -> str:
     space_id = find_space(w, title)
     if space_id:
         w.genie.update_space(space_id, serialized_space=serialized, title=title,
-                             description=description, warehouse_id=WAREHOUSE_ID)
+                             description=description, warehouse_id=warehouse_id())
         print(f"updated {title}: {space_id}")
     else:
-        w.workspace.mkdirs(PARENT_PATH)
-        created = w.genie.create_space(WAREHOUSE_ID, serialized, title=title,
-                                       description=description, parent_path=PARENT_PATH)
+        w.workspace.mkdirs(genie_folder())
+        created = w.genie.create_space(warehouse_id(), serialized, title=title,
+                                       description=description, parent_path=genie_folder())
         space_id = created.space_id
         print(f"created {title}: {space_id}")
     return space_id
@@ -109,5 +111,5 @@ def export_space(space_id: str, out_file: Path) -> dict:
 
 def record_space(key: str, title: str, space_id: str) -> None:
     data = json.loads(SPACES_FILE.read_text()) if SPACES_FILE.exists() else {}
-    data[key] = {"title": title, "space_id": space_id, "warehouse_id": WAREHOUSE_ID}
+    data[key] = {"title": title, "space_id": space_id}
     SPACES_FILE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")

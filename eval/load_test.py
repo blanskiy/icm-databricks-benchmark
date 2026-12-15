@@ -29,7 +29,8 @@ from agents.baseline_mono import agent as mono
 from agents.common import ROOT, Env
 from agents.icm_staged import agent as icm
 from eval.grade import same_result
-from eval.run_arms import EXPERIMENT, load
+from eval.run_arms import load
+from settings import experiment
 
 CODE = {"mono": mono, "icm": icm}
 GENIE = {"g1": "g1_hand_built", "g2": "g2_icm_built"}
@@ -92,7 +93,7 @@ def main():
     log.propagate = False
 
     mlflow.set_tracking_uri("databricks")
-    mlflow.set_experiment(EXPERIMENT)
+    mlflow.set_experiment(experiment())
     qs, gold = load("test", set())
     random.Random(a.seed).shuffle(qs)
 

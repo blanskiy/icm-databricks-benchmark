@@ -19,7 +19,8 @@ import mlflow
 from addendum.scale import agents as S
 from agents.common import ROOT, Env
 from eval.grade import same_result
-from eval.run_arms import EXPERIMENT, load
+from eval.run_arms import load
+from settings import experiment
 
 ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
 # Claude Sonnet 5.5 list prices, $ per million tokens.
@@ -54,7 +55,7 @@ def main():
     S.CACHE["on"] = a.cache
 
     mlflow.set_tracking_uri("databricks")
-    mlflow.set_experiment(EXPERIMENT)
+    mlflow.set_experiment(experiment())
     mlflow.openai.autolog()
     env = Env(ENDPOINT)
     qs, gold = load(a.split, set(filter(None, a.ids.split(","))))
