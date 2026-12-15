@@ -52,6 +52,11 @@ def experiment() -> str:
     return f"/Users/{user}/[dev {short}] icm-benchmark-dev"
 
 
+def claude_endpoint() -> str:
+    """The Claude serving endpoint the dev bundle deploys: dev_<short name>_icm-claude-sonnet-5-5."""
+    return os.environ.get("ICM_CLAUDE_ENDPOINT") or f"dev_{user_name().split('@')[0]}_icm-claude-sonnet-5-5"
+
+
 def genie_folder() -> str:
     """Workspace folder for the Genie Agents this repo creates."""
     return os.environ.get("ICM_GENIE_FOLDER") or f"/Workspace/Users/{user_name()}/icm-benchmark/genie"

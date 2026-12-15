@@ -14,15 +14,16 @@ from databricks.sdk import WorkspaceClient
 from openai import OpenAI
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import settings  # noqa: E402
 from settings import experiment  # noqa: E402
 
 # Names as the dev bundle target deploys them (development mode adds the
 # "dev_blanskiy_" / "[dev blanskiy] " prefixes). The endpoint calls Claude
 # through your own Anthropic key (resources/claude_endpoint.yml).
-ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
 
 
-def main(endpoint: str = ENDPOINT) -> None:
+def main(endpoint: str | None = None) -> None:
+    endpoint = endpoint or settings.claude_endpoint()
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(experiment())
     mlflow.openai.autolog()

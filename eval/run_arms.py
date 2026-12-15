@@ -1,7 +1,7 @@
 """Run code-agent arms over the question set, grade by executing each final SQL.
 
     python eval/run_arms.py --arm mono|rag|icm --split dev|test [--ids dev-01,dev-03]
-                            [--repeats 1] [--endpoint dev_blanskiy_icm-claude-sonnet-5-5]
+                            [--repeats 1] [--endpoint <your Claude endpoint>]
                             [--temperature 0]
 
 Writes results/raw/<run>.jsonl (one line per answer) and prints accuracy, tokens and latency.
@@ -15,6 +15,7 @@ from pathlib import Path
 
 import mlflow
 
+import settings
 from agents.baseline_mono import agent as mono
 from agents.baseline_rag import agent as rag
 from agents.common import ROOT, Env
@@ -40,11 +41,12 @@ def main():
     ap.add_argument("--split", default="dev")
     ap.add_argument("--ids", default="")
     ap.add_argument("--repeats", type=int, default=1)
-    ap.add_argument("--endpoint", default="dev_blanskiy_icm-claude-sonnet-5-5")
+    ap.add_argument("--endpoint", default=None, help="default: settings.claude_endpoint()")
     ap.add_argument("--temperature", type=float, default=None)
     ap.add_argument("--data", default=None, help="folder with questions.jsonl + gold_results.jsonl")
     ap.add_argument("--tag", default="", help="extra run-name tag, e.g. h5c1")
     args = ap.parse_args()
+    args.endpoint = args.endpoint or settings.claude_endpoint()
 
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(experiment())

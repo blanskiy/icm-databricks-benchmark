@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 import mlflow
 from openai import DefaultHttpxClient, OpenAI
 
+import settings
 from agents.baseline_mono import agent as mono
 from agents.common import ROOT, Env
 from agents.icm_staged import agent as icm
@@ -34,7 +35,6 @@ from settings import experiment
 
 CODE = {"mono": mono, "icm": icm}
 GENIE = {"g1": "g1_hand_built", "g2": "g2_icm_built"}
-ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
 
 
 class Counter:
@@ -60,7 +60,7 @@ class RetryLog(logging.Handler):
 
 
 def code_env():
-    env = Env(ENDPOINT)
+    env = Env(settings.claude_endpoint())
     token = env.w.config.authenticate()["Authorization"].removeprefix("Bearer ")
 
     def hook(response):

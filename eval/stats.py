@@ -52,6 +52,8 @@ def p95(xs):
 
 def summarise(key, rows):
     arm, endpoint = key
+    if "icm-claude-sonnet-5-5" in str(endpoint):  # anyone's dev_<user>_ endpoint name
+        endpoint = "dev_blanskiy_icm-claude-sonnet-5-5"
     by_q = defaultdict(list)
     for r in rows:
         by_q[r["id"]].append(bool(r["correct"]))

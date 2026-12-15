@@ -16,13 +16,13 @@ from datetime import datetime, timezone
 
 import mlflow
 
+import settings
 from addendum.scale import agents as S
 from agents.common import ROOT, Env
 from eval.grade import same_result
 from eval.run_arms import load
 from settings import experiment
 
-ENDPOINT = "dev_blanskiy_icm-claude-sonnet-5-5"
 # Claude Sonnet 5.5 list prices, $ per million tokens.
 P_IN, P_OUT, P_CACHE_READ, P_CACHE_WRITE = 2.00, 10.00, 0.10, 2.50
 
@@ -57,7 +57,7 @@ def main():
     mlflow.set_tracking_uri("databricks")
     mlflow.set_experiment(experiment())
     mlflow.openai.autolog()
-    env = Env(ENDPOINT)
+    env = Env(settings.claude_endpoint())
     qs, gold = load(a.split, set(filter(None, a.ids.split(","))))
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     name = f"scale-{a.arm}{'-cache' if a.cache else ''}-{a.split}-{stamp}"
@@ -85,7 +85,7 @@ def main():
                 secs = round(time.time() - start, 2)
                 got = env.run_sql(final["sql"], max_rows=10000) if final.get("sql") else {"error": "no sql"}
                 correct = "rows" in got and same_result(got["rows"], gold[q["id"]]["rows"])
-                row = {"id": q["id"], "repeat": rep, "arm": a.arm, "cache": a.cache, "endpoint": ENDPOINT,
+                row = {"id": q["id"], "repeat": rep, "arm": a.arm, "cache": a.cache, "endpoint": settings.claude_endpoint(),
                        "correct": correct, "seconds": secs, "sql": final.get("sql"),
                        "answer": final.get("answer"), "error": error or got.get("error"),
                        "calls": usage.calls if usage else 0,
