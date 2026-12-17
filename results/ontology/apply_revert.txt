@@ -1,0 +1,51 @@
+OK: 3 domains, 17 Pages, 3 metric views, 1 Genie Agent
+
+22 changes, 1 manual steps:
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_lineitem_metrics  (7 measures, 4 tags)
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_orders_metrics  (2 measures, 4 tags)
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_customer_metrics  (1 measures, 3 tags)
+  create or update Genie Agent: [dev] Sales and finance metrics  (metric views + instruction)
+  tag Genie Agent: [dev] Sales and finance metrics  (dev_Company, dev_Finance, dev_Sales, certified)
+  edit Page: dev_Company / Net revenue  (body)
+  edit Page: dev_Company / Gross revenue  (body)
+  edit Page: dev_Company / Order count  (body)
+  edit Page: dev_Company / Fiscal year  (body)
+  edit Page: dev_Company / Answer rules  (body)
+  edit Page: dev_Company / Who owns a business rule  (body)
+  edit Page: dev_Company / TPC-H sample data  (body)
+  edit Page: dev_Finance / Gross margin  (body)
+  edit Page: dev_Finance / Average order value  (body)
+  edit Page: dev_Finance / Return rate  (body)
+  edit Page: dev_Sales / Active orders  (body)
+  edit Page: dev_Sales / Late lines  (body)
+  edit Page: dev_Sales / On-time rate  (body)
+  edit Page: dev_Sales / Customer count  (body)
+  edit Page: dev_Sales / Region group  (body)
+  edit Page: dev_Sales / Shipping class  (body)
+  edit Page: dev_Sales / Priority account  (body)
+  [manual] manual: Pages  (certify Pages and link Sources / Related assets in the UI (no API field yet))
+
+Drift: 17 live changes not in Git:
+  - Page dev_Company / Net revenue: body changed outside Git
+  - Page dev_Company / Gross revenue: body changed outside Git
+  - Page dev_Company / Order count: body changed outside Git
+  - Page dev_Company / Fiscal year: body changed outside Git
+  - Page dev_Company / Answer rules: body changed outside Git
+  - Page dev_Company / Who owns a business rule: body changed outside Git
+  - Page dev_Company / TPC-H sample data: body changed outside Git
+  - Page dev_Finance / Gross margin: body changed outside Git
+  - Page dev_Finance / Average order value: body changed outside Git
+  - Page dev_Finance / Return rate: body changed outside Git
+  - Page dev_Sales / Active orders: body changed outside Git
+  - Page dev_Sales / Late lines: body changed outside Git
+  - Page dev_Sales / On-time rate: body changed outside Git
+  - Page dev_Sales / Customer count: body changed outside Git
+  - Page dev_Sales / Region group: body changed outside Git
+  - Page dev_Sales / Shipping class: body changed outside Git
+  - Page dev_Sales / Priority account: body changed outside Git
+
+applied 22 of 22 changes in 16 s
+dev_lineitem_metrics: Net revenue=820687491980.0126, Gross revenue=1147191013439.20, Gross margin=532320513399.3926, Average order value=117574.915858, On-time rate=0.3677255461245652, Return rate=0.24688012034748905, Late lines=18968104
+dev_orders_metrics: Order count=7500000, Active orders=3845499
+dev_customer_metrics: Customer count=750000
+exit code: 0

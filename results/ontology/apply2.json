@@ -1,0 +1,41 @@
+{
+  "command": "apply",
+  "changes": [
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_lineitem_metrics",
+      "7 measures, 4 tags (4 missing now)"
+    ],
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_orders_metrics",
+      "2 measures, 4 tags (4 missing now)"
+    ],
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_customer_metrics",
+      "1 measures, 3 tags (3 missing now)"
+    ],
+    [
+      "create or update Genie Agent",
+      "[dev] Sales and finance metrics",
+      "metric views + instruction"
+    ],
+    [
+      "tag Genie Agent",
+      "[dev] Sales and finance metrics",
+      "dev_Company, dev_Finance, dev_Sales, certified"
+    ]
+  ],
+  "manual": [
+    [
+      "manual",
+      "Pages",
+      "certify Pages and link Sources / Related assets in the UI (no API field yet)"
+    ]
+  ],
+  "drift": [],
+  "applied": 5,
+  "failed": [],
+  "seconds": 19.9
+}
