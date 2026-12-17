@@ -1,5 +1,7 @@
 # Addendum: Ontology Manager governed from Git
 
+Published as [Ontology as Code: Governing Databricks Ontology Manager from Plain-Text Files](https://medium.com/@blanskiy/ontology-as-code-governing-databricks-ontology-manager-from-plain-text-files-2a69c8d37557) (Medium, 17 Dec 2026).
+
 Run on 17 December 2026 on the dev workspace (dbw-stihl-analytics).
 Target schema `icm_bench.dev_blanskiy_bench`, prefix `dev_`.
 All outputs are in `results/ontology/`. Raw MCP answers are in `results/ontology/raw/`.

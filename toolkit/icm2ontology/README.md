@@ -1,5 +1,7 @@
 # icm2ontology: govern Ontology Manager from files in Git
 
+Article: [Ontology as Code: Governing Databricks Ontology Manager from Plain-Text Files](https://medium.com/@blanskiy/ontology-as-code-governing-databricks-ontology-manager-from-plain-text-files-2a69c8d37557) (Medium, 17 Dec 2026)
+
 Databricks Ontology Manager (GA December 2026) shows your Unity Ontology: domains, Pages,
 metric views, certified assets and Genie Agents. You can build all of it by clicking in the UI.
 `icm2ontology` builds it from a few Markdown files instead. Git is the one source.
