@@ -1,0 +1,20 @@
+OK: 3 domains, 17 Pages, 3 metric views, 1 Genie Agent
+
+6 changes, 1 manual steps:
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_lineitem_metrics  (7 measures, 4 tags)
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_orders_metrics  (2 measures, 4 tags)
+  create or replace metric view: icm_bench.dev_blanskiy_bench.dev_customer_metrics  (1 measures, 3 tags)
+  create or update Genie Agent: [dev] Sales and finance metrics  (metric views + instruction)
+  tag Genie Agent: [dev] Sales and finance metrics  (dev_Company, dev_Finance, dev_Sales, certified)
+  edit Page: dev_Company / Fiscal year  (body)
+  [manual] manual: Pages  (certify Pages and link Sources / Related assets in the UI (no API field yet))
+
+Drift: 1 live changes not in Git:
+  - Page dev_Company / Fiscal year: body changed outside Git
+
+applied 6 of 6 changes in 14 s
+dev_lineitem_metrics: Net revenue=820687491980.0126, Gross revenue=1147191013439.20, Gross margin=532320513399.3926, Average order value=117574.915858, On-time rate=0.3677255461245652, Return rate=0.24688012034748905, Late lines=18968104
+dev_orders_metrics: Order count=7500000, Active orders=3845499
+dev_customer_metrics: Customer count=750000
+exit code: 0
+wall seconds: 23.8

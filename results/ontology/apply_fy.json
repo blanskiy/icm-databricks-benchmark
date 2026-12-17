@@ -1,0 +1,48 @@
+{
+  "command": "apply",
+  "changes": [
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_lineitem_metrics",
+      "7 measures, 4 tags"
+    ],
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_orders_metrics",
+      "2 measures, 4 tags"
+    ],
+    [
+      "create or replace metric view",
+      "icm_bench.dev_blanskiy_bench.dev_customer_metrics",
+      "1 measures, 3 tags"
+    ],
+    [
+      "create or update Genie Agent",
+      "[dev] Sales and finance metrics",
+      "metric views + instruction"
+    ],
+    [
+      "tag Genie Agent",
+      "[dev] Sales and finance metrics",
+      "dev_Company, dev_Finance, dev_Sales, certified"
+    ],
+    [
+      "edit Page",
+      "dev_Company / Fiscal year",
+      "body"
+    ]
+  ],
+  "manual": [
+    [
+      "manual",
+      "Pages",
+      "certify Pages and link Sources / Related assets in the UI (no API field yet)"
+    ]
+  ],
+  "drift": [
+    "Page dev_Company / Fiscal year: body changed outside Git"
+  ],
+  "applied": 6,
+  "failed": [],
+  "seconds": 20.7
+}

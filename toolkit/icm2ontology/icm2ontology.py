@@ -28,6 +28,7 @@ views carry the tag icm_managed. Anything else is reported, never deleted.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import re
@@ -72,8 +73,33 @@ class Page:
     source: str  # the file it comes from, shown in the footer
 
     def full_body(self) -> str:
+        rev = content_rev(self.description, self.synonyms, self.body)
         return f"{self.body.rstrip()}\n\n---\n\n*{FOOTER} `{self.source}`. " \
-               "Edit that file in Git, not this page.*\n"
+               f"Edit that file in Git, not this page. (rev {rev})*\n"
+
+
+def content_rev(description: str, synonyms: list[str], body: str) -> str:
+    """Short hash of what apply wrote. It goes in the footer so a later run can tell a Page
+    edited in the UI (content no longer matches its rev) from a change made in Git (content
+    still matches its rev, but the files now want something else)."""
+    syn = sorted({s.strip() for s in synonyms or [] if s.strip()})
+    text = "\n".join([(description or "").strip(), "|".join(syn), (body or "").rstrip()])
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
+
+
+REV_RE = re.compile(r"\n\n---\n\n\*" + re.escape(FOOTER) + r".*?\(rev ([0-9a-f]+)\)\*\s*$", re.S)
+
+
+def edited_outside_git(page: dict) -> bool:
+    """True if a generated Page no longer matches the rev stamped in its footer. A Page from an
+    older version of this tool has no rev; then any difference counts as an outside edit."""
+    body = page.get("body") or ""
+    m = REV_RE.search(body)
+    if not m:
+        return True
+    content = body[:m.start()]
+    return content_rev(page.get("description", ""), page.get("synonyms") or [], content) \
+        != m.group(1)
 
 
 @dataclass
@@ -444,7 +470,7 @@ def plan(onto: Ontology, live: Live, target: str, with_views: bool = True) -> tu
             want = page_payload(pg, dom["name"])
             diff = page_diff(want, cur)
             if diff:
-                if managed(cur):
+                if managed(cur) and edited_outside_git(cur):
                     drift.append(f"Page {key} / {pg.title}: {', '.join(diff)} changed outside Git")
                 acts.append(Action("edit Page", f"{key} / {pg.title}", ", ".join(diff),
                                    lambda lv, n=cur["name"], w=want, d=diff: lv.api.do(

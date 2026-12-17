@@ -1,0 +1,17 @@
+dev-01 OK   44.1s
+dev-02 OK   26.0s
+dev-03 OK   38.0s
+dev-04 OK   28.5s
+dev-05 OK   25.2s
+dev-06 OK   40.6s
+dev-07 OK   25.1s
+dev-08 OK   31.7s
+dev-09 OK   25.1s
+dev-10 OK   37.6s
+dev-11 OK   28.2s
+dev-12 OK   28.1s
+dev-13 OK   25.3s
+dev-14 OK   25.2s
+dev-15 OK   34.7s
+genie one after: 15/15 correct
+raw: results\raw\ontology-genie-after-20261217T175232.jsonl

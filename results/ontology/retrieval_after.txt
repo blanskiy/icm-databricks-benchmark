@@ -1,0 +1,17 @@
+HIT  Net revenue                  rank=1
+HIT  Gross revenue                rank=1
+HIT  Order count                  rank=1
+HIT  Fiscal year                  rank=1
+HIT  Gross margin                 rank=1
+HIT  Average order value          rank=1
+HIT  Return rate                  rank=1
+HIT  Active orders                rank=1
+HIT  On-time rate                 rank=1
+HIT  Region group                 rank=1
+HIT  Priority account             rank=1
+HIT  Shipping class               rank=1
+miss TPC-H sample data            rank=None
+HIT  Who owns a business rule     rank=1
+miss Answer rules                 rank=None
+retrieval after: 13/15 concepts returned their Page
+raw: results\raw\ontology-retrieval-after-20261217T175154.jsonl

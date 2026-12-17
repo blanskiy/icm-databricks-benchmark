@@ -191,3 +191,23 @@ def test_view_replace_sets_tags_again(onto):
     onto_mod._replace_view(live, TARGET, v, tags)
     assert stmts[0].upper().lstrip().startswith("CREATE OR REPLACE")
     assert len(stmts) == 4 and all("SET TAGS" in s for s in stmts[1:])
+
+
+def test_git_change_is_not_drift(onto):
+    """A rule changed in Git shows as an edit, not as a Page edited outside Git."""
+    live = FakeLive()
+    run_all(live, onto_mod.plan(onto, live, TARGET, with_views=False)[0])
+    pg = next(p for p in onto.pages if p.title == "Fiscal year")
+    pg.body += "\n\nChanged in Git."
+    acts, drift = onto_mod.plan(onto, live, TARGET, with_views=False)
+    assert [(a.kind, a.target) for a in acts if a.run] == [("edit Page", "dev_Company / Fiscal year")]
+    assert drift == []
+
+
+def test_rev_detects_description_and_synonym_edits(onto):
+    live = FakeLive()
+    run_all(live, onto_mod.plan(onto, live, TARGET, with_views=False)[0])
+    p = next(p for p in live.api.pages.values() if p["display_name"] == "Order count")
+    assert not onto_mod.edited_outside_git(p)
+    p["synonyms"] = p["synonyms"] + ["purchases"]
+    assert onto_mod.edited_outside_git(p)

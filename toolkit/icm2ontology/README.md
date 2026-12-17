@@ -38,6 +38,12 @@ python icm2ontology.py drift example/ontology --target main.icm_demo --prefix de
   changed, a draft Page an agent saved through the `ontology_create_page` MCP tool.
   `--write` saves unknown Pages as `proposals/*.md`, so you can review them as files.
   Exit code 2 means drift was found, so a scheduled job can alert.
+  Each generated Page's footer carries a short `rev` hash of what apply wrote. If the Page still
+  matches its rev, a difference came from Git and is a normal edit. If not, someone changed the
+  Page outside Git. Domains have no footer, so a description changed in `domains.md` also shows
+  as drift until you apply it.
+- Every apply replaces the metric views. `CREATE OR REPLACE` drops view tags, so the same step
+  sets the domain and certification tags again.
 
 ## Needs
 
