@@ -1,5 +1,7 @@
 import os
+
 from databricks.sdk import WorkspaceClient
+
 w = WorkspaceClient(); wh = os.environ["ICM_WAREHOUSE_ID"]
 q = f"""SELECT u.sku_name, SUM(u.usage_quantity) AS dbus,
   SUM(u.usage_quantity * p.pricing.effective_list.default) AS usd_list
