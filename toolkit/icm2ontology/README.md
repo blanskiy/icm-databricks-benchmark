@@ -5,7 +5,8 @@ Article: [Ontology as Code: Governing Databricks Ontology Manager from Plain-Tex
 Databricks Ontology Manager (GA December 2026) shows your Unity Ontology: domains, Pages,
 metric views, certified assets and Genie Agents. You can build all of it by clicking in the UI.
 `icm2ontology` builds it from a few Markdown files instead. Git is the one source.
-Ontology Manager is where you look, review and watch health.
+Ontology Manager is where you browse each domain's Pages, metric views and Genie Agents,
+check what is certified, review draft Pages that agents save, and certify Pages.
 
 ```
 example/ontology/  (Markdown in Git)
