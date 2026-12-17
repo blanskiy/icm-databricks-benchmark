@@ -5,7 +5,7 @@ This repo tests it. The result may prove ICM or question it. Both get published.
 
 > **Read the article:** [Interpretable Context Methodology for Enterprise AI Agents: An Empirical Evaluation on Azure Databricks](https://medium.com/@blanskiy/icm-for-enterprise-ai-agents-an-empirical-evaluation-on-azure-databricks-48c1d9aeaf77) (Medium, 15 Dec 2026)
 >
-> **Follow-up:** [Ontology as Code: Governing Databricks Ontology Manager from Plain-Text Files](https://medium.com/@blanskiy/ontology-as-code-governing-databricks-ontology-manager-from-plain-text-files-2a69c8d37557) (Medium, 17 Dec 2026)
+> **Part 2:** [Ontology as Code: Governing Databricks Ontology Manager from Plain-Text Files](https://medium.com/@blanskiy/ontology-as-code-governing-databricks-ontology-manager-from-plain-text-files-2a69c8d37557) (Medium, 17 Dec 2026). Tool: [toolkit/icm2ontology](toolkit/icm2ontology/), results: [results/addendum_ontology.md](results/addendum_ontology.md)
 
 > **Status:** complete. Results are in [results/](results/), starting with [results/test_summary.md](results/test_summary.md). Protocol: [docs/protocol.md](docs/protocol.md).
 
