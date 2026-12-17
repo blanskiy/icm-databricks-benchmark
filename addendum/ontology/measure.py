@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -54,12 +55,18 @@ def server_url(w) -> str:
 async def with_session(fn):
     from databricks.sdk import WorkspaceClient
     from mcp import ClientSession
-    from mcp.client.streamable_http import streamablehttp_client
+    from mcp.client import streamable_http as sh
 
     w = WorkspaceClient()
     headers = w.config.authenticate()
-    async with streamablehttp_client(server_url(w), headers=headers) as (r, wr, _):
-        async with ClientSession(r, wr) as s:
+    if hasattr(sh, "streamable_http_client"):  # mcp >= 2: headers go on the http client
+        from mcp.shared._httpx_utils import create_mcp_http_client
+        transport = sh.streamable_http_client(
+            server_url(w), http_client=create_mcp_http_client(headers=headers))
+    else:  # mcp 1.x
+        transport = sh.streamablehttp_client(server_url(w), headers=headers)
+    async with transport as streams:
+        async with ClientSession(streams[0], streams[1]) as s:
             await s.initialize()
             return await fn(s)
 
@@ -100,7 +107,7 @@ async def retrieval(s, tag, rec):
         raise SystemExit(f"ontology_search not offered; tools: {sorted(tools)}")
     hits = 0
     for q, want in CONCEPT_QUESTIONS:
-        res = content(await s.call_tool("ontology_search", {"query": q}))
+        res = content(await s.call_tool("ontology_search", {"user_question": q, "search_query": q}))
         titles = titles_in(res)
         rank = next((i + 1 for i, t in enumerate(titles) if t.lower() == want.lower()), None)
         hits += rank is not None
@@ -121,6 +128,57 @@ def rows_of(result: dict) -> list[list]:
     return []
 
 
+def md_tables(text: str) -> list[list[list]]:
+    """Body rows of every markdown table in text. Numbers lose $ and thousands commas."""
+    out, cur = [], None
+    for line in text.splitlines() + [""]:
+        s = line.strip()
+        if s.startswith("|") and s.endswith("|"):
+            cells = [c.strip() for c in s[1:-1].split("|")]
+            if cur is None:
+                cur = []  # header row
+            elif not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                cur.append([_num(c) for c in cells])
+        elif cur is not None:
+            if cur:
+                out.append(cur)
+            cur = None
+    return out
+
+
+def _num(cell: str):
+    c = cell.replace("**", "").strip()
+    n = re.sub(r"[$,]", "", c)
+    if re.fullmatch(r"-?\d+(\.\d+)?", n):
+        return n
+    return None if c.lower() in ("", "null", "none") else c
+
+
+def poll_done(st: dict) -> bool:
+    """genie_poll_response answers in markdown text; structured fields are used when present."""
+    if st.get("status"):
+        return str(st["status"]).lower() not in ("in_progress", "running", "pending")
+    text = st.get("text", "")
+    return bool(text) and not text.startswith("Still running")
+
+
+def ids_in(st: dict) -> dict:
+    out = {}
+    for k in ("conversation_id", "response_id"):
+        m = re.search(rf"`{k}`: `([A-Za-z0-9_-]+)`", st.get("text", ""))
+        if st.get(k):
+            out[k] = st[k]
+        elif m:
+            out[k] = m.group(1)
+    return out
+
+
+def item_ids(st: dict) -> list[str]:
+    got = [i["item_id"] for i in st.get("query_items") or [] if i.get("item_id")]
+    got += re.findall(r"#embed-(query_[A-Za-z0-9_]+)", st.get("text", ""))
+    return list(dict.fromkeys(got))
+
+
 async def genie(s, tag, rec, ids):
     qs = [json.loads(x) for x in (ROOT / "eval/datasets/questions.jsonl").read_text().splitlines()]
     gold = {g["id"]: g for g in map(json.loads, (ROOT / "eval/datasets/gold_results.jsonl")
@@ -130,24 +188,32 @@ async def genie(s, tag, rec, ids):
     for q in qs:
         t0 = time.time()
         st = content(await s.call_tool("genie_ask", {"question": q["question"]}))
-        while st.get("status") not in ("COMPLETED", "FAILED", "CANCELLED", "completed", "failed"):
+        cid = {"conversation_id": st["conversation_id"], "response_id": st["response_id"]}
+        while time.time() - t0 < 300:
             await asyncio.sleep(3)
-            st = content(await s.call_tool("genie_poll_response", {
-                "conversation_id": st["conversation_id"], "response_id": st["response_id"]}))
-            if time.time() - t0 > 300:
+            st = content(await s.call_tool("genie_poll_response", cid))
+            if poll_done(st):
                 break
-        correct, got = False, []
-        for item in st.get("query_items") or []:
-            res = content(await s.call_tool("genie_get_query_result", {
-                "conversation_id": st["conversation_id"], "response_id": st["response_id"],
-                "item_id": item["item_id"]}))
+        cid.update(ids_in(st))  # the finished turn can carry a different conversation id
+        correct, got, source = False, [], None
+        for item_id in item_ids(st):
+            res = content(await s.call_tool("genie_get_query_result", {**cid, "item_id": item_id}))
             got = rows_of(res)
             if same_result(got, gold[q["id"]]["rows"]):
-                correct = True
+                correct, source = True, "query_result"
                 break
+        # When Genie One answers through a Genie Agent, the query result is not fetchable from
+        # this conversation ("this response has none"). The answer text carries the result as
+        # a markdown table, so grade that instead.
+        if not correct:
+            for table in md_tables(st.get("text", "")):
+                got = table
+                if same_result(got, gold[q["id"]]["rows"]):
+                    correct, source = True, "answer_table"
+                    break
         ok += correct
-        rec({"id": q["id"], "correct": correct, "seconds": round(time.time() - t0, 1),
-             "rows": got[:20], "final": st})
+        rec({"id": q["id"], "correct": correct, "graded_from": source,
+             "seconds": round(time.time() - t0, 1), "rows": got[:20], "final": st})
         print(f"{q['id']} {'OK ' if correct else 'BAD'} {time.time() - t0:5.1f}s")
     print(f"genie one {tag}: {ok}/{len(qs)} correct")
 

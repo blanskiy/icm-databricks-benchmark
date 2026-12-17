@@ -1,0 +1,20 @@
+{'conversation_id': '6365bfaa15d04b0c8ee4162fc4453917', 'response_id': '053264db8613426394425ea5136c5b5d'} ['query_cn5vQ2']
+1588.8.azuredatabricks.net/genie/rooms/01f1f75721ec1d02a780ad2fa049cece?isDbOne=true&utm_source=one-chat&o=7405606630901588)
+
+| net_revenue |
+| --- |
+| 82704442934.45 |
+
+- **What counts as net revenue:** the price after discount. Returned lines are left out. [Net revenue excludes returned lines and applies discounts, while gross revenue retains returns and uses undiscounted list price.](#snippet-e4e5e6da-dd80-46ff-8716-6a610116019c)
+- **Why it's the fiscal year:** in this workspace, "year" means fiscal year unless you say "calendar year." Fiscal year 1995 runs from 1 Feb 1994 to 31 Jan 1995, and each sale counts in the year it shipped. [Fiscal years run from February through January and are the default interpretation of year\-based questions.](#snippet-48307887-d80b-4fb6-a0a3-4c766899a4ef) This is the same approach used for your earlier fiscal-year 1993 question. [FY1993 net revenue](https://adb-7405606630901588.8.azuredatabricks.net/one/chat/threads/a2242854ddb54e9e88419a2c0bc5ee21?o=7405606630901588)
+
+If you meant calendar year 1995 (January to December), I can run that number too.
+
+[Explore in Databricks](https://adb-7405606630901588.8.azuredatabricks.net/one/chat/threads/6365bfaa15d04b0c8ee4162fc4453917?o=7405606630901588&utm_source=genie_chat_mcp)
+
+<!-- agent: Tool-call IDs for your follow-up Genie tool calls; not user-facing — do not repeat them in your reply.
+- `conversation_id`: `6365bfaa15d04b0c8ee4162fc4453917`
+- `response_id`: `053264db8613426394425ea5136c5b5d`
+-->
+TRY {'conversation_id': '6365bfaa15d04b0c8ee4162fc4453917', 'response_id': '053264db8613426394425ea5136c5b5d'} query_cn5vQ2 {"text": "Your input couldn't be processed: item_id 'query_cn5vQ2' does not match a query result: this response has none."}
+TRY {'conversation_id': '6365bfaa15d04b0c8ee4162fc4453917', 'response_id': '053264db8613426394425ea5136c5b5d'} query_cn5vQ2 {"text": "Your input couldn't be processed: item_id 'query_cn5vQ2' does not match a query result: this response has none."}

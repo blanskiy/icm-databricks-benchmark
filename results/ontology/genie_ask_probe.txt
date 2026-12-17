@@ -1,0 +1,2 @@
+STRUCT: {"response_id": "1111bffa6990459caf3505388b914049", "conversation_id": "c71777eea24740aabc2887e78088b99e", "status": "in_progress"}
+TEXT: {"response_id":"1111bffa6990459caf3505388b914049","conversation_id":"c71777eea24740aabc2887e78088b99e","status":"in_progress"}

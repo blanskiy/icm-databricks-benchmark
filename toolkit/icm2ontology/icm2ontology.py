@@ -111,6 +111,15 @@ def first_sentence(text: str) -> str:
     return (m.group(1) if m else text.strip())[:300]
 
 
+def repo_path(p: Path) -> str:
+    """p relative to the Git repo root, so a Page footer names a file a reader can find."""
+    p = p.resolve()
+    for root in [p, *p.parents]:
+        if (root / ".git").exists():
+            return p.relative_to(root).as_posix()
+    return p.as_posix()
+
+
 def split_front_matter(text: str) -> tuple[dict, str]:
     if text.startswith("---"):
         parts = text.split("\n---", 1)
@@ -146,7 +155,7 @@ def parse(folder: Path, prefix: str = "") -> Ontology:
     sem_dir = (folder / m.group(1)).resolve()
     sem = icm2mv.parse(sem_dir)
     errs += [f"semantic rules: {e}" for e in sem.errors]
-    rel_sem = m.group(1).rstrip("/")
+    rel_sem = repo_path(sem_dir)
 
     def need_domain(where: str, name: str) -> None:
         if name not in domains:
@@ -219,7 +228,7 @@ def parse(folder: Path, prefix: str = "") -> Ontology:
         pages.append(Page(str(meta["title"]), str(meta.get("domain", "")),
                           str(meta.get("description") or first_sentence(body)),
                           [str(s) for s in syn], body.strip(),
-                          yes(str(meta.get("certified", ""))), f"pages/{p.name}"))
+                          yes(str(meta.get("certified", ""))), repo_path(p)))
 
     # one fact, one place: no two Pages with the same title in a domain
     seen: dict[tuple[str, str], str] = {}
@@ -394,17 +403,18 @@ def plan(onto: Ontology, live: Live, target: str, with_views: bool = True) -> tu
     if with_views:
         tags = live.view_tags(target) if live.warehouse else {}
         for v in onto.views:
-            acts.append(Action("create or replace metric view", f"{target}.{v.name}",
-                               f"{len(v.spec['measures'])} measures",
-                               lambda lv, vv=v: lv.sql(icm2mv.ddl(target, vv.name, vv.spec))))
             want_tags = {MANAGED_TAG: "icm2ontology", **{d: "" for d in v.domains}}
             if v.certified:
                 want_tags[CERT_TAG] = "certified"
             have = tags.get(v.name, {})
-            for k, val in want_tags.items():
-                if have.get(k) != val:
-                    acts.append(Action("tag asset", f"{v.name}", f"{k}{'=' + val if val else ''}",
-                                       lambda lv, vv=v, kk=k, x=val: _tag_view(lv, target, vv.name, kk, x)))
+            missing = [k for k, val in want_tags.items() if have.get(k) != val]
+            # CREATE OR REPLACE drops every tag on the view, so the same step sets them again.
+            # Listing them as separate steps would let a later run see them as present and skip
+            # them, and the replace would then leave the view untagged.
+            acts.append(Action("create or replace metric view", f"{target}.{v.name}",
+                               f"{len(v.spec['measures'])} measures, {len(want_tags)} tags"
+                               + (f" ({len(missing)} missing now)" if missing else ""),
+                               lambda lv, vv=v, wt=want_tags: _replace_view(lv, target, vv, wt)))
             for k in have:
                 if k not in want_tags and (k in have_domains or k in onto.domains):
                     drift.append(f"view {v.name}: domain tag {k} added outside Git")
@@ -463,6 +473,12 @@ def _create_domain(lv: Live, body: dict):
         raise
 
 
+def _replace_view(lv: Live, target: str, v: View, tags: dict[str, str]):
+    lv.sql(icm2mv.ddl(target, v.name, v.spec))
+    for k, val in tags.items():
+        _tag_view(lv, target, v.name, k, val)
+
+
 def _tag_view(lv: Live, target: str, view: str, key: str, value: str):
     name = f"{target}.{view}"
     if value:
@@ -476,11 +492,20 @@ def _tag_view(lv: Live, target: str, view: str, key: str, value: str):
 def _upsert_agent(lv: Live, onto: Ontology, target: str):
     specs = {v.name: v.spec for v in onto.views}
     space = icm2mv.genie_space(onto.sem, target, specs)
-    return icm2mv.upsert_space(lv.w, lv.warehouse, onto.agent.title, space, None)
+    lv.agent_id = icm2mv.upsert_space(lv.w, lv.warehouse, onto.agent.title, space, None)
+    return lv.agent_id
 
 
 def _tag_agent(lv: Live, ag: Agent):
-    sid = lv.genie_id(ag.title)
+    # A new space can take a few seconds to show up in list_spaces, so use the id the
+    # upsert returned and only look it up when this run did not create it.
+    sid = getattr(lv, "agent_id", None)
+    for _ in range(10):
+        if sid:
+            break
+        sid = lv.genie_id(ag.title)
+        if not sid:
+            time.sleep(3)
     if not sid:
         raise RuntimeError(f"Genie Agent '{ag.title}' not found")
     have = lv.genie_tags(sid)

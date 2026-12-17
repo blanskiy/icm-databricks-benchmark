@@ -1,0 +1,3 @@
+/api/2.1/tag-policies OK 5 keys: ['account_id', 'assignment_locked', 'description', 'id', 'tag_key']
+/api/2.0/domains OK 2 keys: ['description', 'display_name', 'domain_id', 'effective_draft', 'name', 'subtitle', 'tag_key']
+/api/2.0/knowledge/pages OK 0 keys: []

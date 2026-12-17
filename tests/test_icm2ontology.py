@@ -58,6 +58,8 @@ class FakeAPI:
             if method == "PATCH":
                 self.pages[name].update(body)
             return self.pages[name]
+        if path == "/api/2.0/entity-tag-assignments" and method == "POST":
+            return body
         raise AssertionError(f"unexpected call {method} {path}")
 
 
@@ -159,3 +161,33 @@ def test_drift_finds_ui_edits(onto):
     assert drift2 == ["Page dev_Sales / Churn: draft Page from the UI or an agent"]
     prop = onto_mod.proposal(api.pages["pages/x"], "dev_Sales", "dev_")
     assert "title: Churn" in prop and "domain: Sales" in prop
+
+
+def test_footer_names_repo_path(onto):
+    pg = next(p for p in onto.pages if p.title == "Net revenue")
+    assert pg.source == "toolkit/icm2mv/example/semantic/metrics.md"
+    hand = next(p for p in onto.pages if p.title == "TPC-H sample data")
+    assert hand.source == "toolkit/icm2ontology/example/ontology/pages/tpch-data-source.md"
+
+
+def test_tag_agent_uses_id_from_upsert(onto):
+    """list_spaces lags after a create: tagging must not depend on finding the new space."""
+    live = FakeLive()
+    live.agent_id = "space123"
+    live.genie_id = lambda title: pytest.fail("should not look the space up")
+    live.genie_tags = lambda sid: {}
+    onto_mod._tag_agent(live, onto.agent)
+    posts = [c for c in live.api.calls if c[1] == "/api/2.0/entity-tag-assignments"]
+    assert len(posts) == len(onto.agent.domains) + (1 if onto.agent.certified else 0)
+
+
+def test_view_replace_sets_tags_again(onto):
+    """CREATE OR REPLACE drops view tags, so the replace step must tag the view after it."""
+    live = FakeLive()
+    stmts = []
+    live.sql = stmts.append
+    v = next(v for v in onto.views if v.name == "dev_orders_metrics")
+    tags = {onto_mod.MANAGED_TAG: "icm2ontology", "dev_Sales": "", onto_mod.CERT_TAG: "certified"}
+    onto_mod._replace_view(live, TARGET, v, tags)
+    assert stmts[0].upper().lstrip().startswith("CREATE OR REPLACE")
+    assert len(stmts) == 4 and all("SET TAGS" in s for s in stmts[1:])
