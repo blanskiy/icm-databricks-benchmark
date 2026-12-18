@@ -155,3 +155,18 @@ files, match or beat G2? The locked arms are unchanged.
   attached to a Genie space; term definitions sit in the metric view comments instead.
 - Runs: dev 15 x 1 (crash check, no tuning), then test 40 x 2 with `eval/run_genie.py --arm g3`
   and the same grader.
+
+## Addendum D: AMC, Agent Memory Checkpoints (added after lock, approved by Bruce 18 Dec)
+
+Question: as an agent's notes folder grows, does AMC keep answers right with a flat reading
+load, against all notes, the last 20 notes, or an LLM-rewritten summary? The locked arms are
+unchanged.
+
+- 200 seeded synthetic notes (`addendum/amc/timeline.py`), 16 rule events. 20 questions asked
+  after note 25, 50, 100, 200, with gold SQL for the rules in force and stale SQL for older
+  rule values (`questions.py`). 2 repeats.
+- Memories rolled up every 10 notes by Claude Sonnet 5.5 (`memory.py`): AMC v1.0 (amc.py
+  v1.0.0), AMC v1.1 (ledger by topic, delta only; amc.py from PR #3), plain summary. Gate
+  automatic and recorded in `approved_by`.
+- Arms: none, window, full, summary, amc, amc_ledger, amc_topics (`run_amc.py`). One SQL call,
+  one retry on error, prompt caching on. Budget cap $25. Results: `results/addendum_amc.md`.
