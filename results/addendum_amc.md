@@ -100,10 +100,55 @@ about $2.5, memory arms about $6).
   hashes, a verified change report per checkpoint, and an archive of every note.
   The known failure of rewritten summaries (facts drift or drop over many rewrites) did not
   appear at this scale.
-- The notes are synthetic, and there is one memory build per arm. A larger or harder test
-  (more notes, rules that change many times, conflicting topics) could separate AMC from a
-  summary. It has not been run.
+- The notes are synthetic, and there is one memory build per arm.
 - The gate was automatic. The human-review part of AMC was not tested.
 
+## Stress test (approved by Bruce 18 Dec, +$15)
+
+Goal: try to make the plain summary fail. Same code, `AMC_SCENARIO=stress`:
+600 notes (about 220k tokens), 16 rules instead of 8, 50 rule events, some rules changed
+four or five times, two proposals never decided, more decoys (wrong claims, one-off lists).
+Four rules were set early (notes 35 to 130) and never mentioned again, so they had to survive
+about 50 roll-ups. Memory budget 2,000 tokens for every memory. 60 roll-ups per memory.
+20 questions after note 300 and 600, 2 repeats, 80 answers per arm.
+
+| Arm | Accuracy | Stale errors | Prompt tokens at 600 notes | $/answer at 600, cached as run | $/answer at 600, no caching |
+| --- | --- | --- | --- | --- | --- |
+| window | 11.3% | 38.8% | 11,334 | $0.0081 | $0.0288 |
+| full | **100%** | 0% | **220,858** | $0.0412 | $0.4474 |
+| summary | **100%** | 0% | 9,880 | $0.0062 | $0.0242 |
+| amc (v1.0) | **100%** | 0% | 8,664 | **$0.0052** | $0.0210 |
+| amc_ledger (v1.1) | **100%** | 0% | 7,800 | $0.0054 | $0.0196 |
+| amc_topics (v1.1) | **100%** | 0% | **6,550** | $0.0127 | **$0.0172** |
+
+| Memory (60 roll-ups) | Prompt tokens | Output tokens | Cost | Verify failures | Size at 600 notes |
+| --- | --- | --- | --- | --- | --- |
+| AMC v1.0 | 631,113 | 270,234 | $3.96 | 0 of 60 | 6,488 chars |
+| AMC v1.1 | 351,598 | 41,987 | **$1.12** | 0 of 60 | **4,955 chars** |
+| summary | 416,329 | 213,064 | $2.96 | not checked | 8,627 chars (over its 8,000 limit) |
+
+Stress spend: $13.66. Addendum total: $26.11.
+
+What the stress test shows:
+- **The summary still did not fail.** Sonnet 5.5 kept all 16 rules right, including the four
+  old ones, through 60 rewrites. On accuracy, this benchmark cannot tell AMC from a good
+  summary. The drift reported in the literature needs harder conditions than these, or a
+  weaker model.
+- **The size gap grows with the folder.** At 600 notes AMC reads 25 times fewer tokens than
+  the full folder (8.7k vs 220.9k) and is 21 times cheaper per answer without caching, 8 times
+  with it. AMC's load rose only from 7.4k to 8.7k tokens while the folder doubled.
+- **v1.1 is the cheapest memory to keep.** Its 60 roll-ups cost $1.12, against $3.96 for v1.0
+  and $2.96 for the summary, and it produced the smallest memory. All 120 AMC checkpoints
+  passed verify on the first try.
+- **Only AMC checks its own limits.** The summary ended 8% over the size limit it was given;
+  nothing caught that. AMC's verify step enforces the budget and the fact rules by script.
+
+## Bottom line
+
+AMC's proven value on this benchmark is a flat, small and cheap memory with an audit trail,
+not higher accuracy than a careful LLM summary. Questions a summary cannot answer by design,
+such as "what was the rule on a past date" (AMC keeps every superseded fact with its source and
+version), were not tested and are the clearest next test.
+
 Raw rows: `addendum/amc/results/raw/`. Memory folders, ledgers, archives and change reports:
-`addendum/amc/memory/`. Build log: `addendum/amc/results/memory_build_log.txt`.
+`addendum/amc/memory/` and `addendum/amc/memory_stress/`. Build log: `addendum/amc/results/memory_build_log.txt`.
