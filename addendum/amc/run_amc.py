@@ -4,10 +4,10 @@ Arms (what the agent reads besides the reference files metrics.md, rules.md, sch
     none     nothing else (control: the original rulebook only)
     full     every note up to the snapshot
     window   the last 20 notes
-    amc      the AMC checkpoint.md (prose written by the LLM) plus the notes after it
-    amc_ledger  the same checkpoint, read as a view rendered from checkpoint.json, plus newer notes
-    amc_topics  the same ledger, split by topic: one small call picks the topics, then the agent
-             loads only those slices plus the newer notes
+    amc      AMC v1.0: the prose checkpoint.md written by the LLM, plus the notes after it
+    amc_ledger  AMC v1.1: checkpoint.md generated from the key-value ledger, plus newer notes
+    amc_topics  AMC v1.1, split by topic: one small call picks the topics, then the agent
+             loads only those ledger slices plus the newer notes
     summary  the LLM-rewritten summary.md plus the notes after it
 
 One model call writes the SQL. If the SQL fails, the agent gets the error and one more try.
@@ -68,7 +68,8 @@ def memory_text(arm, n):
     return (MEM / "contexts" / f"{arm}_n{n:03d}.md").read_text(encoding="utf-8")
 
 
-ROUTE = """Pick the memory topics needed to answer the question correctly. Topics: {topics}.
+ROUTE = """Pick the memory topics needed to answer the question correctly.
+Topics: {topics}.
 Pick every topic whose rules could change the SQL (time periods, metric definitions, segments,
 rounding). Reply with ONLY a JSON list of topic names."""
 
@@ -76,7 +77,7 @@ rounding). Reply with ONLY a JSON list of topic names."""
 def route(env, question, usage):
     resp = env.client.chat.completions.create(
         model=env.endpoint, max_tokens=MAX_TOKENS,
-        messages=[{"role": "system", "content": ROUTE.format(topics=", ".join(TOPICS))},
+        messages=[{"role": "system", "content": ROUTE.format(topics="; ".join(f"{t} ({d})" for t, d in TOPICS.items()))},
                   {"role": "user", "content": question}])
     usage.add(resp)
     text = text_of(resp.choices[0].message.content)
@@ -91,11 +92,11 @@ def route(env, question, usage):
 def topics_memory(n, topics):
     d = json.loads((MEM / "contexts" / f"amc_topics_n{n:03d}.json").read_text(encoding="utf-8"))
     led = ""
-    if d["head"]:
+    if d["through"]:
         led = (f"# Memory ledger, topics: {', '.join(topics) or 'none'} "
-               f"(approved state of notes 0001-{d['through']:04d})\n\n" + d["head"] + "\n\n"
-               + "\n\n".join(d["slices"][t] for t in topics if t in d["slices"]))
-    return led + "\n\n# Newer notes\n\n" + d["tail"]
+               f"(generated from the approved ledger, notes 0001-{d['through']:04d})\n\n"
+               + "\n".join(d["slices"][t] for t in sorted(topics) if t in d["slices"]))
+    return led + d["tail"]
 
 
 def context(arm, n, mem=None):

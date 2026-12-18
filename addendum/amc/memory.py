@@ -1,26 +1,28 @@
-"""Addendum D (AMC): grow the notes folder one note at a time and keep two kinds of memory.
+"""Addendum D (AMC): grow the notes folder one note at a time and keep three kinds of memory.
 
-- amc:     AMC v1.0. Every 10 new notes Claude writes a checkpoint draft (fact operations plus
-           checkpoint.md). A script merges the operations into checkpoint.json, amc.py verify
-           checks the draft, and amc.py promote puts it live. If verify fails, Claude gets the
-           errors and tries again (at most 2 more times). The gate is automatic in this test:
-           approved_by says so. No human looked at the drafts before they went live.
-- amc_ledger: the same roll-ups, but the agent reads a view rendered by a script from the
-           live checkpoint.json (active facts, grouped by topic) instead of the LLM's prose
-           checkpoint.md. Ledger as the source of truth, Markdown as a view (Bruce, 18 Dec).
-           This isolates one thing: prose written by the LLM vs a view built from the ledger.
-- amc_topics: the same ledger, split by topic. The agent first picks the topics a question
-           needs and loads only those slices (Bruce, 18 Dec: "splitting the ledger by topics").
-- summary: the common pattern. Every 10 new notes Claude rewrites its own summary.md from the
-           old summary plus the new notes. No fact list, no script check, no gate.
+- amc (v1.0):  every 10 new notes Claude writes fact operations plus a prose checkpoint.md.
+               A script merges the operations into checkpoint.json, amc10.py verify checks the
+               draft, amc10.py promote puts it live. The agent reads the prose checkpoint.md.
+- amc11 (v1.1): every 10 new notes Claude writes only _checkpoint_draft/delta.jsonl (topic, add,
+               update, drop, skip ops on key-value facts). amc11.py verify applies it in memory
+               and checks it; promote applies it to the per-topic JSONL ledger (stable ids,
+               hashes) and regenerates checkpoint.md from the ledger. Bruce's design, 18 Dec.
+               Two arms read it: amc_ledger (the whole generated view) and amc_topics (only the
+               topics a question needs, picked by a small routing call).
+- summary:     the common pattern. Every 10 new notes Claude rewrites its own summary.md from
+               the old summary plus the new notes. No fact list, no script check, no gate.
 
-At each snapshot (after note 25, 50, 100, 200) the text the agent would read is saved:
-    memory/contexts/amc_n025.md, summary_n025.md, ...
+For both AMC versions, if verify fails Claude gets the errors and tries again (at most 2 more
+times). The gate is automatic in this test and approved_by says so: no human looked at the
+drafts before they went live.
 
-    python -m addendum.amc.memory [--endpoint ...]
+At each snapshot (after note 25, 50, 100, 200) the text each arm reads is saved in
+memory/contexts/.
 
-Writes memory/amc/ (the live AMC folder with _archive/), memory/summary/, memory/contexts/,
-and memory/build_log.jsonl (tokens per roll-up call).
+    python -m addendum.amc.memory [--endpoint ...] [--upto 200]
+
+Writes memory/amc/, memory/amc11/ (live folders with _archive/), memory/summary/,
+memory/contexts/ and memory/build_log.jsonl (tokens per roll-up call).
 """
 
 import argparse
@@ -30,7 +32,8 @@ import shutil
 import time
 from pathlib import Path
 
-from addendum.amc import amc as AMC
+from addendum.amc import amc10 as AMC
+from addendum.amc import amc11 as AMC11
 from addendum.amc.questions import SNAPSHOTS
 from addendum.amc.timeline import build as build_notes
 
@@ -40,8 +43,18 @@ EVERY = 10            # AMC default: a checkpoint is due at 10 new files
 TOKEN_BUDGET = 3000   # checkpoint.md and summary.md limit (chars / 4)
 MAX_OUT = 16000
 GATE = "auto (benchmark run, no human review)"
-TOPICS = ["fiscal year", "net revenue", "gross revenue", "express shipping", "priority accounts",
-          "region groups", "late lines", "rounding and output", "other rules", "team and operations"]
+TOPICS = {
+    "fiscal_year": "When the fiscal year starts and how fiscal years are counted",
+    "net_revenue": "How net revenue is defined",
+    "gross_revenue": "How gross revenue is defined",
+    "express_shipping": "Which ship modes count as express",
+    "priority_accounts": "Which customers are priority accounts",
+    "region_groups": "How regions map to region groups (Americas, EMEA, APAC, ...)",
+    "late_lines": "When a line counts as late, and on-time rate",
+    "rounding_output": "Rounding and output format rules",
+    "other_rules": "Any other business rule or definition",
+    "team_ops": "Team, jobs, access and other non-rule facts that still matter",
+}
 
 AMC_SYSTEM = f"""You run the AMC checkpoint step for one memory folder.
 AMC = Agent Memory Checkpoints, spec v1.0. The folder holds a data team's project notes.
@@ -53,8 +66,7 @@ and the new notes, oldest first. Write the fact operations and the new checkpoin
 
 Fact rules:
 - Keep every fact. Never remove one. You can only add facts or change their status.
-- New fact: op "add" with the next free id (F001, F002, ...), its text, its source file and a
-  topic. The topic MUST be one of: {", ".join(TOPICS)}.
+- New fact: op "add" with the next free id (F001, F002, ...), its text and its source file.
   A note with only routine content (run logs, standups, access requests) still needs one fact:
   add it with status "dropped" and reason "routine, no lasting effect".
 - Changed fact: op "change" with the same id, the new text and the new source.
@@ -72,8 +84,7 @@ checkpoint.md:
 
 Reply with ONLY one JSON object:
 {{"ops": [
-  {{"op": "add", "id": "F012", "text": "...", "source": ["0012-name.md"], "status": "active",
-    "topic": "fiscal year"}},
+  {{"op": "add", "id": "F012", "text": "...", "source": ["0012-name.md"], "status": "active"}},
   {{"op": "add", "id": "F013", "text": "...", "source": ["0013-name.md"], "status": "dropped",
     "reason": "routine, no lasting effect"}},
   {{"op": "change", "id": "F003", "text": "...", "source": ["0014-name.md"]}},
@@ -162,8 +173,6 @@ def merge(old, ops, version=0):
             seen.add(f["superseded_by"])
             f["superseded_by"] = facts[f["superseded_by"]]["superseded_by"]
     for f in facts.values():
-        if f.get("topic") not in TOPICS:
-            f["topic"] = "other rules"
         h = fact_hash(f)
         if f.get("hash") != h:
             f["hash"], f["changed_in"] = h, version
@@ -230,44 +239,87 @@ def summary_rollup(env, folder, log, n):
         shutil.move(str(p), str(arch / p.name))
 
 
-def topic_slices(data):
-    """Active facts by topic, as Markdown. Built by code from the ledger, not by the LLM."""
-    by_topic = {}
-    for f in data.get("facts", []):
-        if f.get("status") == "active":
-            by_topic.setdefault(f.get("topic") or "other rules", []).append(f)
-    return {t: f"## {t}\n" + "\n".join(
-        f"- [{f['id']}] {f['text']} (source: {', '.join(f['source'])})" for f in by_topic[t])
-        for t in TOPICS if t in by_topic}
+AMC11_SYSTEM = """You run the AMC v1.1 checkpoint step for one memory folder.
+AMC = Agent Memory Checkpoints. The folder holds a data team's project notes. A data agent
+reads the ledger plus newer notes to answer SQL questions, so business rules must be exact.
+
+The ledger is a set of key-value facts, grouped by topic. It is the source of truth.
+You get the current ledger (active facts only) and the new notes, oldest first.
+Write ONLY the delta: one JSON object per line (JSONL), nothing else.
+
+Ops:
+{"op": "add", "topic": "<topic>", "key": "<key>", "value": "<the fact, exact>", "source": ["0012-name.md"]}
+{"op": "update", "topic": "<topic>", "key": "<existing key>", "value": "<new value>", "source": ["0050-name.md"], "reason": "<why>"}
+{"op": "drop", "topic": "<topic>", "key": "<existing key>", "source": ["0060-name.md"], "reason": "<why>"}
+{"op": "skip", "source": ["0013-name.md"], "reason": "<why the note has nothing lasting>"}
+
+Rules:
+- Topics (use only these): TOPIC_LIST
+- Keys: lowercase letters, digits, dot, dash, underscore. One active fact per topic + key.
+  Change a rule with "update" on its existing key, never with a second "add".
+- Write values so the agent can apply them without the note: exact numbers, codes and SQL.
+- A proposal is not a decision. Record a proposal only as its own key (for example
+  "proposal.fy_start") and do not change the rule until a note decides it. Drop the proposal
+  key when it is decided or rejected.
+- Every new note must appear in the source of at least one op. Routine notes get a "skip".
+"""
 
 
-def ledger_view(data, topics=None):
-    """checkpoint.md as a view of the ledger: active facts by topic (all, or only `topics`)."""
-    slices = topic_slices(data)
-    head = (f"Ledger v{data.get('version')}, covers notes through {data.get('covers_through', 0):04d}. "
-            "Active facts only.")
-    keep = [slices[t] for t in slices if topics is None or t in topics]
-    return head + "\n\n" + "\n\n".join(keep)
+def amc11_init(folder):
+    """An empty v1.1 ledger with the fixed topic list, so the LLM never has to create topics."""
+    led = AMC11.Ledger.empty(TOKEN_BUDGET)
+    for t, desc in TOPICS.items():
+        led.facts[t] = []
+        led.manifest["topics"][t] = {"description": desc}
+    led.save(folder)
+
+
+def amc11_rollup(env, folder, log, n):
+    led = AMC11.Ledger.load(folder)
+    pending = [p for _, p in AMC11.commits(folder, int(led.manifest["covers_through"]))]
+    system = AMC11_SYSTEM.replace("TOPIC_LIST", ", ".join(TOPICS))
+    user = ("# Current ledger (active facts)\n\n" + AMC11.render(led, title=False)
+            + "\n\n# New notes\n\n" + notes_block(pending))
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    draft = folder / AMC11.DRAFT
+    for attempt in (1, 2, 3):
+        text = chat(env, messages, log, "amc11", n, attempt)
+        lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip().startswith("{")]
+        draft.mkdir(exist_ok=True)
+        (draft / AMC11.DELTA).write_text("\n".join(lines) + "\n", encoding="utf-8")
+        ok, errors, _ = AMC11.verify(folder)
+        if ok:
+            ok, errors, msg = AMC11.promote(folder, GATE)
+            print("  " + msg)
+            return True
+        print(f"  verify failed ({len(errors)}): {errors[:3]}")
+        messages += [{"role": "assistant", "content": text or "(empty)"},
+                     {"role": "user", "content": "amc.py verify failed:\n" + "\n".join(
+                         f"- {e}" for e in errors[:40]) + "\nFix it. Reply with the full delta again."}]
+    shutil.rmtree(draft, ignore_errors=True)
+    print(f"  AMC v1.1 checkpoint through {n:04d} NOT promoted. The old ledger stays live.")
+    return False
 
 
 def tail(folder, after):
     return sorted(p for p in folder.glob("[0-9][0-9][0-9][0-9]-*.md") if int(p.name[:4]) > after)
 
 
-def save_contexts(n, amc_dir, sum_dir, ctx_dir):
+def save_contexts(n, amc_dir, amc11_dir, sum_dir, ctx_dir):
     _, through = AMC.current(amc_dir)
     ckpt = AMC.read_text(amc_dir / "checkpoint.md")
     amc_text = ((f"# Memory checkpoint (approved state of notes 0001-{through:04d})\n\n" + ckpt
                  if ckpt else "") + "\n\n# Newer notes\n\n" + notes_block(tail(amc_dir, through)))
     (ctx_dir / f"amc_n{n:03d}.md").write_text(amc_text, encoding="utf-8")
-    data, _ = AMC.current(amc_dir)
-    led = ((f"# Memory ledger view (approved state of notes 0001-{through:04d})\n\n" + ledger_view(data)
-            if data else "") + "\n\n# Newer notes\n\n" + notes_block(tail(amc_dir, through)))
-    (ctx_dir / f"amc_ledger_n{n:03d}.md").write_text(led, encoding="utf-8")
+    led = AMC11.Ledger.load(amc11_dir)
+    through11 = int(led.manifest["covers_through"])
+    newer = "\n\n# Newer notes\n\n" + notes_block(tail(amc11_dir, through11))
+    (ctx_dir / f"amc_ledger_n{n:03d}.md").write_text(
+        (AMC11.render(led) if through11 else "") + newer, encoding="utf-8")
     (ctx_dir / f"amc_topics_n{n:03d}.json").write_text(json.dumps({
-        "through": through, "head": data and ledger_view(data, topics=[]),
-        "slices": topic_slices(data) if data else {},
-        "tail": notes_block(tail(amc_dir, through))}, indent=1), encoding="utf-8")
+        "through": through11,
+        "slices": {t: AMC11.render(led, topics={t}, title=False) for t in TOPICS} if through11 else {},
+        "tail": newer}, indent=1), encoding="utf-8")
     st = json.loads((sum_dir / "state.json").read_text()) if (sum_dir / "state.json").exists() \
         else {"covers_through": 0}
     summ = AMC.read_text(sum_dir / "summary.md")
@@ -287,18 +339,20 @@ def main():
 
     if MEM.exists():
         shutil.rmtree(MEM)
-    amc_dir, sum_dir, ctx_dir = MEM / "amc", MEM / "summary", MEM / "contexts"
-    for d in (amc_dir, sum_dir, ctx_dir):
+    amc_dir, amc11_dir = MEM / "amc", MEM / "amc11"
+    sum_dir, ctx_dir = MEM / "summary", MEM / "contexts"
+    for d in (amc_dir, amc11_dir, sum_dir, ctx_dir):
         d.mkdir(parents=True)
+    amc11_init(amc11_dir)
     log = Log(MEM / "build_log.jsonl")
-    ok = fail = 0
+    ok = fail = ok11 = fail11 = 0
     for n, name, text in build_notes():
         if n > a.upto:
             break
-        for d in (amc_dir, sum_dir):
+        for d in (amc_dir, amc11_dir, sum_dir):
             (d / name).write_text(text, encoding="utf-8")
         if n in SNAPSHOTS:
-            save_contexts(n, amc_dir, sum_dir, ctx_dir)
+            save_contexts(n, amc_dir, amc11_dir, sum_dir, ctx_dir)
             print(f"snapshot {n}: contexts saved")
         _, through = AMC.current(amc_dir)
         if len(AMC.commits(amc_dir, through)) >= EVERY:
@@ -306,11 +360,18 @@ def main():
                 ok += 1
             else:
                 fail += 1
+        led = AMC11.Ledger.load(amc11_dir)
+        if len(AMC11.commits(amc11_dir, int(led.manifest["covers_through"]))) >= EVERY:
+            if amc11_rollup(env, amc11_dir, log, n):
+                ok11 += 1
+            else:
+                fail11 += 1
         st = json.loads((sum_dir / "state.json").read_text()) if (sum_dir / "state.json").exists() \
             else {"covers_through": 0}
         if n - st["covers_through"] >= EVERY:
             summary_rollup(env, sum_dir, log, n)
-    print(f"AMC checkpoints promoted: {ok}, not promoted: {fail}")
+    print(f"AMC v1.0 checkpoints promoted: {ok}, not promoted: {fail}")
+    print(f"AMC v1.1 checkpoints promoted: {ok11}, not promoted: {fail11}")
 
 
 if __name__ == "__main__":
