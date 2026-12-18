@@ -17,51 +17,20 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 SNAPSHOTS = [25, 50, 100, 200]
 
-L = "samples.tpch.lineitem l"
-J_CUST = ("JOIN samples.tpch.orders o ON l.l_orderkey = o.o_orderkey "
-          "JOIN samples.tpch.customer c ON o.o_custkey = c.c_custkey")
-J_REGION = (J_CUST + " JOIN samples.tpch.nation n ON c.c_nationkey = n.n_nationkey "
-            "JOIN samples.tpch.region r ON n.n_regionkey = r.r_regionkey")
-
-
-def q(items):
-    return ", ".join(f"'{x}'" for x in items)
-
-
-def fy(s, year):
-    return f"YEAR(ADD_MONTHS(l.l_shipdate, {s['fy_offset']})) = {year}"
-
-
-def net_filter(s):
-    return "l.l_returnflag <> 'R'" if s["net_excludes_returns"] else "TRUE"
-
-
-def money(s, expr):
-    return f"ROUND({expr}, {s['money_decimals']})"
-
-
-def express(s):
-    return f"l.l_shipmode IN ({q(s['express'])})"
-
-
-def priority(s):
-    return f"c.c_acctbal > {s['priority_bal']} AND c.c_mktsegment IN ({q(s['priority_segments'])})"
-
-
-def late(s):
-    if s["late_grace_days"]:
-        return f"l.l_receiptdate > DATE_ADD(l.l_commitdate, {s['late_grace_days']})"
-    return "l.l_receiptdate > l.l_commitdate"
-
-
-def region_group(s):
-    africa = ("WHEN r.r_name = 'AFRICA' THEN 'Africa' " if "AFRICA" not in s["emea"] else "")
-    return ("CASE WHEN r.r_name = 'AMERICA' THEN 'Americas' "
-            f"WHEN r.r_name IN ({q(s['emea'])}) THEN 'EMEA' "
-            "WHEN r.r_name = 'ASIA' THEN 'APAC' " + africa + "END")
-
-
-NET = "SUM(l.l_extendedprice * (1 - l.l_discount))"
+from addendum.amc.sql import (  # noqa: F401
+    J_CUST,
+    J_REGION,
+    NET,
+    L,
+    express,
+    fy,
+    late,
+    money,
+    net_filter,
+    priority,
+    q,
+    region_group,
+)
 
 # id, question, rules it depends on, SQL builder
 TEMPLATES = [
@@ -143,6 +112,13 @@ TEMPLATES = [
      lambda s: f"SELECT {money(s, NET)} AS net_revenue FROM {L} {J_REGION} "
                f"WHERE r.r_name = 'ASIA' AND {net_filter(s)} AND YEAR(l.l_shipdate) = 1994"),
 ]
+
+
+from addendum.amc.timeline import SCENARIO  # noqa: E402
+
+if SCENARIO == "stress":  # 20 harder questions after note 300 and 600: see stress_questions.py
+    from addendum.amc.stress_questions import DATA_DIR, SNAPSHOTS, TEMPLATES  # noqa: E402,F811
+    DATA = HERE / DATA_DIR
 
 
 def stale_sqls(sql_fn, rules, n):

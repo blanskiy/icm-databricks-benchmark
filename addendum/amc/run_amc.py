@@ -14,7 +14,7 @@ One model call writes the SQL. If the SQL fails, the agent gets the error and on
 Prompt caching is on for every arm (cache_control on the context block). Costs are reported
 both as billed and as if nothing was cached.
 
-    python -m addendum.amc.run_amc --arm amc [--snapshots 25,50] [--ids q01,q02] [--repeats 2]
+    [AMC_SCENARIO=stress] python -m addendum.amc.run_amc --arm amc [--snapshots 25,50] [--ids q01,q02] [--repeats 2]
                                    [--budget 30]
 """
 
@@ -29,7 +29,7 @@ import mlflow
 import settings
 from addendum.amc.memory import MEM, TOPICS, notes_block
 from addendum.amc.questions import DATA, SNAPSHOTS
-from addendum.amc.timeline import NOTES
+from addendum.amc.timeline import NOTES, SCENARIO
 from addendum.scale.agents import ScaleUsage
 from addendum.scale.run_scale import row_cost
 from agents.common import ROOT, Env, parse_final, ref, text_of
@@ -141,9 +141,8 @@ def spent():
     total = 0.0
     for f in glob.glob(str(ROOT / "results" / "raw" / "amc-*.jsonl")):
         total += sum(json.loads(x).get("usd", 0) for x in open(f, encoding="utf-8") if x.strip())
-    build = MEM / "build_log.jsonl"
-    if build.exists():
-        total += sum(row_cost(json.loads(x)) for x in build.read_text().splitlines() if x.strip())
+    for build in glob.glob(str(MEM.parent / "memory*" / "build_log.jsonl")):
+        total += sum(row_cost(json.loads(x)) for x in open(build, encoding="utf-8") if x.strip())
     return total
 
 
@@ -166,12 +165,13 @@ def main():
     mlflow.set_experiment(experiment())
     env = Env(settings.claude_endpoint())
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
-    name = f"amc-{a.arm}-{stamp}"
+    name = f"amc-{'stress-' if SCENARIO == 'stress' else ''}{a.arm}-{stamp}"
     out_path = ROOT / "results" / "raw" / f"{name}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows, stopped = [], False
     with mlflow.start_run(run_name=name), out_path.open("w", encoding="utf-8") as out:
         mlflow.log_params({"arm": a.arm, "snapshots": a.snapshots, "repeats": a.repeats,
+                           "scenario": SCENARIO,
                            "addendum": "D_amc"})
         for rep in range(1, a.repeats + 1):
             for q in qs:

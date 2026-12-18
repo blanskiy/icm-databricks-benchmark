@@ -18,4 +18,12 @@ Vendored reference code (MIT, Bruce Lanskiy, github.com/blanskiy/agent-memory-ch
 - `amc10.py`: release v1.0.0 (DOI 10.5281/zenodo.25389434).
 - `amc11.py`: v1.1 from PR #3 (branch claude/amc-v1.1), file sha256 prefix 47bac468f13f4767.
 
+## Stress scenario
+
+Set `AMC_SCENARIO=stress` to run the same code on a harder set: 600 notes, 16 rules, 50 rule
+events, a 2,000-token memory budget, and 20 questions after note 300 and 600
+(`stress_timeline.py`, `stress_questions.py`). Four rules are set early and never touched
+again, to test whether a memory keeps old facts through about 50 roll-ups. Output goes to
+`notes_stress/`, `data_stress/`, `memory_stress/` and `results/raw/amc-stress-*`.
+
 The notes are synthetic. Results are in `results/addendum_amc.md` once the runs are done.

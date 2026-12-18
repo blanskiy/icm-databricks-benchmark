@@ -35,6 +35,7 @@ from pathlib import Path
 from addendum.amc import amc10 as AMC
 from addendum.amc import amc11 as AMC11
 from addendum.amc.questions import SNAPSHOTS
+from addendum.amc.timeline import SCENARIO
 from addendum.amc.timeline import build as build_notes
 
 HERE = Path(__file__).resolve().parent
@@ -43,7 +44,7 @@ EVERY = 10            # AMC default: a checkpoint is due at 10 new files
 TOKEN_BUDGET = 3000   # checkpoint.md and summary.md limit (chars / 4)
 MAX_OUT = 16000
 GATE = "auto (benchmark run, no human review)"
-TOPICS = {
+TOPICS_BASE = {
     "fiscal_year": "When the fiscal year starts and how fiscal years are counted",
     "net_revenue": "How net revenue is defined",
     "gross_revenue": "How gross revenue is defined",
@@ -55,6 +56,17 @@ TOPICS = {
     "other_rules": "Any other business rule or definition",
     "team_ops": "Team, jobs, access and other non-rule facts that still matter",
 }
+TOPICS = dict(TOPICS_BASE)
+if SCENARIO == "stress":
+    MEM = HERE / "memory_stress"
+    TOKEN_BUDGET = 2000   # same limit for v1.0, v1.1 and summary: 16 rules must fit
+    TOPICS.update({
+        "orders": "Order definitions: large orders, urgent orders",
+        "lines": "Line definitions: bulk lines, discounted lines",
+        "markets": "Core markets and other customer-nation groups",
+        "products": "Part definitions: small parts, premium brands",
+        "customers": "Customer definitions other than priority accounts, such as VIP customers",
+    })
 
 AMC_SYSTEM = f"""You run the AMC checkpoint step for one memory folder.
 AMC = Agent Memory Checkpoints, spec v1.0. The folder holds a data team's project notes.
@@ -262,6 +274,7 @@ Rules:
   "proposal.fy_start") and do not change the rule until a note decides it. Drop the proposal
   key when it is decided or rejected.
 - Every new note must appear in the source of at least one op. Routine notes get a "skip".
+- The generated checkpoint.md must stay under BUDGET_CHARS characters, so keep values short.
 """
 
 
@@ -277,7 +290,8 @@ def amc11_init(folder):
 def amc11_rollup(env, folder, log, n):
     led = AMC11.Ledger.load(folder)
     pending = [p for _, p in AMC11.commits(folder, int(led.manifest["covers_through"]))]
-    system = AMC11_SYSTEM.replace("TOPIC_LIST", ", ".join(TOPICS))
+    system = (AMC11_SYSTEM.replace("TOPIC_LIST", ", ".join(TOPICS))
+              .replace("BUDGET_CHARS", str(TOKEN_BUDGET * 4)))
     user = ("# Current ledger (active facts)\n\n" + AMC11.render(led, title=False)
             + "\n\n# New notes\n\n" + notes_block(pending))
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]

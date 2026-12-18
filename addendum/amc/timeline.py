@@ -10,6 +10,7 @@ Everything is seeded, so the folder is the same on every machine.
 """
 
 import datetime
+import os
 import random
 from pathlib import Path
 
@@ -110,6 +111,10 @@ EVENTS = [
      "- Decision: the late grace period is now 3 days, not 2.\n"
      "  SQL: `l_receiptdate > DATE_ADD(l_commitdate, 3)`."),
 ]
+
+SCENARIO = os.environ.get("AMC_SCENARIO", "base")
+if SCENARIO == "stress":  # 600 notes, 16 rules: see stress_timeline.py
+    from addendum.amc.stress_timeline import BASE, EVENTS, N_NOTES, NOTES, SEED  # noqa: F811
 
 PEOPLE = ["Raj", "Dana", "Mia", "Lee", "Sofia", "Ken", "Omar", "Priya", "Tom", "Ana"]
 
