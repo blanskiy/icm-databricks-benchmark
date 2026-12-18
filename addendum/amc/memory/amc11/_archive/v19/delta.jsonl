@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0181-one-off.md"], "reason": "Ad hoc requests that restate existing rules (express stays AIR only, no currency conversion, nation table as is, priority threshold unchanged). The 6,000 marketing list is a one-off. Nothing new."}
+{"op": "skip", "source": ["0182-standup.md"], "reason": "Routine standup. The analysts access grant is already in the ledger (access.analysts)."}
+{"op": "skip", "source": ["0183-question.md"], "reason": "User Q&A that restates existing rules (gross margin, customer region). Nothing new."}
+{"op": "skip", "source": ["0184-run-log.md"], "reason": "Run log and job stats only. No lasting rule."}
+{"op": "add", "topic": "rounding_output", "key": "money.whole_dollars", "value": "Round money amounts to whole dollars (0 decimals) in every answer (decided 2026-09-18 by finance). SQL: ROUND(amount, 0).", "source": ["0185-finance-whole-dollars.md"]}
+{"op": "add", "topic": "rounding_output", "key": "rates.decimals", "value": "Rates (for example on-time rate) keep 4 decimals. SQL: ROUND(rate, 4).", "source": ["0185-finance-whole-dollars.md"]}
+{"op": "skip", "source": ["0186-standup.md"], "reason": "Routine standup. No lasting rule."}
+{"op": "skip", "source": ["0187-standup.md"], "reason": "Routine standup. The currency rule is already in the ledger."}
+{"op": "skip", "source": ["0188-planning.md"], "reason": "Planning ideas with no decisions. The currency rule is already in the ledger."}
+{"op": "skip", "source": ["0189-standup.md"], "reason": "Routine standup. No lasting rule."}
+{"op": "skip", "source": ["0190-planning.md"], "reason": "Planning ideas with no decisions, plus routine job stats."}

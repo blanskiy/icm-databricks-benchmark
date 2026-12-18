@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0131-access.md"], "reason": "Access grants and denial match the existing access.analysts fact; rest is routine job runs and a secret rotation."}
+{"op": "skip", "source": ["0132-question.md"], "reason": "Routine user Q&A and job runs; no new rule."}
+{"op": "skip", "source": ["0133-question.md"], "reason": "Routine Q&A restating existing rules (customer region, gross margin follows net revenue); nothing new."}
+{"op": "skip", "source": ["0134-standup.md"], "reason": "Sales request to count SHIP as express was not decided; current rule stays. Rest is routine."}
+{"op": "skip", "source": ["0135-standup.md"], "reason": "Routine standup with scheduling and job runs only."}
+{"op": "skip", "source": ["0136-question.md"], "reason": "Routine Q&A; the one-time 3-decimal audit report does not change the normal rounding rule."}
+{"op": "skip", "source": ["0137-question.md"], "reason": "Routine Q&A and job runs; no new rule."}
+{"op": "skip", "source": ["0138-run-log.md"], "reason": "Routine run log with cost, row counts and job runs; nothing lasting."}
+{"op": "skip", "source": ["0139-access.md"], "reason": "Write access denial repeats the existing access.analysts fact; rest is routine."}
+{"op": "add", "topic": "fiscal_year", "key": "proposal.fy_start_july", "value": "PROPOSAL only, not decided: Finance proposes the fiscal year start on 1 July after the merger. Waiting for board approval. The current rule (fiscal year starts 1 April) stays in force until a note decides otherwise.", "source": ["0140-finance-proposal-july.md"]}

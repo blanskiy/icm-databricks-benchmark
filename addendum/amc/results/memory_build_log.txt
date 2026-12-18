@@ -1,0 +1,107 @@
+2026/12/18 08:25:45 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+  amc through 0010 try 1: 4906+3285 tok, 22.1s
+Checkpoint v1 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v1.
+  amc11 through 0010 try 1: 5011+1506 tok, 11.8s
+  Checkpoint v1 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v1. Topics rewritten: other_rules, region_groups, team_ops.
+  summary through 0010 try 1: 4270+1435 tok, 10.1s
+  amc through 0020 try 1: 5729+2819 tok, 18.6s
+Checkpoint v2 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v2.
+  amc11 through 0020 try 1: 5037+889 tok, 6.0s
+  Checkpoint v2 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v2. Topics rewritten: fiscal_year.
+  summary through 0020 try 1: 4905+1970 tok, 11.4s
+snapshot 25: contexts saved
+  amc through 0030 try 1: 5625+2639 tok, 14.9s
+Checkpoint v3 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v3.
+  amc11 through 0030 try 1: 4690+693 tok, 4.7s
+  Checkpoint v3 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v3. Topics rewritten: express_shipping.
+  summary through 0030 try 1: 4845+1401 tok, 7.8s
+  amc through 0040 try 1: 5981+3102 tok, 18.1s
+Checkpoint v4 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v4.
+  amc11 through 0040 try 1: 4908+991 tok, 7.0s
+  Checkpoint v4 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v4. Topics rewritten: net_revenue.
+  summary through 0040 try 1: 5117+2264 tok, 13.6s
+snapshot 50: contexts saved
+  amc through 0050 try 1: 6652+2921 tok, 17.1s
+Checkpoint v5 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v5.
+  amc11 through 0050 try 1: 5180+943 tok, 6.5s
+  Checkpoint v5 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v5. Topics rewritten: express_shipping.
+  summary through 0050 try 1: 5522+1794 tok, 9.7s
+  amc through 0060 try 1: 6956+3954 tok, 21.0s
+Checkpoint v6 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v6.
+  amc11 through 0060 try 1: 5418+636 tok, 4.5s
+  Checkpoint v6 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v6. Topics rewritten: none.
+  summary through 0060 try 1: 5899+2386 tok, 12.9s
+  amc through 0070 try 1: 7039+4376 tok, 24.4s
+Checkpoint v7 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v7.
+  amc11 through 0070 try 1: 5058+979 tok, 6.6s
+  Checkpoint v7 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v7. Topics rewritten: priority_accounts.
+  summary through 0070 try 1: 5694+2809 tok, 13.8s
+  amc through 0080 try 1: 7911+4754 tok, 26.5s
+Checkpoint v8 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v8.
+  amc11 through 0080 try 1: 5578+1024 tok, 6.8s
+  Checkpoint v8 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v8. Topics rewritten: region_groups.
+  summary through 0080 try 1: 6387+3147 tok, 16.9s
+  amc through 0090 try 1: 8230+5508 tok, 29.0s
+Checkpoint v9 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v9.
+  amc11 through 0090 try 1: 5353+850 tok, 6.0s
+  Checkpoint v9 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v9. Topics rewritten: fiscal_year.
+  summary through 0090 try 1: 6187+3033 tok, 15.7s
+snapshot 100: contexts saved
+  amc through 0100 try 1: 8895+5540 tok, 30.2s
+Checkpoint v10 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v10.
+  amc11 through 0100 try 1: 5578+633 tok, 4.3s
+  Checkpoint v10 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v10. Topics rewritten: fiscal_year.
+  summary through 0100 try 1: 6394+2905 tok, 15.8s
+  amc through 0110 try 1: 9285+6326 tok, 34.3s
+Checkpoint v11 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v11.
+  amc11 through 0110 try 1: 5520+720 tok, 5.3s
+  Checkpoint v11 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v11. Topics rewritten: express_shipping.
+  summary through 0110 try 1: 6352+2506 tok, 11.4s
+  amc through 0120 try 1: 9903+5633 tok, 26.9s
+Checkpoint v12 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v12.
+  amc11 through 0120 try 1: 5612+552 tok, 3.8s
+  Checkpoint v12 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v12. Topics rewritten: none.
+  summary through 0120 try 1: 6496+3004 tok, 15.5s
+  amc through 0130 try 1: 10038+7254 tok, 37.9s
+Checkpoint v13 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v13.
+  amc11 through 0130 try 1: 5454+711 tok, 4.9s
+  Checkpoint v13 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v13. Topics rewritten: late_lines.
+  summary through 0130 try 1: 6398+3319 tok, 18.1s
+  amc through 0140 try 1: 10684+3895 tok, 21.0s
+Checkpoint v14 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v14.
+  amc11 through 0140 try 1: 5644+626 tok, 8.1s
+  Checkpoint v14 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v14. Topics rewritten: fiscal_year.
+  summary through 0140 try 1: 6619+2958 tok, 14.7s
+  amc through 0150 try 1: 10993+4423 tok, 25.8s
+Checkpoint v15 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v15.
+  amc11 through 0150 try 1: 5837+859 tok, 6.2s
+  Checkpoint v15 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v15. Topics rewritten: fiscal_year.
+  summary through 0150 try 1: 6969+3530 tok, 18.4s
+  amc through 0160 try 1: 10880+5365 tok, 30.3s
+Checkpoint v16 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v16.
+  amc11 through 0160 try 1: 5966+620 tok, 4.4s
+  Checkpoint v16 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v16. Topics rewritten: none.
+  summary through 0160 try 1: 7135+3975 tok, 20.3s
+  amc through 0170 try 1: 9798+4864 tok, 27.7s
+Checkpoint v17 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v17.
+  amc11 through 0170 try 1: 5383+1296 tok, 8.0s
+  Checkpoint v17 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v17. Topics rewritten: net_revenue, priority_accounts.
+  summary through 0170 try 1: 6610+3463 tok, 18.9s
+  amc through 0180 try 1: 9867+6429 tok, 33.6s
+Checkpoint v18 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v18.
+  amc11 through 0180 try 1: 5690+586 tok, 4.7s
+  Checkpoint v18 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v18. Topics rewritten: none.
+  summary through 0180 try 1: 6727+3513 tok, 17.8s
+  amc through 0190 try 1: 10309+5053 tok, 29.7s
+Checkpoint v19 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v19.
+  amc11 through 0190 try 1: 5531+898 tok, 5.9s
+  Checkpoint v19 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v19. Topics rewritten: rounding_output.
+  summary through 0190 try 1: 6608+3566 tok, 18.3s
+snapshot 200: contexts saved
+  amc through 0200 try 1: 10630+4675 tok, 26.9s
+Checkpoint v20 is live. 10 files moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc\_archive\v20.
+  amc11 through 0200 try 1: 5828+785 tok, 5.4s
+  Checkpoint v20 is live. 10 notes moved to C:\Users\blans\source\repos\icm-databricks-benchmark\addendum\amc\memory\amc11\_archive\v20. Topics rewritten: late_lines.
+  summary through 0200 try 1: 6865+3597 tok, 18.5s
+AMC v1.0 checkpoints promoted: 20, not promoted: 0
+AMC v1.1 checkpoints promoted: 20, not promoted: 0

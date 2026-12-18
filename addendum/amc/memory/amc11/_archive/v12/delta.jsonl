@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0111-access.md"], "reason": "Routine access grant and job runs; the analysts read access and the no-currency-conversion rule are already in the ledger."}
+{"op": "skip", "source": ["0112-access.md"], "reason": "Routine access review; write denial, read access and customer-region basis are already in the ledger."}
+{"op": "skip", "source": ["0113-planning.md"], "reason": "Only undecided ideas and routine job runs; nothing lasting."}
+{"op": "skip", "source": ["0114-run-log.md"], "reason": "Routine run log with no rule changes."}
+{"op": "skip", "source": ["0115-standup.md"], "reason": "Routine standup; the gold schema write denial is already in the ledger."}
+{"op": "skip", "source": ["0116-question.md"], "reason": "User questions only; gross margin following net revenue is already in the ledger."}
+{"op": "skip", "source": ["0117-run-log.md"], "reason": "Routine run log; the data dictionary idea is not a decision."}
+{"op": "skip", "source": ["0118-standup.md"], "reason": "Routine standup; the 2 AM job move is only under discussion and nothing was decided."}
+{"op": "skip", "source": ["0119-run-log.md"], "reason": "Routine run log; the marketing list with a balance over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0120-run-log.md"], "reason": "Routine run log; the calendar vs fiscal year slide mix-up was fixed with no rule change."}

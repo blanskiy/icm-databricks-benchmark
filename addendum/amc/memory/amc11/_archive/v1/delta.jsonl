@@ -1,0 +1,8 @@
+{"op": "add", "topic": "other_rules", "key": "region.basis", "value": "Region is the customer's region (customer nation to region), not the supplier's.", "source": ["0001-one-off.md", "0002-question.md"]}
+{"op": "add", "topic": "other_rules", "key": "currency", "value": "Do not convert currency. Always answer revenue in dollars, even if a partner asks for euros.", "source": ["0001-one-off.md", "0006-one-off.md", "0007-one-off.md", "0009-run-log.md"]}
+{"op": "add", "topic": "other_rules", "key": "gross_margin", "value": "Gross margin follows the net revenue definition (see net_revenue topic).", "source": ["0002-question.md"]}
+{"op": "add", "topic": "region_groups", "key": "nation_table.as_is", "value": "Map nations to regions exactly as in the nation table, with no manual overrides. For example, Egypt stays where the nation table puts it, not moved between MIDDLE EAST and AFRICA.", "source": ["0006-one-off.md", "0007-one-off.md"]}
+{"op": "add", "topic": "team_ops", "key": "access.analysts", "value": "The analysts group has read-only access to the gold schema (write access denied). Read access to samples.tpch is granted through the analysts group.", "source": ["0004-run-log.md", "0008-access.md"]}
+{"op": "skip", "source": ["0003-run-log.md"], "reason": "Routine run log: DQ passed, job cost and standup length. No lasting rule."}
+{"op": "skip", "source": ["0005-standup.md"], "reason": "Routine standup: demo date, cover schedule, reminders. No lasting rule."}
+{"op": "skip", "source": ["0010-run-log.md"], "reason": "Routine run log: retry after a network blip, job cost, row counts. No lasting rule."}

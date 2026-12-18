@@ -1,0 +1,2 @@
+{"hash":"9ec6ca3a4f6e3ada","id":"F0019","key":"money.whole_dollars","source":["0185-finance-whole-dollars.md"],"status":"active","topic":"rounding_output","value":"Round money amounts to whole dollars (0 decimals) in every answer (decided 2026-09-18 by finance). SQL: ROUND(amount, 0).","version":19}
+{"hash":"abad8546aeeff953","id":"F0020","key":"rates.decimals","source":["0185-finance-whole-dollars.md"],"status":"active","topic":"rounding_output","value":"Rates (for example on-time rate) keep 4 decimals. SQL: ROUND(rate, 4).","version":19}

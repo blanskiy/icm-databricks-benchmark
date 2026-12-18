@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0191-one-off.md"], "reason": "One-off marketing list (balance over 6,500) does not change the priority rule; SHIP express question undecided; currency rule unchanged; job table is routine."}
+{"op": "update", "topic": "late_lines", "key": "definition", "value": "A line is late only if it is received MORE than 3 days after the commit date. SQL: l_receiptdate > DATE_ADD(l_commitdate, 3). Grace period was 2 days before 2026-09-29, and before 2026-06-26 any day after commit counted as late. The on-time rate follows the same rule: on-time = NOT late under this definition.", "source": ["0192-ops-late-grace-3.md"], "reason": "Ops decided 2026-09-29 that the late grace period is now 3 days instead of 2."}
+{"op": "skip", "source": ["0193-planning.md"], "reason": "Planning chatter, undecided ideas, SHIP express question with no decision, routine job table."}
+{"op": "skip", "source": ["0194-one-off.md"], "reason": "Egypt follows nation table (already recorded), one-off marketing list does not change rule, SHIP undecided, routine jobs."}
+{"op": "skip", "source": ["0195-run-log.md"], "reason": "Routine run log; samples.tpch read access via analysts group already recorded."}
+{"op": "skip", "source": ["0196-one-off.md"], "reason": "One-off lists and one-time 3-decimal report do not change rules; no decisions; routine jobs."}
+{"op": "skip", "source": ["0197-one-off.md"], "reason": "No rule changes: calendar vs fiscal slide fix, currency, SHIP undecided, Egypt per nation table already recorded."}
+{"op": "skip", "source": ["0198-access.md"], "reason": "Access facts (read-only gold, samples.tpch via analysts) already in ledger; the rest is routine."}
+{"op": "skip", "source": ["0199-access.md"], "reason": "Access decisions already recorded in ledger; Egypt per nation table already recorded; routine jobs."}
+{"op": "skip", "source": ["0200-run-log.md"], "reason": "Routine run log; the 2 AM job move is only an undecided idea."}

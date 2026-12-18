@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0141-one-off.md"], "reason": "One-off 3-decimal report, Egypt question answered by existing nation table rule, SHIP express request not decided, and job runs. No rule changes."}
+{"op": "skip", "source": ["0142-one-off.md"], "reason": "One-off 3-decimal report, calendar vs fiscal slide fix, undecided SHIP express request, dashboard explanation. No rule changes."}
+{"op": "skip", "source": ["0143-one-off.md"], "reason": "Restates existing rules (dollars only, nation table, gross margin follows net revenue); the balance over 4,000 list is a one-off and does not change the priority rule."}
+{"op": "skip", "source": ["0144-question.md"], "reason": "User Q&A and job runs only; gross margin answer restates the existing rule."}
+{"op": "skip", "source": ["0145-question.md"], "reason": "Q&A and job runs; write access denial restates the existing access.analysts fact."}
+{"op": "skip", "source": ["0146-question.md"], "reason": "Q&A restating the existing customer region rule, plus job runs. Nothing new."}
+{"op": "skip", "source": ["0147-run-log.md"], "reason": "Routine run log: row counts, retry, warehouse auto-stop, standup length. Nothing lasting."}
+{"op": "skip", "source": ["0148-question.md"], "reason": "Q&A restating existing rules (gross margin, customer region) and job runs. Nothing new."}
+{"op": "skip", "source": ["0149-access.md"], "reason": "Access denial restates the existing read-only rule; secret rotation and one-off 3-decimal report are routine."}
+{"op": "update", "topic": "fiscal_year", "key": "start", "value": "The fiscal year starts on 1 July (board approved 2026-07-31; replaces the 1 April start, which replaced the old 1 February start). FY1995 runs from 1994-07-01 to 1995-06-30. Applies to every fiscal-year question from 2026-07-31. Calendar-year questions do not change.", "source": ["0150-board-approves-july.md"], "reason": "Board approved the 1 July fiscal year start, replacing the 1 April rule."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start_july", "source": ["0150-board-approves-july.md"], "reason": "The proposal was approved by the board and is now recorded as the start rule."}

@@ -1,0 +1,1 @@
+{"hash":"6218995908b5c06b","id":"F0007","key":"modes","source":["0022-sales-ops-express.md"],"status":"active","topic":"express_shipping","value":"Express ship modes are AIR, REG AIR and FOB (FOB added 2026-02-03, since FOB lines go by the premium carrier under the new contract). Standard shipping is every other ship mode. SQL: l_shipmode IN ('AIR','REG AIR','FOB').","version":3}

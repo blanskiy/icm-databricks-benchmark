@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0031-one-off.md"], "reason": "Only repeats existing rules (nation table as is, no currency conversion, current express rule, normal rounding). SHIP as express was not decided. The 3-decimal report is one-off. The rest is job runs."}
+{"op": "skip", "source": ["0032-standup.md"], "reason": "Routine standup with scheduling and an AOV question. No rule or fact changes."}
+{"op": "skip", "source": ["0033-question.md"], "reason": "User Q&A that restates existing rules (customer region, gross margin follows net revenue). Nothing new."}
+{"op": "skip", "source": ["0034-access.md"], "reason": "Access items already in the ledger (analysts read-only on gold, samples.tpch read granted). Routine rotation and audit notes."}
+{"op": "skip", "source": ["0035-access.md"], "reason": "Repeats existing access facts. The 3-decimal report is one-off and does not change rounding."}
+{"op": "skip", "source": ["0036-access.md"], "reason": "Repeats existing access facts. The marketing balance list is one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0037-question.md"], "reason": "User Q&A that restates existing rules. Nothing new."}
+{"op": "add", "topic": "net_revenue", "key": "definition", "value": "Net revenue INCLUDES returned lines (decided 2026-02-25; returns are booked as a separate reserve). Do not filter on l_returnflag. SQL: SUM(l_extendedprice * (1 - l_discount)) over all lines. Gross revenue is unchanged. Gross margin follows this net revenue definition.", "source": ["0038-finance-net-revenue.md"]}
+{"op": "skip", "source": ["0039-one-off.md"], "reason": "One-off marketing list does not change the priority rule. SHIP as express was not decided. Other items repeat existing rules."}
+{"op": "skip", "source": ["0040-question.md"], "reason": "User Q&A and job runs. No new rule or fact."}

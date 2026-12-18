@@ -1,0 +1,10 @@
+{"op":"skip","source":["0101-one-off.md"],"reason":"Euro request, one-off marketing list, calendar vs fiscal slide fix and Egypt question all restate existing rules; nothing changes. Job table is routine."}
+{"op":"skip","source":["0102-run-log.md"],"reason":"Routine run log, no rule changes."}
+{"op":"skip","source":["0103-access.md"],"reason":"Access requests match the existing analysts access fact; nothing new."}
+{"op":"skip","source":["0104-one-off.md"],"reason":"Restates existing rules (dollars only, nation table for Egypt, fiscal vs calendar slide fix); no change."}
+{"op":"skip","source":["0105-one-off.md"],"reason":"SHIP as express has no decision, one-off 3-decimal report and one-off marketing list do not change rules; routine job table."}
+{"op":"skip","source":["0106-question.md"],"reason":"User questions answered from existing rules; nothing new."}
+{"op":"skip","source":["0107-run-log.md"],"reason":"Routine run log; access grant matches existing fact."}
+{"op":"skip","source":["0108-one-off.md"],"reason":"Egypt question, one-time 3-decimal report and undecided SHIP express request do not change any rule."}
+{"op":"skip","source":["0109-access.md"],"reason":"Access items match existing fact; the 2 AM nightly job move is only a possibility, not decided."}
+{"op":"update","topic":"express_shipping","key":"modes","value":"Express ship mode is AIR only (decided 2026-06-05). REG AIR moved to standard because it now runs on the regular schedule. Standard shipping is every other ship mode, including REG AIR and FOB. FOB was added 2026-02-03 and reverted 2026-03-10 because the carrier contract fell through. Old express reports will be restated. SQL: l_shipmode = 'AIR'.","source":["0110-sales-ops-express-air-only.md"],"reason":"Sales ops decided express is AIR only; REG AIR is now standard."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0051-planning.md"], "reason": "Undecided ideas (nightly job at 2 AM, forecast view, data dictionary) and routine job runs. No lasting rule."}
+{"op": "skip", "source": ["0052-access.md"], "reason": "Restates existing facts (analysts read-only on gold, no currency conversion). Credential rotation and audit review are routine."}
+{"op": "skip", "source": ["0053-planning.md"], "reason": "Backlog grooming, undecided nightly job move, routine job runs. Nothing lasting."}
+{"op": "skip", "source": ["0054-planning.md"], "reason": "Undecided ideas and routine job runs. Nothing lasting."}
+{"op": "skip", "source": ["0055-run-log.md"], "reason": "Routine run log. The region question only repeats the existing customer-region rule."}
+{"op": "skip", "source": ["0056-planning.md"], "reason": "Backlog grooming, a routine retry and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0057-question.md"], "reason": "User Q&A that repeats existing facts (customer region, gross margin follows net revenue, samples.tpch read access via analysts)."}
+{"op": "skip", "source": ["0058-one-off.md"], "reason": "No rule changes. Egypt stays per the nation table, no currency conversion, SHIP express request not decided (current rule kept), the balance>6,500 list is a one-off, and the calendar-year slide was fixed."}
+{"op": "skip", "source": ["0059-run-log.md"], "reason": "Routine run log. Access grant repeats the existing analysts group fact."}
+{"op": "skip", "source": ["0060-run-log.md"], "reason": "Routine run log. Region question repeats the existing customer-region rule."}

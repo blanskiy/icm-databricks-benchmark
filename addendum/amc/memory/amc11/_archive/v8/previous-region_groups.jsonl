@@ -1,0 +1,1 @@
+{"hash":"eb25678c482f9458","id":"F0004","key":"nation_table.as_is","source":["0006-one-off.md","0007-one-off.md"],"status":"active","topic":"region_groups","value":"Map nations to regions exactly as in the nation table, with no manual overrides. For example, Egypt stays where the nation table puts it, not moved between MIDDLE EAST and AFRICA.","version":1}

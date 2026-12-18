@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0151-planning.md"], "reason": "Planning, backlog and job-run table only; no decided rule or lasting fact."}
+{"op": "skip", "source": ["0152-access.md"], "reason": "Access grants and denials match the existing access.analysts fact; the SHIP-as-express question was not decided, so the current rule stays."}
+{"op": "skip", "source": ["0153-question.md"], "reason": "Routine user Q&A that restates existing rules (gross margin follows net revenue); nothing new."}
+{"op": "skip", "source": ["0154-one-off.md"], "reason": "One-off marketing list (balance over 9,000), currency and 3-decimal audit requests, and an undecided SHIP question; none of these change a rule."}
+{"op": "skip", "source": ["0155-one-off.md"], "reason": "One-off requests only (6,000 balance list, 3-decimal audit report), Egypt follows the nation table as already recorded, SHIP undecided; no rule change."}
+{"op": "skip", "source": ["0156-standup.md"], "reason": "Standup logistics and job-run table; nothing lasting."}
+{"op": "skip", "source": ["0157-question.md"], "reason": "Routine Q&A restating existing rules (customer region, gross margin follows net revenue); nothing new."}
+{"op": "skip", "source": ["0158-run-log.md"], "reason": "Run log and job statistics; the 2 AM job move is only a possibility, not decided."}
+{"op": "skip", "source": ["0159-access.md"], "reason": "Access grants and denials already in access.analysts; the 2 AM job move is not decided."}
+{"op": "skip", "source": ["0160-question.md"], "reason": "Routine Q&A restating existing rules; nothing new."}
