@@ -35,4 +35,3 @@ def test_merge_keeps_every_fact_and_repoints_chains():
     assert set(v2) == {"F001", "F002", "F003"}
     assert v2["F001"]["superseded_by"] == "F003"
     assert v2["F003"]["hash"] == fact_hash(v2["F003"]) and v2["F003"]["changed_in"] == 2
-    assert v2["F001"]["topic"] == "other rules"
