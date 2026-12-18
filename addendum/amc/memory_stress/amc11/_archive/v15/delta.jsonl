@@ -1,0 +1,10 @@
+{"op":"skip","source":["0141-question.md"],"reason":"Routine user Q&A and job run table; nothing lasting."}
+{"op":"skip","source":["0142-question.md"],"reason":"Routine user Q&A and job run table; nothing lasting."}
+{"op":"skip","source":["0143-standup.md"],"reason":"Routine standup, schedule and job runs; no rules."}
+{"op":"skip","source":["0144-run-log.md"],"reason":"Routine run log; Egypt question answered only as 'follow the nation table', no rule change."}
+{"op":"skip","source":["0145-standup.md"],"reason":"Routine standup and job runs; nothing lasting."}
+{"op":"skip","source":["0146-run-log.md"],"reason":"Routine run log; alerting review is not a decision."}
+{"op":"skip","source":["0147-access.md"],"reason":"Access facts already in ledger (gold read-only, samples.tpch via analysts group); rest is routine."}
+{"op":"skip","source":["0148-run-log.md"],"reason":"Routine run log; moving the nightly job to 2 AM is only to be discussed, not decided."}
+{"op":"skip","source":["0149-run-log.md"],"reason":"Routine run log and Q&A; nothing lasting."}
+{"op":"add","topic":"late_lines","key":"late_line","value":"Late line: l_receiptdate > DATE_ADD(l_commitdate, 2), i.e. received MORE than 2 days after the commit date. On-time rate follows the same rule (on-time = NOT late). Decision 2026-07-31 (Ops).","source":["0150-ops-late-grace-2.md"]}

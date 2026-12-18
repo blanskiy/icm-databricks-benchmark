@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0281-access.md"], "reason": "Access grants and denial repeat existing team_ops facts; the rest is routine job runs and a pointer to metrics.md."}
+{"op": "skip", "source": ["0282-standup.md"], "reason": "Routine standup. The marketing list with balance over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0283-planning.md"], "reason": "Ideas and undecided items only; the region question is already answered by rules.md."}
+{"op": "skip", "source": ["0284-run-log.md"], "reason": "Routine run log with passing checks and no rule change."}
+{"op": "skip", "source": ["0285-planning.md"], "reason": "Undecided planning ideas and routine job runs."}
+{"op": "skip", "source": ["0286-planning.md"], "reason": "Undecided planning ideas and routine job runs; the region question is already answered."}
+{"op": "skip", "source": ["0287-run-log.md"], "reason": "Routine run log. The marketing list with balance over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0288-run-log.md"], "reason": "Routine run log with costs and job status only."}
+{"op": "skip", "source": ["0289-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0290-question.md"], "reason": "User Q&A answered from existing docs; no new rule or decision."}

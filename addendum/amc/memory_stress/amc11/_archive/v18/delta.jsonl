@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0171-question.md"], "reason": "User Q&A and job runs only; no rule change"}
+{"op": "skip", "source": ["0172-standup.md"], "reason": "Routine standup and job runs; nothing lasting"}
+{"op": "skip", "source": ["0173-access.md"], "reason": "Access decisions already in ledger (gold read-only, samples.tpch via analysts); slide fix is no rule change"}
+{"op": "skip", "source": ["0174-run-log.md"], "reason": "Routine run log; nothing lasting"}
+{"op": "skip", "source": ["0175-run-log.md"], "reason": "Routine run log; nothing lasting"}
+{"op": "skip", "source": ["0176-run-log.md"], "reason": "Routine run log; nothing lasting"}
+{"op": "skip", "source": ["0177-planning.md"], "reason": "Planning chatter; one-off marketing list does not change the priority account rule"}
+{"op": "skip", "source": ["0178-one-off.md"], "reason": "One-off requests; currency and rounding rules unchanged"}
+{"op": "skip", "source": ["0179-question.md"], "reason": "User Q&A and job runs only; no rule change"}
+{"op": "update", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 350000 (was 300000 before 2026-09-11). Use for every question about large orders.", "source": ["0180-sales-large-350k.md"], "reason": "Sales decided on 2026-09-11 to raise the large order threshold from 300,000 to 350,000"}

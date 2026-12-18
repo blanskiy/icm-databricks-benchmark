@@ -1,0 +1,10 @@
+{"op":"skip","source":["0131-one-off.md"],"reason":"Ad hoc requests only: SHIP-as-express still undecided (existing proposal key unchanged), one-off 3-decimal report does not change rounding, no currency conversion already recorded, 2 AM job move only under discussion; job runs are routine."}
+{"op":"skip","source":["0132-planning.md"],"reason":"Planning ideas with no dates or decisions, backlog grooming, credential rotation, and job runs. Nothing lasting."}
+{"op":"skip","source":["0133-run-log.md"],"reason":"Routine run log: test query timeout, retry, costs, data quality passes. SHIP-as-express still undecided; existing proposal key covers it."}
+{"op":"skip","source":["0134-question.md"],"reason":"User Q&A answered from existing rules and docs; no new rule or decision."}
+{"op":"skip","source":["0135-standup.md"],"reason":"Standup chatter, demo date, IT policy referral, and job runs. No lasting rule."}
+{"op":"skip","source":["0136-question.md"],"reason":"User Q&A answered from existing rules; the one-time 3-decimal report does not change the rounding rule."}
+{"op":"skip","source":["0137-one-off.md"],"reason":"One-off requests: currency conversion refused (already recorded), 3-decimal one-time report, SHIP-as-express still undecided. No rule change."}
+{"op":"skip","source":["0138-one-off.md"],"reason":"One-off marketing list with balance over 4,000 does not change the priority account rule; Egypt follows the nation table; calendar vs fiscal year slide fix is not a rule change; SHIP-as-express still undecided; data dictionary is just an idea."}
+{"op":"skip","source":["0139-access.md"],"reason":"Routine access grant for Lee via analysts group (already covered by the samples_tpch_access fact), audit log review, secret rotation, and job runs."}
+{"op":"skip","source":["0140-sales-large-order-claim.md"],"reason":"Tom's claim that large orders are over 500,000 is wrong; the large order rule (o_totalprice > 300000) did not change."}

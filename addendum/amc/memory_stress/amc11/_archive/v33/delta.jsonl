@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0321-access.md"], "reason": "Access requests repeat facts already in the ledger (gold read-only, samples.tpch via analysts group). Job runs are routine."}
+{"op": "skip", "source": ["0322-one-off.md"], "reason": "One-off requests and repeats of existing rules (SHIP proposal undecided, no currency conversion, customer region, priority rule unchanged). Nothing new."}
+{"op": "skip", "source": ["0323-question.md"], "reason": "Routine user Q&A and job runs. Gross margin follows net revenue, which is already covered."}
+{"op": "skip", "source": ["0324-access.md"], "reason": "Routine access requests already in the ledger. The Egypt question follows the nation table, so no rule change."}
+{"op": "skip", "source": ["0325-one-off.md"], "reason": "One-off requests (3-decimal report, SHIP, euros, calendar vs fiscal year slide). No rule changes."}
+{"op": "skip", "source": ["0326-one-off.md"], "reason": "One-off marketing list does not change the priority rule. Other items are routine."}
+{"op": "skip", "source": ["0327-standup.md"], "reason": "Standup chatter and job runs, nothing lasting."}
+{"op": "skip", "source": ["0328-question.md"], "reason": "Routine user questions and job runs, nothing lasting."}
+{"op": "skip", "source": ["0329-planning.md"], "reason": "Undecided planning ideas with no dates or decisions."}
+{"op": "update", "topic": "net_revenue", "key": "net_revenue_definition", "value": "Net revenue = SUM(l_extendedprice * (1 - l_discount)) over lines EXCLUDING returned lines: WHERE l_returnflag <> 'R'. Finance decision 2027-04-09 (Dana, Omar, Raj) reverses the 2026-03-27 change; returned lines are excluded again.", "source": ["0330-finance-net-excl-returns.md"], "reason": "Finance decided net revenue excludes returned lines again, reversing the earlier decision to include them."}

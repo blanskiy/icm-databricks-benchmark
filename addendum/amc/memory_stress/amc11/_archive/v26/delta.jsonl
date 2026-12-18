@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0251-run-log.md"], "reason": "Routine run log; the gold schema write denial is already in gold_schema_access."}
+{"op": "skip", "source": ["0252-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0253-access.md"], "reason": "Repeats existing access facts (gold read-only, samples.tpch read via analysts group); no change."}
+{"op": "skip", "source": ["0254-standup.md"], "reason": "Routine standup, reminders and job runs; nothing lasting."}
+{"op": "skip", "source": ["0255-question.md"], "reason": "Routine user Q&A that restates existing rules; no new rule or change."}
+{"op": "skip", "source": ["0256-run-log.md"], "reason": "Routine run log; the calendar-year slide fix is not a rule change."}
+{"op": "skip", "source": ["0257-one-off.md"], "reason": "One-off marketing list does not change the priority account rule; no other lasting change."}
+{"op": "skip", "source": ["0258-run-log.md"], "reason": "Routine run log and Q&A; nothing lasting."}
+{"op": "skip", "source": ["0259-one-off.md"], "reason": "One-off marketing list does not change the priority account rule; currency rule already recorded."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 40 (was 45 before 2027-01-01).", "source": ["0260-ops-bulk-40.md"], "reason": "Decision on 2027-01-01 lowered the bulk threshold from 45 to 40."}
+{"op": "drop", "topic": "lines", "key": "proposal.bulk_threshold", "source": ["0260-ops-bulk-40.md"], "reason": "Proposal to lower the threshold to 30 was settled by the decision of 40."}

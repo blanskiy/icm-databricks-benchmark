@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0521-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0522-run-log.md"], "reason": "Routine run log and job table; no rule change."}
+{"op": "skip", "source": ["0523-one-off.md"], "reason": "Only one-off requests and a repeat of undecided SHIP express question; currency, priority account, rounding and express rules unchanged."}
+{"op": "skip", "source": ["0524-planning.md"], "reason": "Planning chatter and job runs; no decisions."}
+{"op": "skip", "source": ["0525-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0526-standup.md"], "reason": "Routine standup; no rule change."}
+{"op": "skip", "source": ["0527-access.md"], "reason": "Access grants and denial already in ledger; Egypt question has no decision change."}
+{"op": "skip", "source": ["0528-access.md"], "reason": "Repeat access grant and denial already recorded; routine."}
+{"op": "skip", "source": ["0529-planning.md"], "reason": "Planning chatter and job runs; no decisions."}
+{"op": "skip", "source": ["0530-access.md"], "reason": "Routine access notes; gross margin question is answered by existing net revenue rule."}

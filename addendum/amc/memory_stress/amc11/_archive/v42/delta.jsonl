@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0411-planning.md"], "reason": "Routine planning, backlog and job runs. No decided rule."}
+{"op": "skip", "source": ["0412-one-off.md"], "reason": "SHIP-as-express asked again with no decision, so the proposal key is unchanged. Euro request is already covered by the currency rule. The Egypt question follows the nation table, so there is no rule change."}
+{"op": "skip", "source": ["0413-question.md"], "reason": "User Q&A pointing to existing definitions. Euro request is already covered by the currency rule."}
+{"op": "skip", "source": ["0414-planning.md"], "reason": "Routine planning and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0415-question.md"], "reason": "User Q&A pointing to existing definitions. Nothing new."}
+{"op": "skip", "source": ["0416-standup.md"], "reason": "Routine standup. Nothing lasting."}
+{"op": "skip", "source": ["0417-planning.md"], "reason": "Routine planning and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0418-question.md"], "reason": "User Q&A. The samples.tpch access grant is already in the ledger via the analysts group."}
+{"op": "skip", "source": ["0419-one-off.md"], "reason": "Slide fix with no rule change. SHIP-as-express has no decision. Euro request is already covered by the currency rule."}
+{"op": "update", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 250000 (was 350000 before 2027-08-13; 300000 before 2026-09-11). Use for every question about large orders.", "source": ["0420-sales-large-250k.md"], "reason": "Decision in note 0420 lowers the large order threshold from 350,000 to 250,000."}

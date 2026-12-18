@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0371-run-log.md"], "reason": "Routine run log: job runs, DBU cost, a test query timeout and a network-blip retry. No rule or lasting fact."}
+{"op": "skip", "source": ["0372-standup.md"], "reason": "Routine standup: job table, IT laptop question and dashboard explanation. No rule change."}
+{"op": "skip", "source": ["0373-planning.md"], "reason": "Planning chatter: a forecast view with no dates and a possible 2 AM job move that is only to be discussed. Nothing decided."}
+{"op": "skip", "source": ["0374-question.md"], "reason": "User Q&A that points to existing definitions. Calendar vs fiscal year slide fixed, no rule change."}
+{"op": "skip", "source": ["0375-one-off.md"], "reason": "One-off requests (3-decimal audit report, euros request, Egypt question). Rounding, currency and region rules are unchanged."}
+{"op": "skip", "source": ["0376-question.md"], "reason": "User Q&A on existing definitions. The 2 AM nightly job move is still only under discussion."}
+{"op": "skip", "source": ["0377-question.md"], "reason": "User Q&A and an owner-tag reminder. No rule change."}
+{"op": "skip", "source": ["0378-standup.md"], "reason": "Routine standup: coverage, 15-minute standups, owner-tag reminder. No lasting rule."}
+{"op": "skip", "source": ["0379-run-log.md"], "reason": "Routine run log. Row counts match the source. A data dictionary page is only an idea."}
+{"op": "skip", "source": ["0380-accounts-vip-campaign.md"], "reason": "One-off campaign list (HOUSEHOLD over 6,000). The note says the VIP rule did not change."}

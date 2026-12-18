@@ -1,0 +1,35 @@
+# Checkpoint
+
+## Metric and business rules
+- Region means the customer's region, not the supplier's (rules.md). Reconfirmed, latest 2027-06-28. [F001]
+- Region groups: AFRICA leaves EMEA and is its own region group, named Africa. EMEA is now EUROPE and MIDDLE EAST only (decided 2026-06-19). [F104]
+- Net revenue EXCLUDES returned lines (finance decision, 2027-04-09, reversing the earlier include-returns change). Formula: SUM(l_extendedprice * (1 - l_discount)) over lines with l_returnflag <> 'R'. [F202]
+- Gross margin follows net revenue, so it also excludes returned lines (net revenue decision of 2027-04-09); AOV and related definitions are in metrics.md. Reconfirmed, latest 2027-06-28. [F003]
+- Priority accounts need a customer balance over 8,000 (was 7,000, earlier 5,000) and a segment of BUILDING, MACHINERY or AUTOMOBILE (AUTOMOBILE newly added). Decided by account management, note dated 2027-02-26. [F085]
+- A VIP customer is a customer in segment HOUSEHOLD with an account balance over 9,000 (accounts, 2026-07-03; stable, no change planned). Separate from the priority account rule. A HOUSEHOLD list over 6,000 (2027-06-18) was a one-off and did not change the VIP rule. [F109] [F244]
+- Egypt's region follows the nation table as it is; no manual override between MIDDLE EAST and AFRICA. Reconfirmed repeatedly, latest on 2027-07-09. [F012]
+- A large order is an order with o_totalprice over 350,000 (was 300,000), decided by Sales on 2026-09-11. Use this for every question about large orders. A claim of 500,000 (2026-07-17) was wrong. [F026]
+- An urgent order is an order with o_orderpriority '1-URGENT'; no other priority counts, e.g. '2-HIGH' does not (defined by customer service; reconfirmed 2027-04-30, unchanged). [F075]
+- A bulk line is a line with l_quantity of 40 or more (was 45), decided by ops on 2027-01-01. A proposal to lower it to 30 (2026-08-21) was not adopted; the decision settled at 40. [F031] [F123]
+- A discounted line is a line with l_discount of 0.08 or more (defined by pricing, final). A dashboard that used 0.05 was a bug, fixed 2027-01-22; no rule change. [F041]
+- A late line is a line received MORE than 2 days after the commit date (ops decision, 2026-07-31). SQL: l_receiptdate > DATE_ADD(l_commitdate, 2). The on-time rate follows the same rule. [F118]
+- A small part is a part with p_size of 5 or less (was 10), decided by product on 2027-05-21. [F233]
+- Premium brands are Brand#11 and Brand#22 (defined by product, 2026-06-05). [F100]
+- Express ship modes are AIR only (Sales decision, 2026-12-18). REG AIR moved to standard and is NOT express. Earlier rule was AIR and REG AIR; the FOB addition was reverted on 2026-04-10, so FOB is NOT express; SHIP is not express either. [F146]
+- Core markets are the customer nations UNITED STATES, GERMANY, JAPAN and CHINA. CHINA was added by a Strategy decision on 2026-10-09 (previously only the first three). Core market questions use the customer's nation. [F053]
+- Fiscal year starts on 1 July (board approval, 2027-07-16). FY1995 runs from 1994-07-01 to 1995-06-30. This replaces the 1 April rule (and the older February rule in metrics.md). [F245]
+- Top-N nation lists (e.g. top 10) are ordered by the metric, ties broken by key (latest 2027-06-28). [F002]
+- Dashboards can differ when one uses ship date and the other order date; always state the date basis (latest 2027-07-01). [F004]
+- Revenue is reported in dollars only; no currency conversion, even if a partner asks for euros (reconfirmed, latest 2027-07-09). [F011]
+- The normal rounding rule is unchanged; a 3-decimal audit-sample report was a one-time exception (requested again, latest 2027-07-09, no rule change). [F015]
+
+## Decisions and non-decisions
+- Sales proposed that SHIP count as express; this was NOT decided (asked again, latest 2027-07-09, no decision) and SHIP stays non-express. Express is AIR only since the 2026-12-18 Sales decision. [F013]
+- Marketing lists of customers with a balance over 4,000, 6,000, 6,500 and 9,000 were one-offs (latest 6,000 lists 2027-07-06, 2027-07-08 and 2027-07-09; 6,500 list 2027-07-01; 4,000 list 2027-06-23; 9,000 list 2027-02-17). They do not change the priority account rule, which is only changed by the account management decision above. Earlier one-offs: 2027-02-09 and 2027-02-02 (4,000 lists); 2026-12-03 and 2026-12-02 (9,000 lists); 2026-11-11 (4,000 list); 2026-10-15 (6,500 list). [F014]
+- Marketing's one-off campaign list of UNITED STATES, GERMANY, JAPAN and INDIA (2026-10-02) was not a rule change; INDIA is not a core market. Core markets changed only by the Strategy decision adding CHINA. [F133]
+- Fiscal year history: February start (metrics.md), then 1 April (finance), then 1 July (board, 2027-07-16; current). Finance's proposal to start on 1 January (2026-10-23) was rejected on 2026-11-20 and January is not the rule. [F137]
+- Net revenue history: originally net of returns, changed to include returned lines (note 0060), then reversed on 2027-04-09 to exclude returned lines again; the current rule is the exclude version above. [F202]
+- Small part history: p_size of 10 or less (product, 2026-05-22), lowered to 5 or less by product on 2027-05-21. [F233]
+
+## Access
+- Analysts are read-only on the gold schema; write requests are denied (latest seen 2027-07-14). Read access to samples.tpch goes through the analysts group (latest grant 2027-07-15). [F005]

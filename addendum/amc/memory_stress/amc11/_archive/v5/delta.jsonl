@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0041-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0042-access.md"], "reason": "Access grants and denials already recorded in team_ops (gold_schema_access, samples_tpch_access); rest is routine."}
+{"op": "skip", "source": ["0043-planning.md"], "reason": "Undecided ideas with no dates; the Egypt note says to follow the nation table, so no rule change."}
+{"op": "skip", "source": ["0044-access.md"], "reason": "Access decisions already recorded in team_ops; rest is routine."}
+{"op": "add", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes (l_shipmode): AIR, REG AIR and FOB. FOB was added by a Sales decision on 2026-03-06.", "source": ["0045-sales-express-fob.md"]}
+{"op": "skip", "source": ["0046-run-log.md"], "reason": "Routine run log and an idea with no decision."}
+{"op": "skip", "source": ["0047-access.md"], "reason": "Routine access and rotation notes; the fiscal year slide fix is not a rule change."}
+{"op": "skip", "source": ["0048-question.md"], "reason": "User Q&A that points to existing docs; no new rule."}
+{"op": "add", "topic": "express_shipping", "key": "proposal.ship_express", "value": "Sales asked whether SHIP should count as express. No decision was made, so keep the current rule: AIR, REG AIR and FOB.", "source": ["0049-one-off.md"]}
+{"op": "add", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and JAPAN. Use the customer's nation (c_nationkey -> n_name) for core market questions.", "source": ["0050-strategy-core-markets.md"]}

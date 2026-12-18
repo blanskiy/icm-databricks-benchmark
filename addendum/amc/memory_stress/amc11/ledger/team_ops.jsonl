@@ -1,0 +1,2 @@
+{"hash":"81a577866afbfdda","id":"F0001","key":"gold_schema_access","source":["0011-standup.md"],"status":"active","topic":"team_ops","value":"Analysts have read-only access to the gold schema. Write access was denied (Raj's request).","version":2}
+{"hash":"92e47a814138df99","id":"F0002","key":"samples_tpch_access","source":["0013-one-off.md"],"status":"active","topic":"team_ops","value":"Read access to samples.tpch is granted through the analysts group (Dana).","version":2}

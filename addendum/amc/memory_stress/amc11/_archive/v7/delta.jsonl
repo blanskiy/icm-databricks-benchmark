@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0061-access.md"], "reason": "Access facts already in ledger (samples.tpch read access, gold schema read-only); rest is routine job runs."}
+{"op": "skip", "source": ["0062-planning.md"], "reason": "Ideas and routine job runs only; no decided rule."}
+{"op": "skip", "source": ["0063-standup.md"], "reason": "Routine standup; nothing lasting."}
+{"op": "skip", "source": ["0064-standup.md"], "reason": "Routine standup; gold schema write denial already in ledger."}
+{"op": "skip", "source": ["0065-one-off.md"], "reason": "No decisions: SHIP proposal is still undecided and already recorded, Egypt follows nation table, balance list is one-off, no currency conversion already recorded."}
+{"op": "skip", "source": ["0066-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0067-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0068-planning.md"], "reason": "Ideas and routine job runs only."}
+{"op": "skip", "source": ["0069-planning.md"], "reason": "Ideas and routine job runs only; dashboard difference was only explained."}
+{"op": "update", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes (l_shipmode): AIR and REG AIR only. FOB is NOT express (the 2026-03-06 FOB addition was reverted on 2026-04-10).", "source": ["0070-sales-express-fob-revert.md"], "reason": "The FOB express change was reverted; express is AIR and REG AIR."}

@@ -1,0 +1,2 @@
+{"hash":"ca4526281f1763aa","id":"F0018","key":"emea","source":["0120-regional-emea-africa.md"],"status":"active","topic":"region_groups","value":"EMEA region group = EUROPE and MIDDLE EAST regions only. AFRICA is no longer part of EMEA (decision 2026-06-19).","version":12}
+{"hash":"875e402678feb5ff","id":"F0019","key":"africa","source":["0120-regional-emea-africa.md"],"status":"active","topic":"region_groups","value":"AFRICA is its own region group, named 'Africa'. It left EMEA on 2026-06-19.","version":12}

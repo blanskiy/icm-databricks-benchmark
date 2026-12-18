@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0441-standup.md"], "reason": "Routine standup and job runs; no lasting rule."}
+{"op": "skip", "source": ["0442-access.md"], "reason": "Access requests repeat facts already in the ledger (samples.tpch read granted, gold schema write denied); nothing new."}
+{"op": "skip", "source": ["0443-standup.md"], "reason": "Routine standup and job runs; no lasting rule."}
+{"op": "skip", "source": ["0444-planning.md"], "reason": "Only ideas and undecided items; no decision."}
+{"op": "skip", "source": ["0445-access.md"], "reason": "Access requests repeat existing ledger facts; nothing new."}
+{"op": "skip", "source": ["0446-one-off.md"], "reason": "One-off requests; the SHIP proposal is still undecided and the rules are unchanged."}
+{"op": "skip", "source": ["0447-access.md"], "reason": "Access requests repeat existing ledger facts; nothing new."}
+{"op": "skip", "source": ["0448-planning.md"], "reason": "Only ideas; the slide fix is not a rule change."}
+{"op": "skip", "source": ["0449-question.md"], "reason": "User Q&A only; no rule change."}
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and CHINA (JAPAN removed 2027-09-24; CHINA added 2026-10-09). Use the customer's nation (c_nationkey -> n_name) for core market questions. One-off marketing lists with other nations do not change this rule.", "source": ["0450-strategy-core-no-japan.md"], "reason": "Decision on 2027-09-24: JAPAN leaves the core markets."}

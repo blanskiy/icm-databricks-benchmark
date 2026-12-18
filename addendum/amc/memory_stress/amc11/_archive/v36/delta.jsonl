@@ -1,0 +1,10 @@
+{"op":"skip","source":["0351-question.md"],"reason":"Routine Q&A and job runs; no rule change."}
+{"op":"skip","source":["0352-run-log.md"],"reason":"Routine run log; the marketing list over 6,500 is a one-off and does not change the priority account rule."}
+{"op":"skip","source":["0353-planning.md"],"reason":"Planning chatter with no decided rule."}
+{"op":"skip","source":["0354-run-log.md"],"reason":"Routine run log with nothing lasting."}
+{"op":"skip","source":["0355-one-off.md"],"reason":"Ad hoc requests; the SHIP question is still undecided and the currency and rounding rules are unchanged."}
+{"op":"skip","source":["0356-one-off.md"],"reason":"Ad hoc requests and one-off marketing list; no rule changes. The SHIP question is still undecided."}
+{"op":"skip","source":["0357-standup.md"],"reason":"Routine standup with nothing lasting."}
+{"op":"skip","source":["0358-question.md"],"reason":"Routine Q&A; currency rule unchanged."}
+{"op":"skip","source":["0359-standup.md"],"reason":"Routine standup with nothing lasting."}
+{"op":"update","topic":"products","key":"small_part","value":"Small part: p_size <= 5 (was p_size <= 10 before 2027-05-21).","source":["0360-product-small-5.md"],"reason":"Decision in note 0360 lowers the small part size threshold from 10 to 5."}

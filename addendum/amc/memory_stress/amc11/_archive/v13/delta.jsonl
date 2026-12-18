@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0121-question.md"], "reason": "Routine Q&A and job runs. Answers repeat existing rules; the samples.tpch access grant is already in the ledger."}
+{"op": "skip", "source": ["0122-question.md"], "reason": "Routine Q&A and job runs. The no-currency-conversion rule is already in the ledger."}
+{"op": "skip", "source": ["0123-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0124-run-log.md"], "reason": "Routine run log, nothing lasting."}
+{"op": "skip", "source": ["0125-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0126-run-log.md"], "reason": "Routine run log, nothing lasting."}
+{"op": "skip", "source": ["0127-question.md"], "reason": "Routine Q&A and job runs. Nothing new decided; the 2 AM job move is only under discussion."}
+{"op": "skip", "source": ["0128-access.md"], "reason": "Routine access requests. Both outcomes (gold schema read-only, samples.tpch read via analysts) are already in the ledger."}
+{"op": "skip", "source": ["0129-access.md"], "reason": "Routine access requests. Both outcomes are already in the ledger."}
+{"op": "add", "topic": "customers", "key": "vip_customer", "value": "VIP customer: c_mktsegment = 'HOUSEHOLD' AND c_acctbal > 9000. Rule is stable; no change planned.", "source": ["0130-accounts-vip.md"]}

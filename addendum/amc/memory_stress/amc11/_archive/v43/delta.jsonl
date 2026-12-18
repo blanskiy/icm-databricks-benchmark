@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0421-access.md"], "reason": "Routine access grants and job runs; they match existing team_ops facts (analysts read-only on gold, samples.tpch read via analysts group)."}
+{"op": "skip", "source": ["0422-one-off.md"], "reason": "Ad hoc questions only; no currency conversion (already recorded), no rule change."}
+{"op": "skip", "source": ["0423-access.md"], "reason": "Routine access grants and job runs; no rule change."}
+{"op": "skip", "source": ["0424-planning.md"], "reason": "Planning chatter; the SHIP-as-express question is again undecided, and the proposal.ship_express key already covers it."}
+{"op": "skip", "source": ["0425-planning.md"], "reason": "Planning ideas with no decisions; no lasting facts."}
+{"op": "skip", "source": ["0426-question.md"], "reason": "User Q&A pointing to existing docs; no new rule or decision."}
+{"op": "skip", "source": ["0427-one-off.md"], "reason": "One-off requests; no rule changes. The SHIP-as-express question is still undecided and already tracked in proposal.ship_express."}
+{"op": "skip", "source": ["0428-one-off.md"], "reason": "One-off requests and a marketing list; the priority account rule does not change."}
+{"op": "skip", "source": ["0429-one-off.md"], "reason": "One-off requests and a marketing list; no rule changes."}
+{"op": "skip", "source": ["0430-access.md"], "reason": "Routine access requests and job runs; no rule change."}

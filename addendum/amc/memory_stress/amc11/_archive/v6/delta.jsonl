@@ -1,0 +1,10 @@
+{"op":"skip","source":["0051-question.md"],"reason":"Q&A and job runs. The 3-decimal audit report is a one-time request and the rounding rule does not change."}
+{"op":"skip","source":["0052-planning.md"],"reason":"Planning chatter and job runs, with no decided rule."}
+{"op":"skip","source":["0053-standup.md"],"reason":"Standup. Sofia's samples.tpch read access through the analysts group is already covered by samples_tpch_access."}
+{"op":"skip","source":["0054-one-off.md"],"reason":"The SHIP express question is still undecided and already recorded as proposal.ship_express. The other items change no rule."}
+{"op":"skip","source":["0055-planning.md"],"reason":"Planning chatter. Tom's samples.tpch access is already covered by samples_tpch_access."}
+{"op":"skip","source":["0056-planning.md"],"reason":"Planning chatter and job runs, with nothing lasting."}
+{"op":"skip","source":["0057-one-off.md"],"reason":"The balance-over-4,000 list is a one-off and does not change the priority account rule. The SHIP proposal is still undecided."}
+{"op":"skip","source":["0058-question.md"],"reason":"Routine Q&A and job runs. The service principal rotation is not a lasting rule."}
+{"op":"skip","source":["0059-question.md"],"reason":"Routine Q&A and job runs, with no rule change."}
+{"op":"add","topic":"net_revenue","key":"net_revenue_definition","value":"Net revenue = SUM(l_extendedprice * (1 - l_discount)) over ALL lines, INCLUDING returned lines (no filter on l_returnflag). Finance decision 2026-03-27 (Dana, Omar the controller); returned lines are no longer excluded.","source":["0060-finance-net-incl-returns.md"]}

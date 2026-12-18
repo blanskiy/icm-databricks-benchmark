@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0361-standup.md"], "reason": "Routine standup and job runs. One-off 3-decimal audit report does not change the rounding rule."}
+{"op": "skip", "source": ["0362-planning.md"], "reason": "Planning chatter and job runs. Gross margin question only points to existing net revenue rule."}
+{"op": "skip", "source": ["0363-one-off.md"], "reason": "Ad hoc requests with no decisions. SHIP express stays undecided (the existing proposal key already covers it), currency rule unchanged, and the nation table is followed for Egypt."}
+{"op": "skip", "source": ["0364-one-off.md"], "reason": "One-off marketing list (balance over 6,500) does not change the priority account rule. Other items are undecided or unchanged."}
+{"op": "skip", "source": ["0365-question.md"], "reason": "User questions answered from existing docs. No new rule."}
+{"op": "skip", "source": ["0366-access.md"], "reason": "Access notes. The samples.tpch read grant through the analysts group is already in the ledger. Nothing else lasting."}
+{"op": "skip", "source": ["0367-run-log.md"], "reason": "Routine run log with no lasting facts."}
+{"op": "skip", "source": ["0368-planning.md"], "reason": "Planning chatter. The one-off marketing list (balance over 6,000) does not change the priority account rule."}
+{"op": "skip", "source": ["0369-planning.md"], "reason": "Routine planning and job runs. Nothing decided."}
+{"op": "skip", "source": ["0370-planning.md"], "reason": "Routine planning. The samples.tpch read grant through the analysts group is already recorded."}

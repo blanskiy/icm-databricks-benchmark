@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0491-planning.md"], "reason": "Routine planning and job runs. The marketing list with balance over 9,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0492-one-off.md"], "reason": "One-off requests only. No currency conversion, the 4,000 list and 3-decimal audit report are one-offs, the Egypt question follows the nation table, and the SHIP express question has no decision (existing proposal key still holds)."}
+{"op": "skip", "source": ["0493-standup.md"], "reason": "Routine standup. The calendar year vs fiscal year slide was fixed and no rule changed."}
+{"op": "skip", "source": ["0494-standup.md"], "reason": "Routine standup. The Egypt question is answered by following the nation table; no rule change."}
+{"op": "skip", "source": ["0495-access.md"], "reason": "Access facts already in the ledger (gold schema read-only, samples.tpch granted through analysts group). Nothing new."}
+{"op": "skip", "source": ["0496-run-log.md"], "reason": "Routine run log. The samples.tpch access via the analysts group is already in the ledger."}
+{"op": "skip", "source": ["0497-run-log.md"], "reason": "Routine run log and data quality checks. Nothing lasting."}
+{"op": "skip", "source": ["0498-standup.md"], "reason": "Routine standup. The Egypt question follows the nation table; no rule change."}
+{"op": "skip", "source": ["0499-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "add", "topic": "rounding_output", "key": "money_rounding", "value": "Round money amounts to whole dollars (0 decimals), e.g. ROUND(x, 0). Rates are NOT affected by this rule. Decision 2027-12-03 (Finance: Dana, Raj).", "source": ["0500-finance-whole-dollars.md"]}

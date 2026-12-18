@@ -1,0 +1,10 @@
+{"op":"skip","source":["0031-question.md"],"reason":"Routine Q&A and job runs; no new rule or decision."}
+{"op":"skip","source":["0032-standup.md"],"reason":"Routine standup chatter and job runs; nothing lasting."}
+{"op":"skip","source":["0033-access.md"],"reason":"Access grants and denial already in ledger (gold_schema_access, samples_tpch_access); rest is routine."}
+{"op":"skip","source":["0034-run-log.md"],"reason":"Routine run log, data quality pass, and secret rotation; no lasting rule."}
+{"op":"add","topic":"lines","key":"discounted_line","value":"Discounted line: l_discount >= 0.08. Final decision from Pricing.","source":["0035-pricing-discounted-lines.md"]}
+{"op":"skip","source":["0036-one-off.md"],"reason":"No decisions: Egypt follows nation table, SHIP-as-express undecided (current rule kept), one-off balance list does not change priority rule, currency rule already recorded."}
+{"op":"skip","source":["0037-question.md"],"reason":"Routine Q&A and job runs; nothing lasting."}
+{"op":"skip","source":["0038-question.md"],"reason":"Routine Q&A and job runs; nothing lasting."}
+{"op":"skip","source":["0039-access.md"],"reason":"Access items already in ledger; rest is routine."}
+{"op":"skip","source":["0040-question.md"],"reason":"Routine Q&A and job runs; nothing lasting."}

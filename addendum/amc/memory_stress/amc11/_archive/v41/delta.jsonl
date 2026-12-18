@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0401-run-log.md"], "reason": "Routine run log: row counts, job runs and costs. No rule or lasting fact."}
+{"op": "skip", "source": ["0402-run-log.md"], "reason": "Routine run log. The forecast view has no dates and no decision."}
+{"op": "skip", "source": ["0403-run-log.md"], "reason": "Routine run log. The calendar-year vs fiscal-year slide mix-up was fixed with no rule change."}
+{"op": "skip", "source": ["0404-standup.md"], "reason": "Standup chatter and job table only. Nothing lasting."}
+{"op": "skip", "source": ["0405-planning.md"], "reason": "Planning chatter: backlog, alerting review and forecast idea. No decisions."}
+{"op": "skip", "source": ["0406-question.md"], "reason": "User questions answered from existing docs. No new or changed rule."}
+{"op": "skip", "source": ["0407-standup.md"], "reason": "Standup chatter and job table only. Nothing lasting."}
+{"op": "skip", "source": ["0408-planning.md"], "reason": "Planning ideas (2 AM nightly job, data dictionary) are undecided. No rule change."}
+{"op": "skip", "source": ["0409-one-off.md"], "reason": "One-off requests with no rule change. The euro request is covered by the currency rule. The SHIP express question is still undecided, so the existing proposal key stands. The 3-decimal audit report and the marketing balance list do not change the rounding or priority rules."}
+{"op": "skip", "source": ["0410-planning.md"], "reason": "Planning chatter and a top-10 nations answer. No decisions or rule changes."}

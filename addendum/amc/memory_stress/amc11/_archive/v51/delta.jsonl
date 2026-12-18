@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0501-access.md"], "reason": "Access denials and grants repeat existing team_ops facts; rotation and job runs are routine."}
+{"op": "skip", "source": ["0502-planning.md"], "reason": "Undecided ideas (forecast view, 2 AM job move) and routine job runs; no decided rule."}
+{"op": "skip", "source": ["0503-access.md"], "reason": "Repeats existing access facts (read-only gold, samples.tpch via analysts group); routine job runs."}
+{"op": "skip", "source": ["0504-access.md"], "reason": "Repeats access facts and the existing no-currency-conversion rule; nothing new."}
+{"op": "skip", "source": ["0505-question.md"], "reason": "Q&A pointing to existing definitions; no rule change."}
+{"op": "skip", "source": ["0506-question.md"], "reason": "Q&A pointing to existing rules; no new decision."}
+{"op": "skip", "source": ["0507-access.md"], "reason": "Routine access requests that repeat existing facts; job runs are routine."}
+{"op": "skip", "source": ["0508-question.md"], "reason": "Q&A and a slide fix; no rule change."}
+{"op": "skip", "source": ["0509-access.md"], "reason": "Routine access requests repeating existing facts; job runs only."}
+{"op": "skip", "source": ["0510-standup.md"], "reason": "Standup chatter and a repeated Q&A; no lasting rule."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0541-run-log.md"], "reason": "Routine run log; the one-time 3-decimal audit report does not change the rounding rule."}
+{"op": "skip", "source": ["0542-run-log.md"], "reason": "Routine run log, job runs and costs only; no rule or lasting fact."}
+{"op": "skip", "source": ["0543-planning.md"], "reason": "Planning ideas and backlog only; the samples.tpch read access is already in the ledger (samples_tpch_access)."}
+{"op": "skip", "source": ["0544-question.md"], "reason": "User Q&A pointing to existing definitions; no new rule or decision."}
+{"op": "skip", "source": ["0545-planning.md"], "reason": "Planning and backlog notes; Egypt question answered by 'follow the nation table', no rule change."}
+{"op": "skip", "source": ["0546-run-log.md"], "reason": "Routine run log; no lasting facts."}
+{"op": "skip", "source": ["0547-access.md"], "reason": "Gold schema write denial and samples.tpch read access are already in the ledger; the rest is routine."}
+{"op": "skip", "source": ["0548-question.md"], "reason": "User Q&A answered from existing rules; no new decision."}
+{"op": "skip", "source": ["0549-run-log.md"], "reason": "Routine run log and data quality checks; nothing lasting."}
+{"op": "skip", "source": ["0550-planning.md"], "reason": "Planning ideas and backlog; the samples.tpch access is already in the ledger."}

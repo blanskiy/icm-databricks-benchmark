@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0081-planning.md"], "reason": "Planning ideas, job runs and a top-10 answer. No decided rule."}
+{"op": "skip", "source": ["0082-one-off.md"], "reason": "One-off requests. Currency, rounding, SHIP-as-express (still undecided) and the priority account rule are unchanged."}
+{"op": "skip", "source": ["0083-run-log.md"], "reason": "Routine run log. Region question was answered by the existing rules."}
+{"op": "skip", "source": ["0084-standup.md"], "reason": "Routine standup. The calendar-year slide fix is not a rule change."}
+{"op": "skip", "source": ["0085-standup.md"], "reason": "Routine standup and job runs."}
+{"op": "skip", "source": ["0086-one-off.md"], "reason": "One-off requests. No rule changed. Egypt follows the nation table."}
+{"op": "skip", "source": ["0087-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0088-one-off.md"], "reason": "Routine ad hoc Q&A. No rule changed."}
+{"op": "skip", "source": ["0089-standup.md"], "reason": "Routine standup. Gross margin follows net revenue and is already covered by the net revenue rule."}
+{"op": "add", "topic": "priority_accounts", "key": "priority_account", "value": "Priority account: c_acctbal > 7000 AND c_mktsegment IN ('BUILDING','MACHINERY'). The balance threshold was 5,000 before 2026-05-08. One-off marketing lists with other balances do not change this rule.", "source": ["0090-accounts-priority-7000.md"]}

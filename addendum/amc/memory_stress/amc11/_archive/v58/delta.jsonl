@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0571-access.md"], "reason": "Access grants and denial repeat existing team_ops facts; job runs are routine."}
+{"op": "skip", "source": ["0572-run-log.md"], "reason": "Routine run log; calendar vs fiscal year slide fix is not a rule change."}
+{"op": "skip", "source": ["0573-question.md"], "reason": "User Q&A pointing to existing definitions; no new rule."}
+{"op": "skip", "source": ["0574-planning.md"], "reason": "Undecided ideas and backlog only; no decision or rule change."}
+{"op": "skip", "source": ["0575-sales-large-claim.md"], "reason": "Report cited an old large-order threshold; rule unchanged (still o_totalprice > 250000)."}
+{"op": "skip", "source": ["0576-standup.md"], "reason": "Standup chatter; one-off marketing list with balance over 4,000 does not change the priority account rule."}
+{"op": "skip", "source": ["0577-standup.md"], "reason": "Standup chatter and routine job runs; nothing lasting."}
+{"op": "skip", "source": ["0578-access.md"], "reason": "Write access denial already recorded; one-off marketing list does not change the priority account rule."}
+{"op": "skip", "source": ["0579-run-log.md"], "reason": "Routine run log and repeated Q&A; nothing lasting."}
+{"op": "skip", "source": ["0580-question.md"], "reason": "User Q&A pointing to existing definitions; no new rule."}

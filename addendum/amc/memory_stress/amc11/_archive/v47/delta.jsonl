@@ -1,0 +1,10 @@
+{"op":"skip","source":["0461-run-log.md"],"reason":"Routine run log; nothing lasting."}
+{"op":"skip","source":["0462-access.md"],"reason":"Access requests match existing facts (analysts read-only on gold, samples.tpch read via analysts group); no change."}
+{"op":"skip","source":["0463-run-log.md"],"reason":"Routine run log; Egypt question answered as 'follow the nation table', no rule change."}
+{"op":"skip","source":["0464-one-off.md"],"reason":"One-off marketing list does not change the priority account rule; currency rule unchanged (dollars only)."}
+{"op":"update","topic":"express_shipping","key":"proposal.ship_express","value":"Sales asked whether SHIP should count as express. No decision was made (asked again on 2026-04-15, 2026-04-20, 2026-04-21, 2026-12-07, 2026-12-09, 2026-12-15, 2026-12-17, 2027-04-20, 2027-10-08 and 2027-10-15). Keep the current rule: express = AIR only. FOB and REG AIR are not express.","source":["0465-one-off.md"],"reason":"Asked again on 2027-10-15; still no decision, rule unchanged."}
+{"op":"skip","source":["0466-question.md"],"reason":"User questions only; no rule change."}
+{"op":"skip","source":["0467-planning.md"],"reason":"Planning chatter with no decisions."}
+{"op":"skip","source":["0468-access.md"],"reason":"Access requests match existing facts; no change."}
+{"op":"skip","source":["0469-access.md"],"reason":"Access requests match existing facts; no change."}
+{"op":"update","topic":"lines","key":"bulk_line","value":"Bulk line: l_quantity >= 48 (was 40 before 2027-10-22; 45 before 2027-01-01).","source":["0470-ops-bulk-48.md"],"reason":"Decision on 2027-10-22: bulk threshold raised from 40 to 48."}

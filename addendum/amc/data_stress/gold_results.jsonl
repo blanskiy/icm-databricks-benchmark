@@ -1,0 +1,40 @@
+{"id": "n300-s01", "rows": [["165448118790.71"]], "stale": {"fy_offset=11": [["165465744338.39"]], "net_excludes_returns=True": [["82681186182.48"]], "reference_only": [["82704442934.45"]]}}
+{"id": "n300-s02", "rows": [["650357"]], "stale": {"express=('AIR', 'REG AIR')": [["1302379"]], "express=('AIR', 'REG AIR', 'FOB')": [["1953581"]], "fy_offset=11": [["648788"]], "reference_only": [["1298445"]]}}
+{"id": "n300-s03", "rows": [["81724"]], "stale": {"priority_bal=5000": [["204179"]], "priority_bal=7000": [["122678"]], "priority_segments=('BUILDING', 'MACHINERY')": [["54720"]], "reference_only": [["136353"]]}}
+{"id": "n300-s04", "rows": [["69690742492.69"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["104378996712.62"]]}}
+{"id": "n300-s05", "rows": [["2804178"]], "stale": {"late_grace_days=0": [["2879772"]], "fy_offset=11": [["2804976"]], "reference_only": [["2880504"]]}}
+{"id": "n300-s06", "rows": [["0.3843"]], "stale": {"late_grace_days=0": [["0.3678"]]}}
+{"id": "n300-s07", "rows": [["16926"]], "stale": {"large_order=300000": [["64894"]]}}
+{"id": "n300-s08", "rows": [["1004238"]], "stale": {"bulk_qty=45": [["547674"]]}}
+{"id": "n300-s09", "rows": [["1241561"]], "stale": {}}
+{"id": "n300-s10", "rows": [["26370640201.56"]], "stale": {"core_markets=('UNITED STATES', 'GERMANY', 'JAPAN')": [["19756157562.09"]], "net_excludes_returns=True": [["20857596034.75"]], "reference_only": [["15622378106.14"]]}}
+{"id": "n300-s11", "rows": [["227933"]], "stale": {}}
+{"id": "n300-s12", "rows": [["913426"]], "stale": {}}
+{"id": "n300-s13", "rows": [["13861201918.05"]], "stale": {}}
+{"id": "n300-s14", "rows": [["13586"]], "stale": {}}
+{"id": "n300-s15", "rows": [["0.5002"]], "stale": {"fy_offset=11": [["0.5001"]]}}
+{"id": "n300-s16", "rows": [["0.1429"]], "stale": {"express=('AIR', 'REG AIR')": [["0.2858"]], "express=('AIR', 'REG AIR', 'FOB')": [["0.4286"]]}}
+{"id": "n300-s17", "rows": [["18096480338.40"]], "stale": {"priority_bal=5000": [["45061575730.11"]], "priority_bal=7000": [["27153383009.91"]], "priority_segments=('BUILDING', 'MACHINERY')": [["12100007605.38"]], "net_excludes_returns=True": [["9055464255.84"]], "fy_offset=11": [["18067213595.60"]], "reference_only": [["15072897975.04"]]}}
+{"id": "n300-s18", "rows": [["3404"]], "stale": {"large_order=300000": [["13141"]]}}
+{"id": "n300-s19", "rows": [["10365436430.65"]], "stale": {"bulk_qty=45": [["5953981235.14"]], "core_markets=('UNITED STATES', 'GERMANY', 'JAPAN')": [["7770354995.23"]], "reference_only": [["4467980889.27"]]}}
+{"id": "n300-s20", "rows": [["50796"]], "stale": {"late_grace_days=0": [["52222"]]}}
+{"id": "n600-s01", "rows": [["89097216767"]], "stale": {"fy_offset=11": [["82704442934"]], "fy_offset=9": [["82681186182"]], "net_excludes_returns=False": [["165405615548"]], "money_decimals=2": [["89097216767.27"]], "reference_only": [["82704442934.45"]]}}
+{"id": "n600-s02", "rows": [["1301977"]], "stale": {"express=('AIR', 'REG AIR')": [["1301466"]], "express=('AIR', 'REG AIR', 'FOB')": [["1952954"]], "express=('AIR',)": [["650489"]], "fy_offset=11": [["1298227"]], "fy_offset=9": [["1301559"]], "reference_only": [["1298445"]]}}
+{"id": "n600-s03", "rows": [["54491"]], "stale": {"priority_bal=5000": [["136299"]], "priority_bal=7000": [["81758"]], "priority_segments=('BUILDING', 'MACHINERY')": [["54720"]], "priority_segments=('BUILDING', 'MACHINERY', 'AUTOMOBILE')": [["81724"]], "reference_only": [["136353"]]}}
+{"id": "n600-s04", "rows": [["69690742493"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["104378996713"]], "money_decimals=2": [["69690742492.69"]], "reference_only": [["104378996712.62"]]}}
+{"id": "n600-s05", "rows": [["2841667"]], "stale": {"late_grace_days=0": [["2879216"]], "late_grace_days=2": [["2803951"]], "late_grace_days=3": [["2766566"]], "fy_offset=11": [["2842657"]], "fy_offset=9": [["2842018"]], "reference_only": [["2880504"]]}}
+{"id": "n600-s06", "rows": [["0.376"]], "stale": {"late_grace_days=0": [["0.368"]], "late_grace_days=2": [["0.384"]], "late_grace_days=3": [["0.393"]], "reference_only": [["0.3678"]]}}
+{"id": "n600-s07", "rows": [["172241"]], "stale": {"large_order=300000": [["64894"]], "large_order=350000": [["16926"]]}}
+{"id": "n600-s08", "rows": [["274091"]], "stale": {"bulk_qty=45": [["547674"]], "bulk_qty=40": [["1004238"]]}}
+{"id": "n600-s09", "rows": [["1241561"]], "stale": {}}
+{"id": "n600-s10", "rows": [["15656751608"]], "stale": {"core_markets=('UNITED STATES', 'GERMANY', 'JAPAN')": [["15622378106"]], "core_markets=('UNITED STATES', 'GERMANY', 'JAPAN', 'CHINA')": [["20857596035"]], "net_excludes_returns=False": [["19794001152"]], "money_decimals=2": [["15656751608.40"]], "reference_only": [["15622378106.14"]]}}
+{"id": "n600-s11", "rows": [["227933"]], "stale": {}}
+{"id": "n600-s12", "rows": [["454883"]], "stale": {"small_size=10": [["913426"]]}}
+{"id": "n600-s13", "rows": [["20885619875"]], "stale": {"premium_brands=('Brand#11', 'Brand#22')": [["13861201918"]], "money_decimals=2": [["20885619874.82"]], "reference_only": [["13861201918.05"]]}}
+{"id": "n600-s14", "rows": [["13586"]], "stale": {}}
+{"id": "n600-s15", "rows": [["0.461"]], "stale": {"fy_offset=11": [["0.5"]], "fy_offset=9": [["0.5"]], "rate_decimals=4": [["0.4613"]], "reference_only": [["0.5001"]]}}
+{"id": "n600-s16", "rows": [["0.286"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["0.429"]], "express=('AIR',)": [["0.143"]], "rate_decimals=4": [["0.2857"]], "reference_only": [["0.2858"]]}}
+{"id": "n600-s17", "rows": [["6526228305"]], "stale": {"priority_bal=5000": [["16190698298"]], "priority_bal=7000": [["9753585980"]], "priority_segments=('BUILDING', 'MACHINERY')": [["6523047667"]], "priority_segments=('BUILDING', 'MACHINERY', 'AUTOMOBILE')": [["9751549233"]], "net_excludes_returns=False": [["12108261524"]], "fy_offset=11": [["6039577585"]], "fy_offset=9": [["6053874001"]], "money_decimals=2": [["6526228305.05"]], "reference_only": [["15072897975.04"]]}}
+{"id": "n600-s18", "rows": [["34608"]], "stale": {"large_order=300000": [["13141"]], "large_order=350000": [["3404"]]}}
+{"id": "n600-s19", "rows": [["2314920473"]], "stale": {"bulk_qty=45": [["4475816387"]], "bulk_qty=40": [["7781752702"]], "core_markets=('UNITED STATES', 'GERMANY', 'JAPAN')": [["2306754661"]], "core_markets=('UNITED STATES', 'GERMANY', 'JAPAN', 'CHINA')": [["3077994190"]], "money_decimals=2": [["2314920472.85"]], "reference_only": [["4467980889.27"]]}}
+{"id": "n600-s20", "rows": [["51498"]], "stale": {"late_grace_days=0": [["52222"]], "late_grace_days=2": [["50796"]], "late_grace_days=3": [["50102"]]}}

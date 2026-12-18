@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0271-standup.md"], "reason": "Routine standup and job runs; no rule or lasting fact changes."}
+{"op": "skip", "source": ["0272-access.md"], "reason": "Read access to samples.tpch via analysts group and the no-currency-conversion rule are already in the ledger; nothing new."}
+{"op": "skip", "source": ["0273-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0274-run-log.md"], "reason": "Routine run log; no rule changes."}
+{"op": "skip", "source": ["0275-pricing-discount-claim.md"], "reason": "A dashboard bug used 0.05 for discounted lines and was fixed. The rule discounted_line (l_discount >= 0.08) is unchanged."}
+{"op": "skip", "source": ["0276-run-log.md"], "reason": "Routine run log; the fiscal-year slide mix-up was fixed with no rule change."}
+{"op": "skip", "source": ["0277-question.md"], "reason": "User Q&A and routine job runs; no decisions."}
+{"op": "skip", "source": ["0278-access.md"], "reason": "The gold schema write denial and samples.tpch read access are already in the ledger; no currency rule change."}
+{"op": "skip", "source": ["0279-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0280-question.md"], "reason": "User Q&A, and the gold schema write denial is already in the ledger; no new rule."}

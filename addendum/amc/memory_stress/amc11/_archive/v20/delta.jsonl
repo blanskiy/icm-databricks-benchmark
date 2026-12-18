@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0191-one-off.md"], "reason": "Ad hoc requests with no decision; SHIP express still undecided, no rule changes, currency and rounding rules unchanged, job runs only"}
+{"op": "skip", "source": ["0192-one-off.md"], "reason": "Repeats of ad hoc requests with no decision or rule change; job runs only"}
+{"op": "skip", "source": ["0193-standup.md"], "reason": "Routine standup, no lasting rule or fact"}
+{"op": "skip", "source": ["0194-question.md"], "reason": "User Q&A pointing to existing definitions, no rule change"}
+{"op": "skip", "source": ["0195-marketing-core-list.md"], "reason": "One-off marketing list; core markets rule unchanged"}
+{"op": "skip", "source": ["0196-access.md"], "reason": "Access grants and denials already match existing ledger facts; no new rule"}
+{"op": "skip", "source": ["0197-planning.md"], "reason": "Only ideas and undecided plans, nothing decided"}
+{"op": "skip", "source": ["0198-access.md"], "reason": "Access grant and denial consistent with existing ledger; routine"}
+{"op": "skip", "source": ["0199-standup.md"], "reason": "Routine standup, nothing lasting"}
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY, JAPAN and CHINA (CHINA added 2026-10-09). Use the customer's nation (c_nationkey -> n_name) for core market questions. One-off marketing lists with other nations do not change this rule.", "source": ["0200-strategy-core-china.md"], "reason": "Decision on 2026-10-09: CHINA joins the core markets"}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0261-question.md"], "reason": "Routine user questions and job runs; the 2 AM job move is only a possibility, not decided; nothing new that lasts."}
+{"op": "skip", "source": ["0262-access.md"], "reason": "Access decisions repeat what the ledger already says (gold read-only, samples.tpch read via analysts group); the rest is routine job runs."}
+{"op": "skip", "source": ["0263-run-log.md"], "reason": "Routine run log and job stats; no rule changes."}
+{"op": "skip", "source": ["0264-question.md"], "reason": "Routine user questions and job runs; no rule changes."}
+{"op": "skip", "source": ["0265-access.md"], "reason": "Repeats existing access facts (gold read-only, samples.tpch read via analysts group); the rest is routine job runs."}
+{"op": "skip", "source": ["0266-planning.md"], "reason": "Vague plans with no dates or decisions; routine job runs."}
+{"op": "skip", "source": ["0267-standup.md"], "reason": "Routine standup chatter and job runs; no rules."}
+{"op": "skip", "source": ["0268-access.md"], "reason": "Repeats the gold schema read-only fact; the rest is routine job runs."}
+{"op": "skip", "source": ["0269-run-log.md"], "reason": "Routine run log and job stats; no rule changes."}
+{"op": "skip", "source": ["0270-standup.md"], "reason": "Currency answer repeats the existing rule (no conversion, report in dollars); the rest is routine standup and job runs."}
