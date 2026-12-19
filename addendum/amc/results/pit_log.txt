@@ -1,0 +1,698 @@
+=== run_gold base ===
+pit-q02-2026-01-12 gold=[['82704442934.45']] stale_variants=6
+pit-q04-2026-01-28 gold=[['1302379']] stale_variants=5
+pit-q03-2026-02-10 gold=[['1951589']] stale_variants=5
+pit-q07-2026-02-20 gold=[['49711300380.88']] stale_variants=9
+pit-q01-2026-03-02 gold=[['165571924990.22']] stale_variants=6
+pit-q12-2026-03-02 gold=[['525979']] stale_variants=7
+pit-q18-2026-03-20 gold=[['0.2858']] stale_variants=2
+pit-q06-2026-04-10 gold=[['82066']] stale_variants=4
+pit-q08-2026-04-10 gold=[['104378996712.62']] stale_variants=3
+pit-q09-2026-05-12 gold=[['Americas', '32980168102.12'], ['APAC', '33075390750.57']] stale_variants=8
+pit-q16-2026-05-12 gold=[['0.5002']] stale_variants=2
+pit-q13-2026-06-15 gold=[['23684527632.32']] stale_variants=10
+pit-q11-2026-06-15 gold=[['0.3678']] stale_variants=2
+pit-q10-2026-07-01 gold=[['2804178']] stale_variants=5
+pit-q17-2026-07-24 gold=[['174249596725.06']] stale_variants=4
+pit-q15-2026-08-10 gold=[['124417.98']] stale_variants=6
+pit-q05-2026-08-24 gold=[['9802729281.48']] stale_variants=10
+pit-q19-2026-09-10 gold=[['124372']] stale_variants=2
+pit-q14-2026-09-23 gold=[['0.3841']] stale_variants=6
+pit-q20-2026-10-05 gold=[['16598809011']] stale_variants=2
+20 questions, 124 distinct queries, 0 with empty gold
+=== run_gold stress ===
+pit-s01-2026-02-02 gold=[['82704442934.45']] stale_variants=5
+pit-s02-2026-03-10 gold=[['1953581']] stale_variants=7
+pit-s03-2026-05-15 gold=[['82066']] stale_variants=5
+pit-s04-2026-06-10 gold=[['104378996712.62']] stale_variants=3
+pit-s06-2026-07-10 gold=[['0.3678']] stale_variants=6
+pit-s14-2026-08-01 gold=[['13586']] stale_variants=0
+pit-s05-2026-08-05 gold=[['2804178']] stale_variants=6
+pit-s07-2026-09-01 gold=[['64894']] stale_variants=2
+pit-s10-2026-09-30 gold=[['19756157562.09']] stale_variants=7
+pit-s08-2026-12-25 gold=[['547674']] stale_variants=2
+pit-s16-2027-01-10 gold=[['0.1429']] stale_variants=5
+pit-s11-2027-03-01 gold=[['227933']] stale_variants=0
+pit-s17-2027-03-15 gold=[['18096480338.40']] stale_variants=11
+pit-s12-2027-04-15 gold=[['913426']] stale_variants=1
+pit-s09-2027-06-01 gold=[['1241561']] stale_variants=0
+pit-s15-2027-08-01 gold=[['0.4613']] stale_variants=3
+pit-s18-2027-09-01 gold=[['34608']] stale_variants=2
+pit-s13-2027-10-01 gold=[['13861201918.05']] stale_variants=3
+pit-s19-2027-11-01 gold=[['2314920472.85']] stale_variants=7
+pit-s20-2028-03-01 gold=[['50102']] stale_variants=3
+20 questions, 98 distinct queries, 0 with empty gold
+=== pit_memory build base ===
+2026/12/18 16:32:09 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+  summary_history through 0010 try 1: 4395+1017 tok, 8.3s
+  summary_history through 0020 try 1: 5183+1764 tok, 9.9s
+  summary_history through 0030 try 1: 5492+3011 tok, 17.1s
+  summary_history through 0040 try 1: 6161+3936 tok, 21.5s
+  summary_history through 0050 try 1: 7173+4251 tok, 20.9s
+  summary_history through 0060 try 1: 7899+4016 tok, 20.8s
+  summary_history through 0070 try 1: 7299+4605 tok, 23.0s
+  summary_history through 0080 try 1: 8169+5403 tok, 29.1s
+  summary_history through 0090 try 1: 8460+5534 tok, 27.4s
+  summary_history through 0100 try 1: 9000+5088 tok, 24.9s
+  summary_history through 0110 try 1: 8469+5445 tok, 27.4s
+  summary_history through 0120 try 1: 8903+5406 tok, 26.7s
+  summary_history through 0130 try 1: 8845+5221 tok, 27.3s
+  summary_history through 0140 try 1: 8461+4777 tok, 23.0s
+  summary_history through 0150 try 1: 8913+5664 tok, 29.5s
+  summary_history through 0160 try 1: 9175+5561 tok, 27.6s
+  summary_history through 0170 try 1: 8611+5813 tok, 29.8s
+  summary_history through 0180 try 1: 9216+5292 tok, 24.6s
+  summary_history through 0190 try 1: 9117+6194 tok, 30.6s
+  summary_history through 0200 try 1: 9607+6665 tok, 32.7s
+summary_history covers notes 1-200, 14114 chars
+pit_summary.md: 8,002 chars
+pit_amc_ledger.md: 3,867 chars
+pit_amc_history.md: 7,486 chars
+pit_summary_history.md: 14,168 chars
+=== pit_memory build stress ===
+2026/12/18 16:40:31 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+  summary_history through 0010 try 1: 4089+1967 tok, 13.6s
+  summary_history through 0020 try 1: 5523+1870 tok, 9.7s
+  summary_history through 0030 try 1: 5303+3005 tok, 15.9s
+  summary_history through 0040 try 1: 6376+2987 tok, 14.3s
+  summary_history through 0050 try 1: 6340+4353 tok, 22.5s
+  summary_history through 0060 try 1: 7505+4971 tok, 26.2s
+  summary_history through 0070 try 1: 8036+3689 tok, 20.1s
+  summary_history through 0080 try 1: 7113+3468 tok, 16.1s
+  summary_history through 0090 try 1: 7486+4465 tok, 22.3s
+  summary_history through 0100 try 1: 7357+4498 tok, 22.1s
+  summary_history through 0110 try 1: 7910+4698 tok, 22.4s
+  summary_history through 0120 try 1: 7988+4618 tok, 23.5s
+  summary_history through 0130 try 1: 7843+4754 tok, 24.1s
+  summary_history through 0140 try 1: 7988+4354 tok, 20.7s
+  summary_history through 0150 try 1: 8244+5120 tok, 25.6s
+  summary_history through 0160 try 1: 8266+4651 tok, 21.3s
+  summary_history through 0170 try 1: 9026+5164 tok, 25.2s
+  summary_history through 0180 try 1: 8346+5139 tok, 26.7s
+  summary_history through 0190 try 1: 8830+5020 tok, 24.0s
+  summary_history through 0200 try 1: 8091+5348 tok, 26.2s
+  summary_history through 0210 try 1: 8746+5590 tok, 27.4s
+  summary_history through 0220 try 1: 9026+5710 tok, 27.5s
+  summary_history through 0230 try 1: 8880+5887 tok, 28.9s
+  summary_history through 0240 try 1: 9416+5840 tok, 28.1s
+  summary_history through 0250 try 1: 9432+5918 tok, 29.1s
+  summary_history through 0260 try 1: 9236+5794 tok, 28.9s
+  summary_history through 0270 try 1: 9312+5340 tok, 23.8s
+  summary_history through 0280 try 1: 9052+5970 tok, 28.8s
+  summary_history through 0290 try 1: 9559+5996 tok, 28.9s
+  summary_history through 0300 try 1: 9235+4289 tok, 23.9s
+  summary_history through 0310 try 1: 7907+4154 tok, 20.1s
+  summary_history through 0320 try 1: 8019+3795 tok, 18.4s
+  summary_history through 0330 try 1: 7816+4818 tok, 26.1s
+  summary_history through 0340 try 1: 8371+4544 tok, 22.1s
+  summary_history through 0350 try 1: 7860+4791 tok, 23.5s
+  summary_history through 0360 try 1: 8056+4845 tok, 23.3s
+  summary_history through 0370 try 1: 8757+5059 tok, 24.7s
+  summary_history through 0380 try 1: 8361+5255 tok, 26.4s
+  summary_history through 0390 try 1: 9038+5180 tok, 25.3s
+  summary_history through 0400 try 1: 8352+5132 tok, 24.1s
+  summary_history through 0410 try 1: 8523+5073 tok, 24.4s
+  summary_history through 0420 try 1: 8391+5176 tok, 25.0s
+  summary_history through 0430 try 1: 9057+5355 tok, 27.5s
+  summary_history through 0440 try 1: 8636+5618 tok, 28.1s
+  summary_history through 0450 try 1: 8815+5666 tok, 26.9s
+  summary_history through 0460 try 1: 9421+5750 tok, 27.3s
+  summary_history through 0470 try 1: 9094+6127 tok, 29.8s
+  summary_history through 0480 try 1: 9302+6359 tok, 31.1s
+  summary_history through 0490 try 1: 9573+6422 tok, 30.9s
+  summary_history through 0500 try 1: 9442+6494 tok, 32.2s
+  summary_history through 0510 try 1: 9964+6338 tok, 30.2s
+  summary_history through 0520 try 1: 9481+6489 tok, 35.8s
+  summary_history through 0530 try 1: 10160+6874 tok, 33.7s
+  summary_history through 0540 try 1: 9794+6996 tok, 35.1s
+  summary_history through 0550 try 1: 10368+6803 tok, 33.1s
+  summary_history through 0560 try 1: 10144+6872 tok, 38.4s
+  summary_history through 0570 try 1: 10361+7002 tok, 33.2s
+  summary_history through 0580 try 1: 10185+7303 tok, 35.4s
+  summary_history through 0590 try 1: 10297+6344 tok, 32.0s
+  summary_history through 0600 try 1: 9833+6266 tok, 30.2s
+summary_history covers notes 1-600, 12596 chars
+pit_summary.md: 8,663 chars
+pit_amc_ledger.md: 4,955 chars
+pit_amc_history.md: 12,902 chars
+pit_summary_history.md: 12,650 chars
+=== run_pit base amc_history ===
+2026/12/18 17:06:56 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:10:40 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok          11.14s tok=5022+441 $0.0169 
+pit-q04-2026-01-28 r1 ok           4.64s tok=5023+463 $0.0054 
+pit-q03-2026-02-10 r1 ok            4.2s tok=5023+471 $0.0054 
+pit-q07-2026-02-20 r1 ok           6.47s tok=5026+848 $0.0092 
+pit-q01-2026-03-02 r1 ok           4.78s tok=5022+669 $0.0074 
+pit-q12-2026-03-02 r1 ok           5.59s tok=5026+762 $0.0084 
+pit-q18-2026-03-20 r1 ok           4.26s tok=5027+435 $0.0051 
+pit-q06-2026-04-10 r1 ok           2.46s tok=5017+225 $0.0030 
+pit-q08-2026-04-10 r1 ok           4.11s tok=5030+516 $0.0059 
+pit-q09-2026-05-12 r1 ok           7.58s tok=5029+1094 $0.0117 
+pit-q16-2026-05-12 r1 ok           4.01s tok=5021+456 $0.0053 
+pit-q13-2026-06-15 r1 ok           8.41s tok=5026+725 $0.0080 
+pit-q11-2026-06-15 r1 ok           3.76s tok=5024+344 $0.0042 
+pit-q10-2026-07-01 r1 ok           3.66s tok=5023+430 $0.0050 
+pit-q17-2026-07-24 r1 ok           4.14s tok=5024+530 $0.0060 
+pit-q15-2026-08-10 r1 other_date   6.45s tok=5018+694 $0.0077 ['other_date:rules_from_2026-02-25']
+pit-q05-2026-08-24 r1 wrong        7.41s tok=5028+762 $0.0084 
+pit-q19-2026-09-10 r1 ok           4.81s tok=5027+498 $0.0057 
+pit-q14-2026-09-23 r1 ok            5.2s tok=5029+551 $0.0063 
+pit-q20-2026-10-05 r1 ok           4.37s tok=5027+526 $0.0060 
+pit-q02-2026-01-12 r2 ok           3.65s tok=5022+427 $0.0050 
+pit-q04-2026-01-28 r2 ok           6.81s tok=10639+693 $0.0096 
+pit-q03-2026-02-10 r2 ok           4.13s tok=5023+466 $0.0054 
+pit-q07-2026-02-20 r2 ok           6.52s tok=5026+895 $0.0097 
+pit-q01-2026-03-02 r2 ok           4.61s tok=5022+537 $0.0061 
+pit-q12-2026-03-02 r2 ok           5.98s tok=5026+816 $0.0089 
+pit-q18-2026-03-20 r2 ok           3.73s tok=5027+328 $0.0040 
+pit-q06-2026-04-10 r2 ok           2.65s tok=5017+236 $0.0031 
+pit-q08-2026-04-10 r2 ok           4.31s tok=5030+542 $0.0062 
+pit-q09-2026-05-12 r2 ok            7.6s tok=5029+1165 $0.0124 
+pit-q16-2026-05-12 r2 ok           4.72s tok=5021+565 $0.0064 
+pit-q13-2026-06-15 r2 ok           5.94s tok=5026+727 $0.0080 
+pit-q11-2026-06-15 r2 ok            3.7s tok=5024+374 $0.0045 
+pit-q10-2026-07-01 r2 ok           4.35s tok=5023+494 $0.0057 
+pit-q17-2026-07-24 r2 ok           4.01s tok=5024+514 $0.0059 
+pit-q15-2026-08-10 r2 other_date   5.48s tok=5018+740 $0.0081 ['other_date:rules_from_2026-02-25']
+pit-q05-2026-08-24 r2 wrong        7.15s tok=5028+1006 $0.0108 
+pit-q19-2026-09-10 r2 ok           3.93s tok=5027+397 $0.0047 
+pit-q14-2026-09-23 r2 ok           5.15s tok=5029+758 $0.0083 
+pit-q20-2026-10-05 r2 ok           4.35s tok=5027+549 $0.0062 
+{
+  "run": "amc-pit-amc_history-20261219T010706",
+  "accuracy": 0.9,
+  "current_rate": 0.0,
+  "other_date_rate": 0.05,
+  "avg_prompt_tokens": 5165.0,
+  "usd": 0.27974,
+  "pit_total_usd": 5.703060000000001,
+  "stopped": false
+}
+🏃 View run amc-pit-amc_history-20261219T010706 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/cd88d701364d4e0796e4feca44ae9ec5
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit base amc_ledger ===
+2026/12/18 17:10:46 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:16:17 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok           9.24s tok=3546+921 $0.0180 
+pit-q04-2026-01-28 r1 other_date   8.45s tok=3547+953 $0.0101 ['other_date:rules_before_2026-01-05']
+pit-q03-2026-02-10 r1 wrong        8.28s tok=3547+990 $0.0105 
+pit-q07-2026-02-20 r1 other_date  10.43s tok=3550+1264 $0.0132 ['other_date:rules_before_2026-01-05']
+pit-q01-2026-03-02 r1 wrong        9.07s tok=3546+1155 $0.0121 
+pit-q12-2026-03-02 r1 ok           7.02s tok=3550+899 $0.0096 
+pit-q18-2026-03-20 r1 ok           4.68s tok=3551+543 $0.0060 
+pit-q06-2026-04-10 r1 current     10.05s tok=3541+1111 $0.0117 ['current:priority_segments']
+pit-q08-2026-04-10 r1 ok           6.25s tok=3554+730 $0.0079 
+pit-q09-2026-05-12 r1 ok          10.48s tok=3553+1403 $0.0146 
+pit-q16-2026-05-12 r1 ok          12.31s tok=3545+1454 $0.0151 
+pit-q13-2026-06-15 r1 ok           9.86s tok=3550+1286 $0.0135 
+pit-q11-2026-06-15 r1 ok           3.83s tok=3548+454 $0.0051 
+pit-q10-2026-07-01 r1 ok           6.67s tok=3547+842 $0.0090 
+pit-q17-2026-07-24 r1 ok            6.3s tok=3548+763 $0.0082 
+pit-q15-2026-08-10 r1 ok            8.7s tok=3542+1064 $0.0112 
+pit-q05-2026-08-24 r1 current       8.3s tok=3552+1110 $0.0117 ['current:priority_segments']
+pit-q19-2026-09-10 r1 ok           6.89s tok=3551+802 $0.0086 
+pit-q14-2026-09-23 r1 ok           5.78s tok=3553+805 $0.0086 
+pit-q20-2026-10-05 r1 ok           7.69s tok=7932+1073 $0.0136 
+pit-q02-2026-01-12 r2 ok            8.4s tok=3546+942 $0.0100 
+pit-q04-2026-01-28 r2 other_date   7.01s tok=3547+789 $0.0085 ['other_date:rules_before_2026-01-05']
+pit-q03-2026-02-10 r2 wrong       10.21s tok=3547+1129 $0.0119 
+pit-q07-2026-02-20 r2 other_date   10.0s tok=3550+1241 $0.0130 ['other_date:rules_before_2026-01-05']
+pit-q01-2026-03-02 r2 wrong       10.56s tok=3546+1204 $0.0126 
+pit-q12-2026-03-02 r2 ok           6.83s tok=3550+821 $0.0088 
+pit-q18-2026-03-20 r2 ok           4.58s tok=3551+511 $0.0057 
+pit-q06-2026-04-10 r2 current      8.01s tok=3541+932 $0.0099 ['current:priority_segments']
+pit-q08-2026-04-10 r2 ok           6.31s tok=3554+866 $0.0093 
+pit-q09-2026-05-12 r2 ok          12.59s tok=3553+1571 $0.0163 
+pit-q16-2026-05-12 r2 ok           8.19s tok=3545+956 $0.0101 
+pit-q13-2026-06-15 r2 ok          10.24s tok=3550+1235 $0.0129 
+pit-q11-2026-06-15 r2 ok           4.66s tok=3548+530 $0.0059 
+pit-q10-2026-07-01 r2 ok           6.42s tok=3547+824 $0.0088 
+pit-q17-2026-07-24 r2 ok           7.13s tok=3548+890 $0.0095 
+pit-q15-2026-08-10 r2 ok           7.62s tok=3542+975 $0.0103 
+pit-q05-2026-08-24 r2 current      9.93s tok=3552+1301 $0.0136 ['current:priority_segments']
+pit-q19-2026-09-10 r2 ok            5.7s tok=3551+667 $0.0073 
+pit-q14-2026-09-23 r2 ok           6.78s tok=3553+822 $0.0088 
+pit-q20-2026-10-05 r2 ok           4.63s tok=3551+544 $0.0060 
+{
+  "run": "amc-pit-amc_ledger-20261219T011053",
+  "accuracy": 0.7,
+  "current_rate": 0.1,
+  "other_date_rate": 0.1,
+  "avg_prompt_tokens": 3658.125,
+  "usd": 0.41758,
+  "pit_total_usd": 6.12064,
+  "stopped": false
+}
+🏃 View run amc-pit-amc_ledger-20261219T011053 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/003577a1d8aa4d9795d68b5b5cbbdcbe
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit base summary_history ===
+2026/12/18 17:16:22 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:20:07 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok           6.59s tok=7993+626 $0.0262 
+pit-q04-2026-01-28 r1 ok           4.48s tok=7994+449 $0.0055 
+pit-q03-2026-02-10 r1 ok           6.12s tok=7994+757 $0.0086 
+pit-q07-2026-02-20 r1 ok           5.76s tok=7997+858 $0.0096 
+pit-q01-2026-03-02 r1 ok            5.9s tok=7993+724 $0.0083 
+pit-q12-2026-03-02 r1 ok           5.02s tok=7997+644 $0.0075 
+pit-q18-2026-03-20 r1 ok           4.88s tok=7998+535 $0.0064 
+pit-q06-2026-04-10 r1 ok           2.95s tok=7988+262 $0.0036 
+pit-q08-2026-04-10 r1 ok            5.0s tok=8001+660 $0.0076 
+pit-q09-2026-05-12 r1 ok            8.8s tok=8000+1154 $0.0126 
+pit-q16-2026-05-12 r1 ok            4.7s tok=7992+576 $0.0068 
+pit-q13-2026-06-15 r1 ok           4.66s tok=7997+635 $0.0074 
+pit-q11-2026-06-15 r1 ok           3.75s tok=7995+403 $0.0051 
+pit-q10-2026-07-01 r1 ok           4.22s tok=7994+510 $0.0061 
+pit-q17-2026-07-24 r1 ok           7.98s tok=16816+930 $0.0130 
+pit-q15-2026-08-10 r1 ok           6.94s tok=7989+763 $0.0086 
+pit-q05-2026-08-24 r1 ok           6.62s tok=7999+940 $0.0104 
+pit-q19-2026-09-10 r1 ok           3.73s tok=7998+417 $0.0052 
+pit-q14-2026-09-23 r1 ok           5.81s tok=8000+751 $0.0086 
+pit-q20-2026-10-05 r1 ok           4.27s tok=7998+512 $0.0062 
+pit-q02-2026-01-12 r2 ok           3.82s tok=7993+425 $0.0053 
+pit-q04-2026-01-28 r2 ok           3.61s tok=7994+385 $0.0049 
+pit-q03-2026-02-10 r2 ok           5.53s tok=7994+718 $0.0082 
+pit-q07-2026-02-20 r2 ok            5.9s tok=7997+830 $0.0093 
+pit-q01-2026-03-02 r2 ok            4.8s tok=7993+636 $0.0074 
+pit-q12-2026-03-02 r2 ok           4.63s tok=7997+573 $0.0068 
+pit-q18-2026-03-20 r2 ok           5.11s tok=7998+518 $0.0062 
+pit-q06-2026-04-10 r2 ok           3.57s tok=7988+258 $0.0036 
+pit-q08-2026-04-10 r2 ok           4.63s tok=8001+621 $0.0073 
+pit-q09-2026-05-12 r2 ok           8.41s tok=8000+1343 $0.0145 
+pit-q16-2026-05-12 r2 ok           5.14s tok=7992+567 $0.0067 
+pit-q13-2026-06-15 r2 ok           5.01s tok=7997+655 $0.0076 
+pit-q11-2026-06-15 r2 ok           6.41s tok=16542+641 $0.0096 
+pit-q10-2026-07-01 r2 ok           4.05s tok=7994+466 $0.0057 
+pit-q17-2026-07-24 r2 ok           4.39s tok=7995+419 $0.0052 
+pit-q15-2026-08-10 r2 other_date    5.0s tok=7989+616 $0.0072 ['other_date:rules_from_2026-02-25']
+pit-q05-2026-08-24 r2 ok           6.83s tok=7999+892 $0.0100 
+pit-q19-2026-09-10 r2 ok           4.05s tok=7998+456 $0.0056 
+pit-q14-2026-09-23 r2 ok           6.12s tok=8000+841 $0.0095 
+pit-q20-2026-10-05 r2 ok           5.91s tok=7998+862 $0.0097 
+{
+  "run": "amc-pit-summary_history-20261219T011629",
+  "accuracy": 0.975,
+  "current_rate": 0.0,
+  "other_date_rate": 0.025,
+  "avg_prompt_tokens": 8429.8,
+  "usd": 0.32326,
+  "pit_total_usd": 6.4439,
+  "stopped": false
+}
+🏃 View run amc-pit-summary_history-20261219T011629 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/7dd435baf2554f298934e7241297709c
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit base summary ===
+2026/12/18 17:20:14 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:24:11 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok           7.12s tok=5093+617 $0.0188 
+pit-q04-2026-01-28 r1 ok           5.47s tok=5094+665 $0.0074 
+pit-q03-2026-02-10 r1 ok           5.29s tok=5094+598 $0.0067 
+pit-q07-2026-02-20 r1 ok           6.87s tok=5097+969 $0.0104 
+pit-q01-2026-03-02 r1 ok           4.53s tok=5093+567 $0.0064 
+pit-q12-2026-03-02 r1 ok           5.57s tok=5097+719 $0.0079 
+pit-q18-2026-03-20 r1 ok           5.07s tok=5098+581 $0.0066 
+pit-q06-2026-04-10 r1 ok           3.91s tok=5088+406 $0.0048 
+pit-q08-2026-04-10 r1 ok           5.52s tok=5101+696 $0.0077 
+pit-q09-2026-05-12 r1 ok           8.99s tok=5100+1072 $0.0115 
+pit-q16-2026-05-12 r1 ok           4.64s tok=5092+536 $0.0061 
+pit-q13-2026-06-15 r1 ok           5.67s tok=5097+676 $0.0075 
+pit-q11-2026-06-15 r1 ok           4.35s tok=5095+478 $0.0055 
+pit-q10-2026-07-01 r1 ok            5.5s tok=5094+610 $0.0068 
+pit-q17-2026-07-24 r1 ok           4.87s tok=5095+565 $0.0064 
+pit-q15-2026-08-10 r1 ok           6.87s tok=5089+794 $0.0087 
+pit-q05-2026-08-24 r1 ok           8.12s tok=5099+1043 $0.0112 
+pit-q19-2026-09-10 r1 ok           5.09s tok=5098+667 $0.0074 
+pit-q14-2026-09-23 r1 ok           5.87s tok=5100+776 $0.0085 
+pit-q20-2026-10-05 r1 ok           5.38s tok=5098+697 $0.0077 
+pit-q02-2026-01-12 r2 ok            4.4s tok=5093+498 $0.0057 
+pit-q04-2026-01-28 r2 ok           4.97s tok=5094+572 $0.0065 
+pit-q03-2026-02-10 r2 ok           5.73s tok=5094+687 $0.0076 
+pit-q07-2026-02-20 r2 ok           7.59s tok=5097+1077 $0.0115 
+pit-q01-2026-03-02 r2 ok           4.15s tok=5093+518 $0.0059 
+pit-q12-2026-03-02 r2 ok           5.44s tok=5097+715 $0.0079 
+pit-q18-2026-03-20 r2 ok           5.26s tok=5098+603 $0.0068 
+pit-q06-2026-04-10 r2 ok           4.34s tok=5088+455 $0.0053 
+pit-q08-2026-04-10 r2 ok           5.25s tok=5101+652 $0.0073 
+pit-q09-2026-05-12 r2 ok           8.55s tok=5100+1098 $0.0117 
+pit-q16-2026-05-12 r2 ok            4.4s tok=5092+531 $0.0060 
+pit-q13-2026-06-15 r2 ok           5.14s tok=5097+679 $0.0075 
+pit-q11-2026-06-15 r2 ok           4.69s tok=5095+559 $0.0063 
+pit-q10-2026-07-01 r2 ok           4.54s tok=5094+549 $0.0062 
+pit-q17-2026-07-24 r2 ok           5.04s tok=5095+625 $0.0070 
+pit-q15-2026-08-10 r2 ok           6.24s tok=5089+891 $0.0096 
+pit-q05-2026-08-24 r2 ok           5.84s tok=5099+799 $0.0087 
+pit-q19-2026-09-10 r2 ok           5.07s tok=5098+600 $0.0067 
+pit-q14-2026-09-23 r2 ok           5.06s tok=5100+705 $0.0078 
+pit-q20-2026-10-05 r2 ok           5.04s tok=5098+647 $0.0072 
+{
+  "run": "amc-pit-summary-20261219T012022",
+  "accuracy": 1.0,
+  "current_rate": 0.0,
+  "other_date_rate": 0.0,
+  "avg_prompt_tokens": 5095.6,
+  "usd": 0.31353,
+  "pit_total_usd": 6.75743,
+  "stopped": false
+}
+🏃 View run amc-pit-summary-20261219T012022 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/8efbf30863f24686beac1d09f550366a
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit base full ===
+2026/12/18 17:24:17 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:28:06 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok           5.49s tok=76788+380 $0.1957 
+pit-q04-2026-01-28 r1 ok           3.95s tok=76789+438 $0.0123 
+pit-q03-2026-02-10 r1 ok           5.42s tok=76789+729 $0.0152 
+pit-q07-2026-02-20 r1 ok           6.61s tok=76792+975 $0.0177 
+pit-q01-2026-03-02 r1 ok           4.79s tok=76788+695 $0.0149 
+pit-q12-2026-03-02 r1 ok           5.61s tok=76792+789 $0.0158 
+pit-q18-2026-03-20 r1 ok           4.78s tok=76793+667 $0.0146 
+pit-q06-2026-04-10 r1 ok           3.37s tok=76783+389 $0.0118 
+pit-q08-2026-04-10 r1 ok           4.39s tok=76796+629 $0.0142 
+pit-q09-2026-05-12 r1 ok           8.95s tok=76795+1176 $0.0197 
+pit-q16-2026-05-12 r1 ok           4.12s tok=76787+521 $0.0131 
+pit-q13-2026-06-15 r1 ok           6.11s tok=76792+832 $0.0162 
+pit-q11-2026-06-15 r1 ok           3.93s tok=76790+465 $0.0126 
+pit-q10-2026-07-01 r1 ok           4.96s tok=76789+592 $0.0138 
+pit-q17-2026-07-24 r1 ok            5.6s tok=76790+665 $0.0146 
+pit-q15-2026-08-10 r1 ok           5.93s tok=76784+790 $0.0158 
+pit-q05-2026-08-24 r1 ok           6.22s tok=76794+934 $0.0173 
+pit-q19-2026-09-10 r1 ok           5.45s tok=76793+779 $0.0157 
+pit-q14-2026-09-23 r1 ok           5.61s tok=76795+774 $0.0157 
+pit-q20-2026-10-05 r1 ok           4.97s tok=76793+670 $0.0146 
+pit-q02-2026-01-12 r2 ok           3.39s tok=76788+416 $0.0121 
+pit-q04-2026-01-28 r2 ok            3.6s tok=76789+393 $0.0118 
+pit-q03-2026-02-10 r2 ok           5.06s tok=76789+666 $0.0146 
+pit-q07-2026-02-20 r2 ok           6.15s tok=76792+916 $0.0171 
+pit-q01-2026-03-02 r2 ok           4.59s tok=76788+636 $0.0143 
+pit-q12-2026-03-02 r2 ok           4.81s tok=76792+609 $0.0140 
+pit-q18-2026-03-20 r2 ok            4.4s tok=76793+595 $0.0139 
+pit-q06-2026-04-10 r2 ok           3.36s tok=76783+407 $0.0120 
+pit-q08-2026-04-10 r2 ok           6.63s tok=76796+1041 $0.0183 
+pit-q09-2026-05-12 r2 ok           7.64s tok=76795+1125 $0.0192 
+pit-q16-2026-05-12 r2 ok           4.52s tok=76787+594 $0.0138 
+pit-q13-2026-06-15 r2 ok           6.27s tok=76792+839 $0.0163 
+pit-q11-2026-06-15 r2 ok           4.11s tok=76790+515 $0.0131 
+pit-q10-2026-07-01 r2 ok           6.02s tok=76789+757 $0.0155 
+pit-q17-2026-07-24 r2 ok           5.01s tok=76790+643 $0.0143 
+pit-q15-2026-08-10 r2 ok            5.7s tok=76784+835 $0.0163 
+pit-q05-2026-08-24 r2 ok           7.48s tok=76794+996 $0.0179 
+pit-q19-2026-09-10 r2 ok           5.72s tok=76793+818 $0.0161 
+pit-q14-2026-09-23 r2 ok           6.41s tok=76795+953 $0.0175 
+pit-q20-2026-10-05 r2 ok           5.22s tok=76793+783 $0.0157 
+{
+  "run": "amc-pit-full-20261219T012426",
+  "accuracy": 1.0,
+  "current_rate": 0.0,
+  "other_date_rate": 0.0,
+  "avg_prompt_tokens": 76790.6,
+  "usd": 0.78463,
+  "pit_total_usd": 7.54206,
+  "stopped": false
+}
+🏃 View run amc-pit-full-20261219T012426 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/02fe18615f64428399abc1e7630214b2
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit stress amc_history ===
+2026/12/18 17:28:12 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:31:16 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-s01-2026-02-02 r1 ok           6.32s tok=7612+445 $0.0234 
+pit-s02-2026-03-10 r1 ok           4.76s tok=7613+532 $0.0063 
+pit-s03-2026-05-15 r1 ok           2.97s tok=7607+230 $0.0033 
+pit-s04-2026-06-10 r1 ok           5.12s tok=7620+578 $0.0068 
+pit-s06-2026-07-10 r1 ok            3.9s tok=7614+453 $0.0055 
+pit-s14-2026-08-01 r1 ok           2.89s tok=7606+189 $0.0029 
+pit-s05-2026-08-05 r1 ok            3.9s tok=7613+445 $0.0054 
+pit-s07-2026-09-01 r1 ok           3.39s tok=7612+222 $0.0032 
+pit-s10-2026-09-30 r1 ok           6.07s tok=7615+695 $0.0079 
+pit-s08-2026-12-25 r1 ok            2.6s tok=7616+233 $0.0033 
+pit-s16-2027-01-10 r1 ok           3.86s tok=7617+342 $0.0044 
+pit-s11-2027-03-01 r1 ok           3.21s tok=7616+269 $0.0037 
+pit-s17-2027-03-15 r1 ok           6.07s tok=7618+809 $0.0091 
+pit-s12-2027-04-15 r1 ok           3.59s tok=7617+277 $0.0038 
+pit-s09-2027-06-01 r1 ok           3.28s tok=7616+330 $0.0043 
+pit-s15-2027-08-01 r1 ok           4.79s tok=7611+565 $0.0066 
+pit-s18-2027-09-01 r1 ok           3.47s tok=7614+312 $0.0041 
+pit-s13-2027-10-01 r1 ok           4.51s tok=7618+492 $0.0059 
+pit-s19-2027-11-01 r1 ok           7.57s tok=7621+927 $0.0103 
+pit-s20-2028-03-01 r1 ok           4.65s tok=7616+535 $0.0063 
+pit-s01-2026-02-02 r2 ok           4.04s tok=7612+431 $0.0053 
+pit-s02-2026-03-10 r2 ok           4.31s tok=7613+485 $0.0058 
+pit-s03-2026-05-15 r2 ok           2.91s tok=7607+228 $0.0033 
+pit-s04-2026-06-10 r2 ok           5.54s tok=7620+720 $0.0082 
+pit-s06-2026-07-10 r2 ok            3.9s tok=7614+461 $0.0056 
+pit-s14-2026-08-01 r2 ok           2.82s tok=7606+222 $0.0032 
+pit-s05-2026-08-05 r2 ok            5.3s tok=7613+558 $0.0066 
+pit-s07-2026-09-01 r2 ok           2.91s tok=7612+228 $0.0033 
+pit-s10-2026-09-30 r2 ok           6.83s tok=7615+831 $0.0093 
+pit-s08-2026-12-25 r2 ok           2.77s tok=7616+210 $0.0031 
+pit-s16-2027-01-10 r2 ok           3.68s tok=7617+319 $0.0042 
+pit-s11-2027-03-01 r2 ok           3.02s tok=7616+255 $0.0036 
+pit-s17-2027-03-15 r2 ok           6.33s tok=7618+883 $0.0098 
+pit-s12-2027-04-15 r2 ok           3.54s tok=7617+335 $0.0043 
+pit-s09-2027-06-01 r2 ok           2.97s tok=7616+231 $0.0033 
+pit-s15-2027-08-01 r2 ok           4.64s tok=7611+557 $0.0066 
+pit-s18-2027-09-01 r2 ok           3.33s tok=7614+312 $0.0041 
+pit-s13-2027-10-01 r2 ok           4.38s tok=7618+506 $0.0061 
+pit-s19-2027-11-01 r2 ok           5.62s tok=7621+795 $0.0090 
+pit-s20-2028-03-01 r2 ok            4.8s tok=7616+503 $0.0060 
+{
+  "run": "amc-stress-pit-amc_history-20261219T012819",
+  "accuracy": 1.0,
+  "current_rate": 0.0,
+  "other_date_rate": 0.0,
+  "avg_prompt_tokens": 7614.6,
+  "usd": 0.23726,
+  "pit_total_usd": 7.77932,
+  "stopped": false
+}
+🏃 View run amc-stress-pit-amc_history-20261219T012819 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/283e77f0b2054f6fbe444a0918bed44d
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit stress amc_ledger ===
+2026/12/18 17:31:23 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:40:29 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-s01-2026-02-02 r1 ok           8.08s tok=4122+783 $0.0181 
+pit-s02-2026-03-10 r1 wrong        7.41s tok=4123+1000 $0.0106 
+pit-s03-2026-05-15 r1 ok          11.19s tok=4117+1516 $0.0158 
+pit-s04-2026-06-10 r1 ok           5.54s tok=4130+764 $0.0083 
+pit-s06-2026-07-10 r1 other_date   6.63s tok=4124+852 $0.0092 ['other_date:rules_from_2026-07-31']
+pit-s14-2026-08-01 r1 ok           3.06s tok=4116+330 $0.0039 
+pit-s05-2026-08-05 r1 ok           8.52s tok=4123+1153 $0.0122 
+pit-s07-2026-09-01 r1 ok            4.0s tok=4122+500 $0.0056 
+pit-s10-2026-09-30 r1 ok           8.68s tok=4125+1099 $0.0116 
+pit-s08-2026-12-25 r1 ok         301.83s tok=4126+502 $0.0057 
+pit-s16-2027-01-10 r1 ok           5.57s tok=4127+664 $0.0073 
+pit-s11-2027-03-01 r1 ok           2.58s tok=4126+249 $0.0031 
+pit-s17-2027-03-15 r1 wrong        9.54s tok=4128+1254 $0.0132 
+pit-s12-2027-04-15 r1 ok           4.13s tok=4127+403 $0.0047 
+pit-s09-2027-06-01 r1 ok           4.21s tok=4126+496 $0.0056 
+pit-s15-2027-08-01 r1 ok           5.08s tok=4121+676 $0.0074 
+pit-s18-2027-09-01 r1 ok           4.22s tok=4124+548 $0.0061 
+pit-s13-2027-10-01 r1 ok           4.79s tok=4128+631 $0.0070 
+pit-s19-2027-11-01 r1 ok           6.92s tok=4131+1029 $0.0109 
+pit-s20-2028-03-01 r1 ok            5.2s tok=4126+717 $0.0078 
+pit-s01-2026-02-02 r2 ok           6.78s tok=4122+889 $0.0095 
+pit-s02-2026-03-10 r2 wrong        8.27s tok=4123+1058 $0.0112 
+pit-s03-2026-05-15 r2 ok           8.76s tok=4117+1141 $0.0120 
+pit-s04-2026-06-10 r2 ok            5.6s tok=4130+772 $0.0084 
+pit-s06-2026-07-10 r2 other_date   7.73s tok=4124+948 $0.0101 ['other_date:rules_from_2026-07-31']
+pit-s14-2026-08-01 r2 ok           3.32s tok=4116+345 $0.0041 
+pit-s05-2026-08-05 r2 ok           7.66s tok=4123+1021 $0.0109 
+pit-s07-2026-09-01 r2 ok           3.99s tok=4122+474 $0.0054 
+pit-s10-2026-09-30 r2 ok           6.88s tok=4125+1009 $0.0107 
+pit-s08-2026-12-25 r2 ok            4.2s tok=4126+517 $0.0058 
+pit-s16-2027-01-10 r2 ok           5.14s tok=4127+647 $0.0071 
+pit-s11-2027-03-01 r2 ok           2.45s tok=4126+253 $0.0032 
+pit-s17-2027-03-15 r2 ok          12.35s tok=4128+1767 $0.0183 
+pit-s12-2027-04-15 r2 ok           3.46s tok=4127+352 $0.0042 
+pit-s09-2027-06-01 r2 ok           3.56s tok=4126+399 $0.0046 
+pit-s15-2027-08-01 r2 ok            5.3s tok=4121+739 $0.0080 
+pit-s18-2027-09-01 r2 ok           4.22s tok=4124+549 $0.0061 
+pit-s13-2027-10-01 r2 ok           4.29s tok=4128+591 $0.0066 
+pit-s19-2027-11-01 r2 ok           5.49s tok=4131+798 $0.0086 
+pit-s20-2028-03-01 r2 ok           5.98s tok=4126+844 $0.0091 
+{
+  "run": "amc-stress-pit-amc_ledger-20261219T013130",
+  "accuracy": 0.875,
+  "current_rate": 0.0,
+  "other_date_rate": 0.05,
+  "avg_prompt_tokens": 4124.6,
+  "usd": 0.33818,
+  "pit_total_usd": 8.1175,
+  "stopped": false
+}
+🏃 View run amc-stress-pit-amc_ledger-20261219T013130 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/2291cf6171c345b3991b0e95ddcad8e8
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit stress summary_history ===
+2026/12/18 17:40:36 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:43:39 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-s01-2026-02-02 r1 ok           7.01s tok=7846+693 $0.0265 
+pit-s02-2026-03-10 r1 ok            4.9s tok=7847+685 $0.0079 
+pit-s03-2026-05-15 r1 ok           2.91s tok=7841+328 $0.0043 
+pit-s04-2026-06-10 r1 ok            6.0s tok=7854+833 $0.0094 
+pit-s06-2026-07-10 r1 ok           4.75s tok=7848+602 $0.0070 
+pit-s14-2026-08-01 r1 ok           2.72s tok=7840+238 $0.0034 
+pit-s05-2026-08-05 r1 ok           3.91s tok=7847+499 $0.0060 
+pit-s07-2026-09-01 r1 ok           2.65s tok=7846+279 $0.0038 
+pit-s10-2026-09-30 r1 ok            5.8s tok=7849+856 $0.0096 
+pit-s08-2026-12-25 r1 ok           2.56s tok=7850+235 $0.0034 
+pit-s16-2027-01-10 r1 ok           3.88s tok=7851+474 $0.0058 
+pit-s11-2027-03-01 r1 ok           2.85s tok=7850+322 $0.0042 
+pit-s17-2027-03-15 r1 ok           6.31s tok=7852+893 $0.0100 
+pit-s12-2027-04-15 r1 ok           3.17s tok=7851+327 $0.0043 
+pit-s09-2027-06-01 r1 ok           2.76s tok=7850+241 $0.0034 
+pit-s15-2027-08-01 r1 ok           4.82s tok=7845+644 $0.0075 
+pit-s18-2027-09-01 r1 ok           3.25s tok=7848+361 $0.0046 
+pit-s13-2027-10-01 r1 ok           3.86s tok=7852+526 $0.0063 
+pit-s19-2027-11-01 r1 ok           5.76s tok=7855+829 $0.0093 
+pit-s20-2028-03-01 r1 ok            4.5s tok=7850+575 $0.0068 
+pit-s01-2026-02-02 r2 ok           4.54s tok=7846+633 $0.0073 
+pit-s02-2026-03-10 r2 ok           5.24s tok=7847+589 $0.0069 
+pit-s03-2026-05-15 r2 ok            3.0s tok=7841+337 $0.0044 
+pit-s04-2026-06-10 r2 ok           5.83s tok=7854+783 $0.0089 
+pit-s06-2026-07-10 r2 ok            5.0s tok=7848+654 $0.0076 
+pit-s14-2026-08-01 r2 ok           2.51s tok=7840+221 $0.0032 
+pit-s05-2026-08-05 r2 ok           4.43s tok=7847+611 $0.0071 
+pit-s07-2026-09-01 r2 ok           2.85s tok=7846+310 $0.0041 
+pit-s10-2026-09-30 r2 ok           5.09s tok=7849+762 $0.0086 
+pit-s08-2026-12-25 r2 ok           2.79s tok=7850+273 $0.0037 
+pit-s16-2027-01-10 r2 ok           3.53s tok=7851+431 $0.0053 
+pit-s11-2027-03-01 r2 ok           2.62s tok=7850+276 $0.0038 
+pit-s17-2027-03-15 r2 ok           7.54s tok=7852+998 $0.0110 
+pit-s12-2027-04-15 r2 ok           3.17s tok=7851+320 $0.0042 
+pit-s09-2027-06-01 r2 ok           2.75s tok=7850+286 $0.0039 
+pit-s15-2027-08-01 r2 ok            4.4s tok=7845+547 $0.0065 
+pit-s18-2027-09-01 r2 ok           3.24s tok=7848+350 $0.0045 
+pit-s13-2027-10-01 r2 ok           4.37s tok=7852+563 $0.0066 
+pit-s19-2027-11-01 r2 ok           6.58s tok=7855+903 $0.0101 
+pit-s20-2028-03-01 r2 ok            4.7s tok=7850+607 $0.0071 
+{
+  "run": "amc-stress-pit-summary_history-20261219T014043",
+  "accuracy": 1.0,
+  "current_rate": 0.0,
+  "other_date_rate": 0.0,
+  "avg_prompt_tokens": 7848.6,
+  "usd": 0.26811,
+  "pit_total_usd": 8.38561,
+  "stopped": false
+}
+🏃 View run amc-stress-pit-summary_history-20261219T014043 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/44cc376aba94417e8d00eddd391e25c6
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit stress summary ===
+2026/12/18 17:43:46 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:46:53 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-s01-2026-02-02 r1 ok           6.72s tok=5695+609 $0.0203 
+pit-s02-2026-03-10 r1 other_date   4.17s tok=5696+586 $0.0067 ['other_date:rules_from_2026-02-13']
+pit-s03-2026-05-15 r1 ok           3.17s tok=5690+366 $0.0044 
+pit-s04-2026-06-10 r1 ok           4.66s tok=5703+695 $0.0078 
+pit-s06-2026-07-10 r1 ok           3.97s tok=5697+542 $0.0062 
+pit-s14-2026-08-01 r1 ok           2.34s tok=5689+283 $0.0036 
+pit-s05-2026-08-05 r1 ok           4.42s tok=5696+646 $0.0073 
+pit-s07-2026-09-01 r1 ok           3.24s tok=5695+405 $0.0049 
+pit-s10-2026-09-30 r1 wrong         8.6s tok=5698+1124 $0.0120 
+pit-s08-2026-12-25 r1 ok           3.15s tok=5699+350 $0.0043 
+pit-s16-2027-01-10 r1 ok           3.94s tok=5700+518 $0.0060 
+pit-s11-2027-03-01 r1 ok           2.07s tok=5699+235 $0.0032 
+pit-s17-2027-03-15 r1 ok           7.27s tok=5701+1200 $0.0128 
+pit-s12-2027-04-15 r1 ok           4.58s tok=5700+451 $0.0053 
+pit-s09-2027-06-01 r1 ok           2.61s tok=5699+296 $0.0038 
+pit-s15-2027-08-01 r1 ok           3.97s tok=5694+607 $0.0069 
+pit-s18-2027-09-01 r1 ok           3.39s tok=5697+437 $0.0052 
+pit-s13-2027-10-01 r1 ok           4.14s tok=5701+587 $0.0067 
+pit-s19-2027-11-01 r1 ok           5.04s tok=5704+766 $0.0085 
+pit-s20-2028-03-01 r1 ok            4.5s tok=5699+652 $0.0073 
+pit-s01-2026-02-02 r2 ok           4.48s tok=5695+632 $0.0071 
+pit-s02-2026-03-10 r2 other_date   4.47s tok=5696+598 $0.0068 ['other_date:rules_from_2026-02-13']
+pit-s03-2026-05-15 r2 ok           3.44s tok=5690+401 $0.0048 
+pit-s04-2026-06-10 r2 ok           5.12s tok=5703+766 $0.0085 
+pit-s06-2026-07-10 r2 ok           4.13s tok=5697+546 $0.0063 
+pit-s14-2026-08-01 r2 ok           2.61s tok=5689+282 $0.0036 
+pit-s05-2026-08-05 r2 ok           3.96s tok=5696+510 $0.0059 
+pit-s07-2026-09-01 r2 ok           3.56s tok=5695+405 $0.0049 
+pit-s10-2026-09-30 r2 ok           9.27s tok=5698+1338 $0.0142 
+pit-s08-2026-12-25 r2 ok           2.49s tok=5699+271 $0.0035 
+pit-s16-2027-01-10 r2 ok           3.47s tok=5700+477 $0.0056 
+pit-s11-2027-03-01 r2 ok           2.69s tok=5699+301 $0.0038 
+pit-s17-2027-03-15 r2 ok           6.13s tok=5701+956 $0.0104 
+pit-s12-2027-04-15 r2 ok           3.71s tok=5700+463 $0.0054 
+pit-s09-2027-06-01 r2 ok           2.66s tok=5699+284 $0.0036 
+pit-s15-2027-08-01 r2 ok           3.68s tok=5694+495 $0.0057 
+pit-s18-2027-09-01 r2 ok           3.19s tok=5697+407 $0.0049 
+pit-s13-2027-10-01 r2 ok           4.08s tok=5701+575 $0.0066 
+pit-s19-2027-11-01 r2 ok           5.25s tok=5704+783 $0.0086 
+pit-s20-2028-03-01 r2 ok           4.59s tok=5699+646 $0.0073 
+{
+  "run": "amc-stress-pit-summary-20261219T014356",
+  "accuracy": 0.925,
+  "current_rate": 0.0,
+  "other_date_rate": 0.05,
+  "avg_prompt_tokens": 5697.6,
+  "usd": 0.27033,
+  "pit_total_usd": 8.655940000000001,
+  "stopped": false
+}
+🏃 View run amc-stress-pit-summary-20261219T014356 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/e213488d52ff483687f219bb32e28c3a
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== run_pit stress full ===
+2026/12/18 17:46:59 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:51:58 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-s01-2026-02-02 r1 ok          10.57s tok=220928+606 $0.5583 
+pit-s02-2026-03-10 r1 ok           7.04s tok=220929+675 $0.0291 
+pit-s03-2026-05-15 r1 ok           5.02s tok=220923+423 $0.0265 
+pit-s04-2026-06-10 r1 ok           6.03s tok=220936+645 $0.0288 
+pit-s06-2026-07-10 r1 ok           6.02s tok=220930+511 $0.0274 
+pit-s14-2026-08-01 r1 ok           5.27s tok=220922+426 $0.0266 
+pit-s05-2026-08-05 r1 ok           8.17s tok=220929+794 $0.0303 
+pit-s07-2026-09-01 r1 ok           5.64s tok=220928+447 $0.0268 
+pit-s10-2026-09-30 r1 ok            8.4s tok=220931+941 $0.0317 
+pit-s08-2026-12-25 r1 ok            7.0s tok=220932+409 $0.0264 
+pit-s16-2027-01-10 r1 ok           6.06s tok=220933+634 $0.0287 
+pit-s11-2027-03-01 r1 ok           3.76s tok=220932+278 $0.0251 
+pit-s17-2027-03-15 r1 ok            8.7s tok=220934+1087 $0.0332 
+pit-s12-2027-04-15 r1 ok           5.52s tok=220933+437 $0.0267 
+pit-s09-2027-06-01 r1 ok           4.35s tok=220932+287 $0.0252 
+pit-s15-2027-08-01 r1 ok           7.26s tok=220927+705 $0.0294 
+pit-s18-2027-09-01 r1 ok           9.01s tok=220930+637 $0.0287 
+pit-s13-2027-10-01 r1 ok           5.93s tok=220934+573 $0.0281 
+pit-s19-2027-11-01 r1 ok           9.18s tok=220937+1199 $0.0343 
+pit-s20-2028-03-01 r1 ok           6.23s tok=220932+684 $0.0292 
+pit-s01-2026-02-02 r2 ok           6.09s tok=220928+607 $0.0284 
+pit-s02-2026-03-10 r2 ok           7.16s tok=220929+663 $0.0290 
+pit-s03-2026-05-15 r2 ok           5.35s tok=220923+466 $0.0270 
+pit-s04-2026-06-10 r2 ok           6.16s tok=220936+673 $0.0291 
+pit-s06-2026-07-10 r2 ok           7.22s tok=220930+652 $0.0288 
+pit-s14-2026-08-01 r2 wrong        6.27s tok=220922+380 $0.0261 
+pit-s05-2026-08-05 r2 ok          12.65s tok=220929+645 $0.0288 
+pit-s07-2026-09-01 r2 ok           5.98s tok=220928+439 $0.0267 
+pit-s10-2026-09-30 r2 ok           9.66s tok=220931+1011 $0.0324 
+pit-s08-2026-12-25 r2 ok           5.58s tok=220932+428 $0.0266 
+pit-s16-2027-01-10 r2 ok           6.22s tok=220933+597 $0.0283 
+pit-s11-2027-03-01 r2 ok           4.66s tok=220932+288 $0.0252 
+pit-s17-2027-03-15 r2 ok           7.13s tok=220934+876 $0.0311 
+pit-s12-2027-04-15 r2 ok           5.49s tok=220933+461 $0.0269 
+pit-s09-2027-06-01 r2 ok           5.63s tok=220932+310 $0.0254 
+pit-s15-2027-08-01 r2 ok           6.26s tok=220927+659 $0.0289 
+pit-s18-2027-09-01 r2 ok           8.12s tok=220930+618 $0.0285 
+pit-s13-2027-10-01 r2 ok          11.69s tok=220934+657 $0.0289 
+pit-s19-2027-11-01 r2 ok           8.25s tok=220937+1009 $0.0324 
+pit-s20-2028-03-01 r2 ok           7.33s tok=220932+715 $0.0295 
+{
+  "run": "amc-stress-pit-full-20261219T014709",
+  "accuracy": 0.975,
+  "current_rate": 0.0,
+  "other_date_rate": 0.0,
+  "avg_prompt_tokens": 220930.6,
+  "usd": 1.6684400000000001,
+  "pit_total_usd": 10.324380000000001,
+  "stopped": false
+}
+🏃 View run amc-stress-pit-full-20261219T014709 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/cdb723a4506b4ee4bc4b2e59088c4ebc
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
