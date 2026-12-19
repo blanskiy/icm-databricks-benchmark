@@ -170,3 +170,8 @@ unchanged.
   automatic and recorded in `approved_by`.
 - Arms: none, window, full, summary, amc, amc_ledger, amc_topics (`run_amc.py`). One SQL call,
   one retry on error, prompt caching on. Budget cap $25. Results: `results/addendum_amc.md`.
+- Point-in-time test (approved by Bruce 19 Dec, cap $15): 20 past-date questions per scenario,
+  asked after the last note, 2 repeats (`pit_questions.py`). Arms: full, summary,
+  summary_history (new summary told to keep a dated rule history), amc_ledger, amc_history
+  (script view of the v1.1 ledger with every fact and its valid dates) (`pit_memory.py`,
+  `run_pit.py`). Wrong answers graded as today's rule or another period's rule.

@@ -27,3 +27,11 @@ again, to test whether a memory keeps old facts through about 50 roll-ups. Outpu
 `notes_stress/`, `data_stress/`, `memory_stress/` and `results/raw/amc-stress-*`.
 
 The notes are synthetic. Results are in `results/addendum_amc.md` once the runs are done.
+
+## Point-in-time test
+
+Can the memory say what a rule was on a past date? 20 questions per scenario ask for a number
+under the rules in force on a given date (`pit_questions.py`). `pit_memory.py build` makes a
+summary told to keep a dated rule history; `pit_memory.py contexts` writes what each arm reads,
+including the AMC history view (every ledger fact with its valid dates, by script).
+`run_gold --file pit_questions.jsonl`, then `run_pit.py --arm <arm>`.
