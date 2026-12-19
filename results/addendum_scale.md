@@ -46,7 +46,7 @@ Notes on the columns:
 Locked test, for comparison (1k-token reference): mono $0.0171, icm $0.0381 per correct
 answer, both at 100%.
 
-Claude spend for Addendum A was about $7.50 (dev, test and smoke tests), under the $20 cap.
+Claude spend for Addendum A was about $7.50 (dev, test and smoke tests).
 Raw rows: `results/raw/scale-*-test-*.jsonl`.
 
 ## What it shows

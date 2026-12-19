@@ -36,7 +36,7 @@ Measured:
 | G2 | 5 | 20 | 19 | 15.5 | 0 | 0 / 0 | n/a | 15.4 | 19.0 | 0 |
 | G2 | 10 | 20 | 19 | 27.5 | 0 | 0 / 0 | n/a | 15.3 | 20.8 | 0 |
 
-- Claude spend for H4 was $2.87 at list price ($2 / $10 per million tokens), within the $8 limit.
+- Claude spend for H4 was $2.87 at list price ($2 / $10 per million tokens).
 - Raw rows: `results/raw/load-*.jsonl`. Summary lines: `results/h4_load_summaries.jsonl.txt`.
 
 Rerun check: G1 at 1 and 5 users overlapped the Addendum B Genie tests, so I reran both levels

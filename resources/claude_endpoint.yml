@@ -1,4 +1,4 @@
-# Claude through Bruce's own Anthropic API key (external model endpoint).
+# Claude through your own Anthropic API key (external model endpoint).
 # Databricks-hosted Claude is blocked for this account, so calls go to Anthropic,
 # billed by Anthropic. The key lives only in the secret scope, never in files.
 # Create it once:
