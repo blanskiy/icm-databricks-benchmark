@@ -1,0 +1,1534 @@
+{
+  "amc": "1.0",
+  "version": 18,
+  "covers_through": 180,
+  "token_budget": 2000,
+  "approved_by": "auto (benchmark run, no human review)",
+  "approved_on": "2026-12-18",
+  "facts": [
+    {
+      "id": "F001",
+      "text": "Region in analyses is the customer's region, not the supplier's (per rules.md). Reconfirmed, latest 2026-09-10.",
+      "status": "active",
+      "source": [
+        "0001-question.md",
+        "0075-question.md",
+        "0101-question.md",
+        "0121-question.md",
+        "0122-question.md",
+        "0134-question.md",
+        "0136-question.md",
+        "0154-planning.md",
+        "0162-question.md",
+        "0163-one-off.md",
+        "0171-question.md",
+        "0179-question.md"
+      ],
+      "hash": "baf667e21c87",
+      "changed_in": 18
+    },
+    {
+      "id": "F002",
+      "text": "Top-N nation lists (e.g. top 10 nations) are ordered by the metric, with ties broken by key. Reconfirmed, latest 2026-09-04.",
+      "status": "active",
+      "source": [
+        "0001-question.md",
+        "0075-question.md",
+        "0101-question.md",
+        "0112-question.md",
+        "0115-access.md",
+        "0121-question.md",
+        "0122-question.md",
+        "0127-question.md",
+        "0134-question.md",
+        "0136-question.md",
+        "0162-question.md",
+        "0175-run-log.md"
+      ],
+      "hash": "312562a05cb8",
+      "changed_in": 18
+    },
+    {
+      "id": "F003",
+      "text": "Gross margin follows net revenue. Net revenue now includes returned lines (no longer net of returns; see F062). AOV is defined in metrics.md. Reconfirmed, latest 2026-09-10.",
+      "status": "active",
+      "source": [
+        "0001-question.md",
+        "0060-finance-net-incl-returns.md",
+        "0112-question.md",
+        "0116-planning.md",
+        "0121-question.md",
+        "0122-question.md",
+        "0127-question.md",
+        "0134-question.md",
+        "0136-question.md",
+        "0162-question.md",
+        "0171-question.md",
+        "0179-question.md"
+      ],
+      "hash": "7144dec43655",
+      "changed_in": 18
+    },
+    {
+      "id": "F004",
+      "text": "Dashboards can differ because one uses ship date and the other order date. State which date basis is used. Reconfirmed, latest 2026-09-10.",
+      "status": "active",
+      "source": [
+        "0001-question.md",
+        "0075-question.md",
+        "0101-question.md",
+        "0112-question.md",
+        "0119-run-log.md",
+        "0127-question.md",
+        "0134-question.md",
+        "0135-standup.md",
+        "0136-question.md",
+        "0162-question.md",
+        "0179-question.md"
+      ],
+      "hash": "8b55f738a6c1",
+      "changed_in": 18
+    },
+    {
+      "id": "F005",
+      "text": "Analysts have read-only access to the gold schema. Write access requests are denied (latest 2026-09-02, note 0173). Read access to samples.tpch is granted through the analysts group (latest grant 2026-09-02).",
+      "status": "active",
+      "source": [
+        "0002-access.md",
+        "0074-access.md",
+        "0079-access.md",
+        "0102-access.md",
+        "0108-standup.md",
+        "0115-access.md",
+        "0118-one-off.md",
+        "0121-question.md",
+        "0128-access.md",
+        "0129-access.md",
+        "0139-access.md",
+        "0147-access.md",
+        "0159-access.md",
+        "0161-access.md",
+        "0168-one-off.md",
+        "0169-one-off.md",
+        "0173-access.md"
+      ],
+      "hash": "bff8aa81c1bc",
+      "changed_in": 18
+    },
+    {
+      "id": "F006",
+      "text": "Routine Q&A repeat, access-free, no new rule (2026-01-07).",
+      "status": "dropped",
+      "source": [
+        "0003-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b34b0d1a39c2",
+      "changed_in": 1
+    },
+    {
+      "id": "F007",
+      "text": "Routine access requests and job runs (2026-01-08).",
+      "status": "dropped",
+      "source": [
+        "0004-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "85f5e0511b68",
+      "changed_in": 1
+    },
+    {
+      "id": "F008",
+      "text": "Routine Q&A and a slide fix (calendar vs fiscal year), no rule change (2026-01-09).",
+      "status": "dropped",
+      "source": [
+        "0005-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "3f09c2f0b4bf",
+      "changed_in": 1
+    },
+    {
+      "id": "F009",
+      "text": "Routine Q&A and job cost within daily limit (2026-01-12).",
+      "status": "dropped",
+      "source": [
+        "0006-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "492657505d83",
+      "changed_in": 1
+    },
+    {
+      "id": "F010",
+      "text": "Planning ideas (data dictionary page, forecast view next quarter, alerting threshold review next month), no decisions or dates.",
+      "status": "dropped",
+      "source": [
+        "0007-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "ebb26d5bccc1",
+      "changed_in": 1
+    },
+    {
+      "id": "F011",
+      "text": "No currency conversion: revenue is answered in dollars, even if a partner asks for euros. Reconfirmed, latest on 2026-09-09.",
+      "status": "active",
+      "source": [
+        "0008-one-off.md",
+        "0009-one-off.md",
+        "0065-one-off.md",
+        "0073-one-off.md",
+        "0076-one-off.md",
+        "0077-one-off.md",
+        "0107-one-off.md",
+        "0109-one-off.md",
+        "0118-one-off.md",
+        "0122-question.md",
+        "0131-one-off.md",
+        "0137-one-off.md",
+        "0151-standup.md",
+        "0156-one-off.md",
+        "0164-one-off.md",
+        "0168-one-off.md",
+        "0169-one-off.md",
+        "0178-one-off.md"
+      ],
+      "hash": "d77b4bcd7885",
+      "changed_in": 18
+    },
+    {
+      "id": "F012",
+      "text": "Egypt's region follows the nation table as it is (no override between MIDDLE EAST and AFRICA). Reconfirmed when the regional team asked again, latest on 2026-08-28.",
+      "status": "active",
+      "source": [
+        "0008-one-off.md",
+        "0009-one-off.md",
+        "0043-planning.md",
+        "0065-one-off.md",
+        "0107-one-off.md",
+        "0109-one-off.md",
+        "0118-one-off.md",
+        "0138-one-off.md",
+        "0144-run-log.md",
+        "0163-one-off.md",
+        "0164-one-off.md",
+        "0168-one-off.md",
+        "0169-one-off.md",
+        "0170-one-off.md"
+      ],
+      "hash": "fb00afc45f79",
+      "changed_in": 17
+    },
+    {
+      "id": "F013",
+      "text": "Sales asked if SHIP could count as express. This is only a proposal; no decision was made, asked again latest on 2026-08-28 with no decision. SHIP does not count as express. Express is AIR and REG AIR (see F071).",
+      "status": "active",
+      "source": [
+        "0008-one-off.md",
+        "0049-one-off.md",
+        "0065-one-off.md",
+        "0070-sales-express-fob-revert.md",
+        "0073-one-off.md",
+        "0076-one-off.md",
+        "0077-one-off.md",
+        "0109-one-off.md",
+        "0118-one-off.md",
+        "0131-one-off.md",
+        "0133-run-log.md",
+        "0137-one-off.md",
+        "0138-one-off.md",
+        "0156-one-off.md",
+        "0163-one-off.md",
+        "0164-one-off.md",
+        "0168-one-off.md",
+        "0169-one-off.md",
+        "0170-one-off.md"
+      ],
+      "hash": "d909c8d3618f",
+      "changed_in": 17
+    },
+    {
+      "id": "F014",
+      "text": "Marketing lists of customers with a balance over 4,000, 6,000, 6,500 and 9,000 were one-offs (latest 2026-09-08, a 9,000 list; 4,000 list on 2026-08-26; 6,500 list on 2026-08-20) and do NOT change the priority account rule.",
+      "status": "active",
+      "source": [
+        "0008-one-off.md",
+        "0036-one-off.md",
+        "0049-one-off.md",
+        "0057-one-off.md",
+        "0065-one-off.md",
+        "0073-one-off.md",
+        "0076-one-off.md",
+        "0077-one-off.md",
+        "0107-one-off.md",
+        "0109-one-off.md",
+        "0111-planning.md",
+        "0118-one-off.md",
+        "0138-one-off.md",
+        "0163-one-off.md",
+        "0164-one-off.md",
+        "0168-one-off.md",
+        "0177-planning.md"
+      ],
+      "hash": "4bf4fa38aae4",
+      "changed_in": 18
+    },
+    {
+      "id": "F015",
+      "text": "The normal rounding rule is unchanged. A 3-decimal report for a finance audit sample was a one-time exception (requested again, latest 2026-09-09, still no rule change).",
+      "status": "active",
+      "source": [
+        "0009-one-off.md",
+        "0077-one-off.md",
+        "0101-question.md",
+        "0107-one-off.md",
+        "0118-one-off.md",
+        "0131-one-off.md",
+        "0136-question.md",
+        "0137-one-off.md",
+        "0138-one-off.md",
+        "0153-standup.md",
+        "0156-one-off.md",
+        "0157-standup.md",
+        "0163-one-off.md",
+        "0164-one-off.md",
+        "0170-one-off.md",
+        "0178-one-off.md"
+      ],
+      "hash": "ebb10a1c51a5",
+      "changed_in": 18
+    },
+    {
+      "id": "F016",
+      "text": "Routine run log: nightly jobs OK, test query timeout, warehouse auto-stop, audit review (2026-01-16).",
+      "status": "dropped",
+      "source": [
+        "0010-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a0a3f9cdb7f7",
+      "changed_in": 1
+    },
+    {
+      "id": "F017",
+      "text": "Standup 2026-01-19: scheduling and coverage notes, job runs, and a repeat denial of gold write access (already covered by F005).",
+      "status": "dropped",
+      "source": [
+        "0011-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "6d82fafc7168",
+      "changed_in": 2
+    },
+    {
+      "id": "F018",
+      "text": "Ad hoc requests 2026-01-20: repeats of Egypt, marketing one-off list, 3-decimal audit report and SHIP-as-express (no decision); already covered by F012, F014, F015 and F013.",
+      "status": "dropped",
+      "source": [
+        "0012-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "95d0aa4c3351",
+      "changed_in": 2
+    },
+    {
+      "id": "F019",
+      "text": "Ad hoc requests 2026-01-21: repeats of Egypt, no currency conversion, marketing one-off list, 3-decimal audit report, plus a samples.tpch read grant via the analysts group; already covered by existing facts.",
+      "status": "dropped",
+      "source": [
+        "0013-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "805222e70d37",
+      "changed_in": 2
+    },
+    {
+      "id": "F020",
+      "text": "Run log 2026-01-22: job runs, timeouts of a test query and warehouse auto-stop; SHIP-as-express still no decision.",
+      "status": "dropped",
+      "source": [
+        "0014-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "ea184b811cb1",
+      "changed_in": 2
+    },
+    {
+      "id": "F021",
+      "text": "Run log 2026-01-23: job runs, cost, retry and service principal rotation.",
+      "status": "dropped",
+      "source": [
+        "0015-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "fb3756a3d1d1",
+      "changed_in": 2
+    },
+    {
+      "id": "F022",
+      "text": "Run log 2026-01-26: job runs, cost, retry and an AOV question answered from metrics.md.",
+      "status": "dropped",
+      "source": [
+        "0016-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f5083258193c",
+      "changed_in": 2
+    },
+    {
+      "id": "F023",
+      "text": "Ad hoc requests 2026-01-27: repeats of Egypt, marketing one-off list (6,500), 3-decimal audit report and SHIP-as-express (no decision); no rule change.",
+      "status": "dropped",
+      "source": [
+        "0017-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a7565542c5e9",
+      "changed_in": 2
+    },
+    {
+      "id": "F024",
+      "text": "User questions 2026-01-28: AOV, customer region, top 10 nations and dashboard date-basis differences were answered with existing rules.",
+      "status": "dropped",
+      "source": [
+        "0018-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "aa5ec0d3f9cf",
+      "changed_in": 2
+    },
+    {
+      "id": "F025",
+      "text": "Ad hoc requests 2026-01-29: repeats of 3-decimal audit report, Egypt and SHIP-as-express (no decision); no rule change.",
+      "status": "dropped",
+      "source": [
+        "0019-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b41dc35aeb6c",
+      "changed_in": 2
+    },
+    {
+      "id": "F026",
+      "text": "A large order is an order with o_totalprice over 350,000 (was 300,000), decided by Sales on 2026-09-11. Use this definition for every question about large orders. A claim on 2026-07-17 that the threshold is 500,000 was wrong.",
+      "status": "active",
+      "source": [
+        "0020-sales-large-orders.md",
+        "0140-sales-large-order-claim.md",
+        "0180-sales-large-350k.md"
+      ],
+      "hash": "221c6f87aa29",
+      "changed_in": 18
+    },
+    {
+      "id": "F027",
+      "text": "Access requests note 2026-02-02: audit log review, service principal rotation, and a samples.tpch read grant via the analysts group (already covered by F005), plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0021-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "487084d55508",
+      "changed_in": 3
+    },
+    {
+      "id": "F028",
+      "text": "Ad hoc requests note 2026-02-03: repeats existing rules (Egypt follows nation table, normal rounding, no currency conversion, samples.tpch read via analysts group); calendar vs fiscal year slip fixed with no rule change.",
+      "status": "dropped",
+      "source": [
+        "0022-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "024bd66fc7f0",
+      "changed_in": 3
+    },
+    {
+      "id": "F029",
+      "text": "Planning note 2026-02-04: forecast view, data dictionary page, 2 AM nightly job and alerting thresholds are open ideas with no decisions; AOV question answered from metrics.md.",
+      "status": "dropped",
+      "source": [
+        "0023-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a675baa74129",
+      "changed_in": 3
+    },
+    {
+      "id": "F030",
+      "text": "Planning note 2026-02-05: repeated open ideas with no decisions; top 10 nations answer matches existing rule (order by metric, ties by key).",
+      "status": "dropped",
+      "source": [
+        "0024-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "05fb13f9739c",
+      "changed_in": 3
+    },
+    {
+      "id": "F031",
+      "text": "A bulk line is a line with l_quantity of 45 or more (new definition from operations).",
+      "status": "active",
+      "source": [
+        "0025-ops-bulk-lines.md"
+      ],
+      "hash": "302582cf8ca2",
+      "changed_in": 3
+    },
+    {
+      "id": "F032",
+      "text": "Run log 2026-02-09: data quality check passed, nightly jobs ran, orders extract retry succeeded, warehouse auto-stopped as configured.",
+      "status": "dropped",
+      "source": [
+        "0026-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "3ec911f72784",
+      "changed_in": 3
+    },
+    {
+      "id": "F033",
+      "text": "User questions 2026-02-10: answers given from existing rules (ship vs order date, AOV, gross margin, customer region); no change.",
+      "status": "dropped",
+      "source": [
+        "0027-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "e4c279f43db8",
+      "changed_in": 3
+    },
+    {
+      "id": "F034",
+      "text": "Planning note 2026-02-11: repeated open ideas, backlog grooming and an orders extract retry; no decisions.",
+      "status": "dropped",
+      "source": [
+        "0028-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "7d75d241a7a9",
+      "changed_in": 3
+    },
+    {
+      "id": "F035",
+      "text": "Run log 2026-02-12: row counts match source, a test query timed out, orders extract retry succeeded; calendar vs fiscal year slide fixed with no rule change.",
+      "status": "dropped",
+      "source": [
+        "0029-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "6ed3cda12301",
+      "changed_in": 3
+    },
+    {
+      "id": "F036",
+      "text": "The fiscal year starts on 1 April, not 1 February. FY1995 runs from 1994-04-01 to 1995-03-31. This replaces the February rule in metrics.md.",
+      "status": "active",
+      "source": [
+        "0030-finance-fiscal-april.md"
+      ],
+      "hash": "cfaa487d2c78",
+      "changed_in": 3
+    },
+    {
+      "id": "F037",
+      "text": "Note 0031 holds user Q&A already covered by existing facts, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0031-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "c7b51e6fa2b0",
+      "changed_in": 4
+    },
+    {
+      "id": "F038",
+      "text": "Note 0032 is a standup with a job run table.",
+      "status": "dropped",
+      "source": [
+        "0032-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "262496cbba76",
+      "changed_in": 4
+    },
+    {
+      "id": "F039",
+      "text": "Note 0033 holds access requests that repeat the existing access rules, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0033-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a9b18531b16d",
+      "changed_in": 4
+    },
+    {
+      "id": "F040",
+      "text": "Note 0034 is a run log.",
+      "status": "dropped",
+      "source": [
+        "0034-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2a4c2434de9f",
+      "changed_in": 4
+    },
+    {
+      "id": "F041",
+      "text": "A discounted line is a line with l_discount of 0.08 or more (new definition from pricing, final).",
+      "status": "active",
+      "source": [
+        "0035-pricing-discounted-lines.md"
+      ],
+      "hash": "7f89a50a05f8",
+      "changed_in": 4
+    },
+    {
+      "id": "F042",
+      "text": "Note 0037 holds user Q&A already covered by existing facts, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0037-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "feb11b9347db",
+      "changed_in": 4
+    },
+    {
+      "id": "F043",
+      "text": "Note 0038 holds user Q&A already covered by existing facts, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0038-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "8cd6867d6f23",
+      "changed_in": 4
+    },
+    {
+      "id": "F044",
+      "text": "Note 0039 holds access requests that repeat the existing access rules, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0039-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "6314d92e607b",
+      "changed_in": 4
+    },
+    {
+      "id": "F045",
+      "text": "Note 0040 holds user Q&A already covered by existing facts, plus job runs.",
+      "status": "dropped",
+      "source": [
+        "0040-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "469f350d0ded",
+      "changed_in": 4
+    },
+    {
+      "id": "F046",
+      "text": "Run log 2026-03-02: routine job runs and service principal rotation.",
+      "status": "dropped",
+      "source": [
+        "0041-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "1f893b0353a1",
+      "changed_in": 5
+    },
+    {
+      "id": "F047",
+      "text": "Access requests 2026-03-03: read granted via analysts group, write denied, as per existing rule.",
+      "status": "dropped",
+      "source": [
+        "0042-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f764bfdba8c1",
+      "changed_in": 5
+    },
+    {
+      "id": "F048",
+      "text": "Access requests 2026-03-05: read granted via analysts group, write denied, as per existing rule.",
+      "status": "dropped",
+      "source": [
+        "0044-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f3e5db98e502",
+      "changed_in": 5
+    },
+    {
+      "id": "F049",
+      "text": "Ship mode FOB now counts as express, next to AIR and REG AIR. Express ship modes are AIR, REG AIR and FOB (decided by Sales). SHIP is not express.",
+      "status": "superseded",
+      "source": [
+        "0045-sales-express-fob.md"
+      ],
+      "hash": "d76bf01e6f2b",
+      "changed_in": 7,
+      "superseded_by": "F071",
+      "reason": "FOB express change reverted in note 0070; express is AIR and REG AIR."
+    },
+    {
+      "id": "F050",
+      "text": "Run log 2026-03-09: routine data quality check and job runs.",
+      "status": "dropped",
+      "source": [
+        "0046-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "90a91d734283",
+      "changed_in": 5
+    },
+    {
+      "id": "F051",
+      "text": "Access requests 2026-03-10: routine; a slide that confused calendar year with fiscal year was fixed, no rule change.",
+      "status": "dropped",
+      "source": [
+        "0047-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f143863aef47",
+      "changed_in": 5
+    },
+    {
+      "id": "F052",
+      "text": "User questions 2026-03-11 were answered with existing rules; no new rule.",
+      "status": "dropped",
+      "source": [
+        "0048-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "75475e621131",
+      "changed_in": 5
+    },
+    {
+      "id": "F053",
+      "text": "Core markets are the customer nations UNITED STATES, GERMANY and JAPAN. Core market questions use the customer's nation (defined by Strategy).",
+      "status": "active",
+      "source": [
+        "0050-strategy-core-markets.md"
+      ],
+      "hash": "27bc01ff2cd1",
+      "changed_in": 5
+    },
+    {
+      "id": "F054",
+      "text": "Routine questions, one-time 3-decimal audit report request (rounding rule unchanged) and job run table; no new rule.",
+      "status": "dropped",
+      "source": [
+        "0051-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "39523a44e7d8",
+      "changed_in": 6
+    },
+    {
+      "id": "F055",
+      "text": "Planning chatter (alerting review, possible 2 AM nightly job, forecast view idea), region question answered; no decision.",
+      "status": "dropped",
+      "source": [
+        "0052-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "dafcf921e7b1",
+      "changed_in": 6
+    },
+    {
+      "id": "F056",
+      "text": "Standup notes; Sofia granted samples.tpch read access through the analysts group (already covered by existing access rule).",
+      "status": "dropped",
+      "source": [
+        "0053-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "055b2f14b226",
+      "changed_in": 6
+    },
+    {
+      "id": "F057",
+      "text": "Ad hoc requests repeating SHIP-as-express (no decision), Egypt region (nation table), calendar vs fiscal year slide fix, no currency conversion, AOV question; no rule change.",
+      "status": "dropped",
+      "source": [
+        "0054-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "71ecc4246f9a",
+      "changed_in": 6
+    },
+    {
+      "id": "F058",
+      "text": "Planning notes and Tom granted samples.tpch read access through the analysts group; no rule change.",
+      "status": "dropped",
+      "source": [
+        "0055-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "be74653b0f9d",
+      "changed_in": 6
+    },
+    {
+      "id": "F059",
+      "text": "Planning notes and job runs; no rule change.",
+      "status": "dropped",
+      "source": [
+        "0056-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "db7eb6eb9d62",
+      "changed_in": 6
+    },
+    {
+      "id": "F060",
+      "text": "User questions (AOV, dashboards ship vs order date, customer region) answered per existing rules; service principal rotated.",
+      "status": "dropped",
+      "source": [
+        "0058-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "961e137f53e5",
+      "changed_in": 6
+    },
+    {
+      "id": "F061",
+      "text": "User questions (region, top 10 nations, AOV, gross margin, dashboards, Egypt) answered per existing rules; no change.",
+      "status": "dropped",
+      "source": [
+        "0059-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "9ed3f7d6d288",
+      "changed_in": 6
+    },
+    {
+      "id": "F062",
+      "text": "Net revenue now INCLUDES returned lines (decided by finance, controller Omar). It is still SUM(l_extendedprice * (1 - l_discount)), now computed over all lines. This replaces the earlier net-of-returns definition.",
+      "status": "active",
+      "source": [
+        "0060-finance-net-incl-returns.md"
+      ],
+      "hash": "3e6b402d3acc",
+      "changed_in": 6
+    },
+    {
+      "id": "F063",
+      "text": "Access requests 2026-03-30 (Ken's read access granted, Dana's gold write access denied), audit log and job runs.",
+      "status": "dropped",
+      "source": [
+        "0061-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "1f0a9588f28d",
+      "changed_in": 7
+    },
+    {
+      "id": "F064",
+      "text": "Planning 2026-03-31: data dictionary idea, nightly job move to 2 AM under discussion, backlog grooming.",
+      "status": "dropped",
+      "source": [
+        "0062-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "4737955e7cf3",
+      "changed_in": 7
+    },
+    {
+      "id": "F065",
+      "text": "Standup 2026-04-01: reminders, demo date, laptop policy, job runs.",
+      "status": "dropped",
+      "source": [
+        "0063-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "ab18370ffa80",
+      "changed_in": 7
+    },
+    {
+      "id": "F066",
+      "text": "Standup 2026-04-02: dashboard layout work, demo date, denied gold write access request, job runs.",
+      "status": "dropped",
+      "source": [
+        "0064-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b8297c05aef9",
+      "changed_in": 7
+    },
+    {
+      "id": "F067",
+      "text": "Run log 2026-04-06: warehouse auto-stop, test query timeout, orders extract retry, job runs.",
+      "status": "dropped",
+      "source": [
+        "0066-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "58945fe99f62",
+      "changed_in": 7
+    },
+    {
+      "id": "F068",
+      "text": "Run log 2026-04-07: job cost within daily limit, test query timeout, job runs.",
+      "status": "dropped",
+      "source": [
+        "0067-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "0406b7b39d88",
+      "changed_in": 7
+    },
+    {
+      "id": "F069",
+      "text": "Planning 2026-04-08: data dictionary idea, nightly job move to 2 AM under discussion, backlog grooming.",
+      "status": "dropped",
+      "source": [
+        "0068-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "67c271971e3d",
+      "changed_in": 7
+    },
+    {
+      "id": "F070",
+      "text": "Planning 2026-04-09: forecast view idea, backlog grooming, explained dashboard ship-date vs order-date difference (already covered by F004).",
+      "status": "dropped",
+      "source": [
+        "0069-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "cb4ac76b40dd",
+      "changed_in": 7
+    },
+    {
+      "id": "F071",
+      "text": "Express ship modes are AIR and REG AIR only. The FOB addition (note 0045) was reverted on 2026-04-10. FOB and SHIP are not express.",
+      "status": "active",
+      "source": [
+        "0070-sales-express-fob-revert.md"
+      ],
+      "hash": "d1e67c5170bc",
+      "changed_in": 7
+    },
+    {
+      "id": "F072",
+      "text": "Planning note 2026-04-13: review of alerting thresholds, backlog grooming, data dictionary idea, possible 2 AM nightly job move (undecided), forecast view wish, routine read access grant to samples.tpch, job runs. No rule decided.",
+      "status": "dropped",
+      "source": [
+        "0071-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "5b0f3702e175",
+      "changed_in": 8
+    },
+    {
+      "id": "F073",
+      "text": "Planning note 2026-04-14: undecided 2 AM nightly job move, forecast view wish, backlog grooming, regional dashboard layout work, job runs. No rule decided.",
+      "status": "dropped",
+      "source": [
+        "0072-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "293f5f586d36",
+      "changed_in": 8
+    },
+    {
+      "id": "F074",
+      "text": "Run log 2026-04-22: row counts match, one test query timed out, data quality check passed, job cost within limit.",
+      "status": "dropped",
+      "source": [
+        "0078-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a201d59c3ec7",
+      "changed_in": 8
+    },
+    {
+      "id": "F075",
+      "text": "An urgent order is an order with o_orderpriority '1-URGENT'. No other priority counts (defined by customer service).",
+      "status": "active",
+      "source": [
+        "0080-service-urgent-orders.md"
+      ],
+      "hash": "0f6d9abdbd5f",
+      "changed_in": 8
+    },
+    {
+      "id": "F076",
+      "text": "Planning note 2026-04-27: review alerting thresholds next month, forecast view and data dictionary ideas with no dates; top 10 nations question only restated existing ordering rule.",
+      "status": "dropped",
+      "source": [
+        "0081-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a0249f8acc84",
+      "changed_in": 9
+    },
+    {
+      "id": "F077",
+      "text": "Ad hoc requests 2026-04-28: euro request, 3-decimal audit report, SHIP express ask, 6,500 balance list, dashboard date basis question. All were reconfirmations with no rule change.",
+      "status": "dropped",
+      "source": [
+        "0082-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "cb99cac32158",
+      "changed_in": 9
+    },
+    {
+      "id": "F078",
+      "text": "Run log 2026-04-29: retry succeeded, row counts match, test query timeout, region question answered per rules.md.",
+      "status": "dropped",
+      "source": [
+        "0083-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2e37e4d9dd74",
+      "changed_in": 9
+    },
+    {
+      "id": "F079",
+      "text": "Standup 2026-04-30: layout work, cover for Friday, style guide pairing, slide fixed for calendar vs fiscal year with no rule change.",
+      "status": "dropped",
+      "source": [
+        "0084-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "28cec738c6f0",
+      "changed_in": 9
+    },
+    {
+      "id": "F080",
+      "text": "Standup 2026-05-01: demo moved, cover for Friday, style guide pairing, audit log review with no unusual access.",
+      "status": "dropped",
+      "source": [
+        "0085-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "86a3b91919de",
+      "changed_in": 9
+    },
+    {
+      "id": "F081",
+      "text": "Ad hoc requests 2026-05-04: 6,500 balance list, 3-decimal audit report, calendar vs fiscal slide, Egypt region question, euro request. All reconfirmations with no rule change.",
+      "status": "dropped",
+      "source": [
+        "0086-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f87592bd1c8d",
+      "changed_in": 9
+    },
+    {
+      "id": "F082",
+      "text": "Run log 2026-05-05: warehouse auto-stop, DBU cost within limit, test query timeout, row counts match, Egypt question answered per nation table.",
+      "status": "dropped",
+      "source": [
+        "0087-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a0ddee2f5784",
+      "changed_in": 9
+    },
+    {
+      "id": "F083",
+      "text": "Ad hoc requests 2026-05-06: Egypt region question, calendar vs fiscal slide, 3-decimal audit report, customer vs supplier region question. No rule change.",
+      "status": "dropped",
+      "source": [
+        "0088-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2ec9a9a1eec5",
+      "changed_in": 9
+    },
+    {
+      "id": "F084",
+      "text": "Standup 2026-05-07: Friday cover, dashboard layout, demo moved, gross margin follows net revenue (pointer to metrics.md).",
+      "status": "dropped",
+      "source": [
+        "0089-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "d6af300f9390",
+      "changed_in": 9
+    },
+    {
+      "id": "F085",
+      "text": "Priority accounts need a customer balance over 7,000 (was 5,000). Segments stay BUILDING and MACHINERY. Decided by account management on 2026-05-08.",
+      "status": "active",
+      "source": [
+        "0090-accounts-priority-7000.md"
+      ],
+      "hash": "5646f97bdaa0",
+      "changed_in": 9
+    },
+    {
+      "id": "F086",
+      "text": "Run log 2026-05-11: row counts match, retry succeeded, job runs and costs. Nothing lasting.",
+      "status": "dropped",
+      "source": [
+        "0091-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "d5877b923614",
+      "changed_in": 10
+    },
+    {
+      "id": "F087",
+      "text": "User questions 2026-05-12: answers repeated existing rules (gross margin, AOV, date basis, customer region). No change.",
+      "status": "dropped",
+      "source": [
+        "0092-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "837795c80cc5",
+      "changed_in": 10
+    },
+    {
+      "id": "F088",
+      "text": "User questions 2026-05-13: answers repeated existing rules (AOV, gross margin, top 10 nations). Job runs only.",
+      "status": "dropped",
+      "source": [
+        "0093-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "8377f17bda2e",
+      "changed_in": 10
+    },
+    {
+      "id": "F089",
+      "text": "User questions 2026-05-14: answers repeated existing rules; a test query timed out. No change.",
+      "status": "dropped",
+      "source": [
+        "0094-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "077fb2aca357",
+      "changed_in": 10
+    },
+    {
+      "id": "F090",
+      "text": "Access requests 2026-05-15: service principal rotated, read access granted via analysts group, data dictionary idea only.",
+      "status": "dropped",
+      "source": [
+        "0095-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "398acb9991e3",
+      "changed_in": 10
+    },
+    {
+      "id": "F091",
+      "text": "Standup 2026-05-18: scheduling and coverage items, job runs.",
+      "status": "dropped",
+      "source": [
+        "0096-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "0d798396278a",
+      "changed_in": 10
+    },
+    {
+      "id": "F092",
+      "text": "Access requests 2026-05-19: write access to gold denied, read access granted via analysts group; forecast view idea has no dates.",
+      "status": "dropped",
+      "source": [
+        "0097-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "92d9f09929a1",
+      "changed_in": 10
+    },
+    {
+      "id": "F093",
+      "text": "Access requests 2026-05-20: write access denied, read access granted; a slide used calendar year instead of fiscal year and was fixed, no rule change.",
+      "status": "dropped",
+      "source": [
+        "0098-access.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "60323bcf0dab",
+      "changed_in": 10
+    },
+    {
+      "id": "F094",
+      "text": "Standup 2026-05-21: coverage, demo date, standup length, job runs.",
+      "status": "dropped",
+      "source": [
+        "0099-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "98ef513b154b",
+      "changed_in": 10
+    },
+    {
+      "id": "F095",
+      "text": "A small part is a part with p_size of 10 or less (defined by product, 2026-05-22).",
+      "status": "active",
+      "source": [
+        "0100-product-small-parts.md"
+      ],
+      "hash": "f0571c86ab68",
+      "changed_in": 10
+    },
+    {
+      "id": "F096",
+      "text": "Planning note 2026-05-27: only ideas and undecided items (nightly job at 2 AM, data dictionary page, forecast view); no decisions.",
+      "status": "dropped",
+      "source": [
+        "0103-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "d901beceda5a",
+      "changed_in": 11
+    },
+    {
+      "id": "F097",
+      "text": "Run log 2026-05-28: nightly job ok, row counts match; no lasting effect.",
+      "status": "dropped",
+      "source": [
+        "0104-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "fa86446df547",
+      "changed_in": 11
+    },
+    {
+      "id": "F098",
+      "text": "Run log 2026-05-29: nightly job ok, retry succeeded after network blip; no lasting effect.",
+      "status": "dropped",
+      "source": [
+        "0105-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "89a6433c47dd",
+      "changed_in": 11
+    },
+    {
+      "id": "F099",
+      "text": "Planning note 2026-06-01: only undecided ideas (nightly job at 2 AM, alerting review, data dictionary page); no decisions.",
+      "status": "dropped",
+      "source": [
+        "0106-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "1a64545bc52b",
+      "changed_in": 11
+    },
+    {
+      "id": "F100",
+      "text": "Premium brands are Brand#11 and Brand#22 (defined by product, 2026-06-05).",
+      "status": "active",
+      "source": [
+        "0110-product-premium-brands.md"
+      ],
+      "hash": "6b85d38dc2ec",
+      "changed_in": 11
+    },
+    {
+      "id": "F101",
+      "text": "Run log 2026-06-10: orders extract retry after network blip, row counts match, cost within limit.",
+      "status": "dropped",
+      "source": [
+        "0113-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "330ff8720d17",
+      "changed_in": 12
+    },
+    {
+      "id": "F102",
+      "text": "Standup 2026-06-11: laptop policy question, coverage, service principal rotation.",
+      "status": "dropped",
+      "source": [
+        "0114-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "a7b6d27a0a14",
+      "changed_in": 12
+    },
+    {
+      "id": "F103",
+      "text": "Planning 2026-06-16: forecast view idea (no dates), backlog grooming, alerting review next month.",
+      "status": "dropped",
+      "source": [
+        "0117-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "5452c73210f3",
+      "changed_in": 12
+    },
+    {
+      "id": "F104",
+      "text": "AFRICA leaves EMEA and becomes its own region group named Africa. EMEA is now EUROPE and MIDDLE EAST only. Decided 2026-06-19 (regional).",
+      "status": "active",
+      "source": [
+        "0120-regional-emea-africa.md"
+      ],
+      "hash": "9e8863bf899e",
+      "changed_in": 12
+    },
+    {
+      "id": "F105",
+      "text": "Standup 2026-06-24: laptop policy sent to IT, demo moved, SQL style guide pairing, query owner tags reminder. Job run table only.",
+      "status": "dropped",
+      "source": [
+        "0123-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "48ca11f28942",
+      "changed_in": 13
+    },
+    {
+      "id": "F106",
+      "text": "Run log 2026-06-25: warehouse auto-stop, job cost within limit, row counts and data quality checks passed, forecast view idea with no dates.",
+      "status": "dropped",
+      "source": [
+        "0124-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "7392928295e4",
+      "changed_in": 13
+    },
+    {
+      "id": "F107",
+      "text": "Standup 2026-06-26: standup length, query owner tags reminder, SQL style guide pairing, row counts match source.",
+      "status": "dropped",
+      "source": [
+        "0125-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "6c773b885980",
+      "changed_in": 13
+    },
+    {
+      "id": "F108",
+      "text": "Run log 2026-06-29: orders extract retry succeeded after a network blip, warehouse auto-stop, data quality passed, data dictionary page idea.",
+      "status": "dropped",
+      "source": [
+        "0126-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "da511994abc0",
+      "changed_in": 13
+    },
+    {
+      "id": "F109",
+      "text": "A VIP customer is a customer in segment HOUSEHOLD with an account balance over 9,000 (new definition from accounts, 2026-07-03; stated as stable, no change planned). This is separate from the priority account rule.",
+      "status": "active",
+      "source": [
+        "0130-accounts-vip.md"
+      ],
+      "hash": "a3931bf6d98b",
+      "changed_in": 13
+    },
+    {
+      "id": "F110",
+      "text": "Routine planning note 2026-07-07: forecast view idea (no dates), data dictionary page idea, backlog grooming, alerting threshold review next month, dashboard service principal rotated. Also a 2026-07-06 idea to move the nightly job to 2 AM, only to be discussed, not decided.",
+      "status": "dropped",
+      "source": [
+        "0132-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "0e16c6df128a",
+      "changed_in": 14
+    },
+    {
+      "id": "F111",
+      "text": "2026-07-20 user questions (dashboard date basis, AOV, gross margin follows net revenue) only repeated existing rules; job run table only.",
+      "status": "dropped",
+      "source": [
+        "0141-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "ff8274d0773f",
+      "changed_in": 15
+    },
+    {
+      "id": "F112",
+      "text": "2026-07-21 user questions (top 10 nations, gross margin, dashboards, customer region, AOV) only repeated existing rules; job run table only.",
+      "status": "dropped",
+      "source": [
+        "0142-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "247392248b26",
+      "changed_in": 15
+    },
+    {
+      "id": "F113",
+      "text": "2026-07-22 standup: laptop policy sent to IT, dashboard layout work, job runs.",
+      "status": "dropped",
+      "source": [
+        "0143-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "5f0e016e78c0",
+      "changed_in": 15
+    },
+    {
+      "id": "F114",
+      "text": "2026-07-24 standup: dashboard layout work, demo moved, nightly job run, job runs.",
+      "status": "dropped",
+      "source": [
+        "0145-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "c5e039f792bd",
+      "changed_in": 15
+    },
+    {
+      "id": "F115",
+      "text": "2026-07-27 run log: job cost, test query timeout, data quality passed, job runs.",
+      "status": "dropped",
+      "source": [
+        "0146-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "e7a52b5e82a2",
+      "changed_in": 15
+    },
+    {
+      "id": "F116",
+      "text": "2026-07-29 run log: query timeout, nightly job, data quality passed, possible 2 AM move only to be discussed.",
+      "status": "dropped",
+      "source": [
+        "0148-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "92e76001917d",
+      "changed_in": 15
+    },
+    {
+      "id": "F117",
+      "text": "2026-07-30 run log: test query timeout, warehouse auto-stop, retry, dashboard date basis question explained.",
+      "status": "dropped",
+      "source": [
+        "0149-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "639bbe295e0e",
+      "changed_in": 15
+    },
+    {
+      "id": "F118",
+      "text": "A line is late only if received MORE than 2 days after the commit date (grace of 2 days), decided by ops on 2026-07-31. SQL: l_receiptdate > DATE_ADD(l_commitdate, 2). The on-time rate follows the same rule.",
+      "status": "active",
+      "source": [
+        "0150-ops-late-grace-2.md"
+      ],
+      "hash": "b5610295d075",
+      "changed_in": 15
+    },
+    {
+      "id": "F119",
+      "text": "Planning note 2026-08-04: backlog grooming, data dictionary idea, forecast view wish; no rule or decision.",
+      "status": "dropped",
+      "source": [
+        "0152-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b703a91fe375",
+      "changed_in": 16
+    },
+    {
+      "id": "F120",
+      "text": "Planning note 2026-08-07: backlog grooming, possible 2 AM nightly job move (to be discussed), test query timeout; no rule or decision.",
+      "status": "dropped",
+      "source": [
+        "0155-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "293813148584",
+      "changed_in": 16
+    },
+    {
+      "id": "F121",
+      "text": "Run log 2026-08-12: data quality checks passed, orders extract retry succeeded after a network blip.",
+      "status": "dropped",
+      "source": [
+        "0158-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "0713c1d2f254",
+      "changed_in": 16
+    },
+    {
+      "id": "F122",
+      "text": "Run log 2026-08-14: job cost within limit, test query timeout, warehouse auto-stop, audit log review with no unusual access.",
+      "status": "dropped",
+      "source": [
+        "0160-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "51279183b2a5",
+      "changed_in": 16
+    },
+    {
+      "id": "F123",
+      "text": "Ops proposed lowering the bulk line threshold to 30 (2026-08-21). Not decided; the bulk line rule stays at l_quantity of 45 or more (see F031).",
+      "status": "active",
+      "source": [
+        "0165-ops-bulk-proposal.md"
+      ],
+      "hash": "8eda60149a17",
+      "changed_in": 17
+    },
+    {
+      "id": "F124",
+      "text": "Run log 2026-08-24: data quality passed, orders extract retry ok, warehouse auto-stop, AOV question answered from metrics.md.",
+      "status": "dropped",
+      "source": [
+        "0166-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "fd3a4dd278c0",
+      "changed_in": 17
+    },
+    {
+      "id": "F125",
+      "text": "Planning 2026-08-25: backlog grooming, possible 2 AM nightly job move (to be discussed), data dictionary idea, SQL style guide pairing.",
+      "status": "dropped",
+      "source": [
+        "0167-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2aed2a8e70de",
+      "changed_in": 17
+    },
+    {
+      "id": "F126",
+      "text": "Standup 2026-09-01: reminders, demo date change, dashboard layout work and job runs only. Nothing lasting.",
+      "status": "dropped",
+      "source": [
+        "0172-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "5d38dd037310",
+      "changed_in": 18
+    },
+    {
+      "id": "F127",
+      "text": "Run log 2026-09-03: job cost, a test query timeout, a retry after a network blip and row count checks. Nothing lasting.",
+      "status": "dropped",
+      "source": [
+        "0174-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "7958c7caa584",
+      "changed_in": 18
+    },
+    {
+      "id": "F128",
+      "text": "Run log 2026-09-07: warehouse auto-stop, a retry after a network blip and row count checks. Nothing lasting.",
+      "status": "dropped",
+      "source": [
+        "0176-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "399e12be7b88",
+      "changed_in": 18
+    }
+  ]
+}

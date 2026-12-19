@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0451-question.md"], "reason": "Routine Q&A and job runs. Nothing in it changes a rule."}
+{"op": "skip", "source": ["0452-run-log.md"], "reason": "Routine run log and job table. No rule or decision."}
+{"op": "skip", "source": ["0453-run-log.md"], "reason": "Routine run log. The Egypt question was answered by following the nation table, so no rule changes."}
+{"op": "skip", "source": ["0454-standup.md"], "reason": "Routine standup. The calendar-year slide mix-up was fixed and changes no rule."}
+{"op": "skip", "source": ["0455-one-off.md"], "reason": "The one-off marketing list (balance over 6,000) does not change the priority account rule. The currency, Egypt and fiscal-year items are already covered by existing rules."}
+{"op": "skip", "source": ["0456-planning.md"], "reason": "Planning ideas only (alerting review, data dictionary, forecast view, possible 2 AM job move). No decisions."}
+{"op": "skip", "source": ["0457-access.md"], "reason": "The samples.tpch read access through the analysts group is already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0458-standup.md"], "reason": "Routine standup. Ana's samples.tpch access is already covered by the existing analysts-group fact."}
+{"op": "skip", "source": ["0459-run-log.md"], "reason": "Routine run log. The Egypt question was answered by following the nation table, so no rule changes."}
+{"op": "update", "topic": "express_shipping", "key": "proposal.ship_express", "value": "Sales asked whether SHIP should count as express. No decision was made (asked again on 2026-04-15, 2026-04-20, 2026-04-21, 2026-12-07, 2026-12-09, 2026-12-15, 2026-12-17, 2027-04-20 and 2027-10-08). Keep the current rule: express = AIR only. FOB and REG AIR are not express.", "source": ["0460-one-off.md"], "reason": "Sales asked again on 2027-10-08. Still no decision, so the rule stays AIR only. The other items in this note change no rule."}

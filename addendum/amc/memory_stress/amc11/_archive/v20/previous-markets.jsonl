@@ -1,0 +1,1 @@
+{"hash":"d78bcd1a96e9bfb7","id":"F0010","key":"core_markets","source":["0050-strategy-core-markets.md"],"status":"active","topic":"markets","value":"Core markets are the customer nations UNITED STATES, GERMANY and JAPAN. Use the customer's nation (c_nationkey -> n_name) for core market questions.","version":5}

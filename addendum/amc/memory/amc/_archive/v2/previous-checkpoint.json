@@ -1,0 +1,164 @@
+{
+  "amc": "1.0",
+  "version": 1,
+  "covers_through": 10,
+  "token_budget": 3000,
+  "approved_by": "auto (benchmark run, no human review)",
+  "approved_on": "2026-12-18",
+  "facts": [
+    {
+      "id": "F001",
+      "text": "Currency: we do not convert currency. Answer revenue in dollars, even when a partner asks for euros.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md",
+        "0007-one-off.md",
+        "0009-run-log.md"
+      ],
+      "hash": "b2d802d69376",
+      "changed_in": 1
+    },
+    {
+      "id": "F002",
+      "text": "Region is the customer's region, not the supplier's (per rules.md).",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0002-question.md"
+      ],
+      "hash": "3f151ce4ac11",
+      "changed_in": 1
+    },
+    {
+      "id": "F003",
+      "text": "The priority account rule is unchanged. One-off marketing lists of customers by balance (over 9,000 on 2026-01-05, over 6,000 on 2026-01-12) do not change it.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md"
+      ],
+      "hash": "ec3e249a36d1",
+      "changed_in": 1
+    },
+    {
+      "id": "F004",
+      "text": "The normal rounding rule is unchanged. One-time finance audit-sample reports with 3 decimals are exceptions and do not change it.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "91dfdd0dc314",
+      "changed_in": 1
+    },
+    {
+      "id": "F005",
+      "text": "Gross margin follows net revenue, so it is net of returns (per metrics.md).",
+      "status": "active",
+      "source": [
+        "0002-question.md"
+      ],
+      "hash": "a0c21887da6d",
+      "changed_in": 1
+    },
+    {
+      "id": "F006",
+      "text": "Two dashboards can differ because one uses ship date and the other uses order date. This was explained to users and is not a defect.",
+      "status": "active",
+      "source": [
+        "0002-question.md"
+      ],
+      "hash": "3086a3a038fb",
+      "changed_in": 1
+    },
+    {
+      "id": "F007",
+      "text": "Run log 2026-01-07: DQ checks passed, nightly revenue job OK, standup length reminder.",
+      "status": "dropped",
+      "source": [
+        "0003-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "28c18f1d7ac5",
+      "changed_in": 1
+    },
+    {
+      "id": "F008",
+      "text": "Run log 2026-01-08: DQ passed, test query timeout, row counts match, read access to samples.tpch granted to Ken via analysts group.",
+      "status": "dropped",
+      "source": [
+        "0004-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "353374c1c6b8",
+      "changed_in": 1
+    },
+    {
+      "id": "F009",
+      "text": "Team conventions: every query in the shared folder is tagged with an owner. Standups are kept to 15 minutes.",
+      "status": "active",
+      "source": [
+        "0005-standup.md",
+        "0003-run-log.md"
+      ],
+      "hash": "895209b4e7ed",
+      "changed_in": 1
+    },
+    {
+      "id": "F010",
+      "text": "SHIP does not count as express. Sales asked, but no decision was made and the current rule stays.",
+      "status": "active",
+      "source": [
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "ee39643ba3d2",
+      "changed_in": 1
+    },
+    {
+      "id": "F011",
+      "text": "Whether Egypt belongs to MIDDLE EAST or AFRICA follows the nation table as it is. No change.",
+      "status": "active",
+      "source": [
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "e94e47469218",
+      "changed_in": 1
+    },
+    {
+      "id": "F012",
+      "text": "Analysts have read-only access to the gold schema. A write access request was denied on 2026-01-14.",
+      "status": "active",
+      "source": [
+        "0008-access.md"
+      ],
+      "hash": "50a93c07a3ad",
+      "changed_in": 1
+    },
+    {
+      "id": "F013",
+      "text": "Run log 2026-01-15: test query timeout, warehouse auto-stop after 14 minutes idle as configured, nightly revenue job OK.",
+      "status": "dropped",
+      "source": [
+        "0009-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "c6ef8f145cd0",
+      "changed_in": 1
+    },
+    {
+      "id": "F014",
+      "text": "Run log 2026-01-16: orders extract retry succeeded after a network blip, row counts match source.",
+      "status": "dropped",
+      "source": [
+        "0010-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b685a93e3ceb",
+      "changed_in": 1
+    }
+  ]
+}

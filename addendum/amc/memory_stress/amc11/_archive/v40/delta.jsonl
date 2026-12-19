@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0391-run-log.md"], "reason": "Routine run log. Egypt question answered by following the nation table, so no rule changes."}
+{"op": "skip", "source": ["0392-run-log.md"], "reason": "Routine run log. The marketing list with balance over 6,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0393-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0394-run-log.md"], "reason": "Routine run log. The marketing list is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0395-one-off.md"], "reason": "Ad hoc requests that change no rule: no currency conversion, SHIP express still undecided with the current rule kept, one-time 3-decimal report, one-off marketing list. All are already covered in the ledger."}
+{"op": "skip", "source": ["0396-access.md"], "reason": "Access grants and denials match the existing ledger facts (read access to samples.tpch via the analysts group, gold schema read-only)."}
+{"op": "skip", "source": ["0397-standup.md"], "reason": "Routine standup. The samples.tpch read grant is already covered by the existing fact."}
+{"op": "skip", "source": ["0398-standup.md"], "reason": "Routine standup. The gold schema write denial is already in the ledger."}
+{"op": "skip", "source": ["0399-standup.md"], "reason": "Routine standup. The samples.tpch grant is already in the ledger and the laptop policy is off-topic."}
+{"op": "update", "topic": "fiscal_year", "key": "fy_start", "value": "Fiscal year starts on 1 July (board decision 2027-07-16; replaces the 1 April rule). FY1995 runs 1994-07-01 to 1995-06-30.", "source": ["0400-board-fiscal-july.md"], "reason": "Board approved a 1 July fiscal year start, replacing the 1 April rule."}

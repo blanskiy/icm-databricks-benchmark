@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0381-access.md"], "reason": "Routine access grants and denials already in the ledger (samples.tpch read via analysts group, gold schema read-only). Job table only."}
+{"op": "skip", "source": ["0382-one-off.md"], "reason": "One-off 3-decimal audit report, calendar-vs-fiscal slide fix and euro request. No rule changes; currency rule already recorded."}
+{"op": "skip", "source": ["0383-one-off.md"], "reason": "One-off marketing list with balance over 4,000 does not change the priority account rule. Other items are routine."}
+{"op": "skip", "source": ["0384-access.md"], "reason": "Routine access requests that match existing ledger facts. Network-blip retry is not lasting."}
+{"op": "skip", "source": ["0385-one-off.md"], "reason": "One-off marketing list (balance over 6,000), one-time 3-decimal report and euro request change no rules. Egypt follows the nation table. Forecast view has no dates or decision."}
+{"op": "skip", "source": ["0386-question.md"], "reason": "User Q&A only. Answers point to existing definitions. Data dictionary page is an idea with no decision."}
+{"op": "skip", "source": ["0387-access.md"], "reason": "Routine access grants and denials already in the ledger. One-time 3-decimal report does not change rounding."}
+{"op": "skip", "source": ["0388-run-log.md"], "reason": "Routine run log, warehouse auto-stop and data quality results. Access grant is already in the ledger."}
+{"op": "skip", "source": ["0389-one-off.md"], "reason": "One-off marketing list (balance over 6,500) does not change the priority account rule. Euro request, Egypt question and 3-decimal report are routine."}
+{"op": "skip", "source": ["0390-access.md"], "reason": "Routine access grant, secret rotation and euro request. Nothing new beyond existing ledger facts."}

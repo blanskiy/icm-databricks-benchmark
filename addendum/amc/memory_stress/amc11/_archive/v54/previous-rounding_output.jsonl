@@ -1,0 +1,1 @@
+{"hash":"8823601785fb6739","id":"F0043","key":"money_rounding","source":["0500-finance-whole-dollars.md"],"status":"active","topic":"rounding_output","value":"Round money amounts to whole dollars (0 decimals), e.g. ROUND(x, 0). Rates are NOT affected by this rule. Decision 2027-12-03 (Finance: Dana, Raj).","version":50}

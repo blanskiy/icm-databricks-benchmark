@@ -1,0 +1,102 @@
+{
+  "amc": "1.1",
+  "version": 58,
+  "covers_through": 580,
+  "next_id": 47,
+  "token_budget": 2000,
+  "approved_by": "auto (benchmark run, no human review)",
+  "approved_on": "2026-12-18",
+  "ledger_hash": "9af9fd2293f742d9",
+  "topics": {
+    "customers": {
+      "description": "Customer definitions other than priority accounts, such as VIP customers",
+      "facts": 1,
+      "active": 1,
+      "hash": "e82e12fbf9c0054c"
+    },
+    "express_shipping": {
+      "description": "Which ship modes count as express",
+      "facts": 11,
+      "active": 2,
+      "hash": "31394865dd66dad1"
+    },
+    "fiscal_year": {
+      "description": "When the fiscal year starts and how fiscal years are counted",
+      "facts": 4,
+      "active": 2,
+      "hash": "40becde222b6cc47"
+    },
+    "gross_revenue": {
+      "description": "How gross revenue is defined",
+      "facts": 0,
+      "active": 0,
+      "hash": "e3b0c44298fc1c14"
+    },
+    "late_lines": {
+      "description": "When a line counts as late, and on-time rate",
+      "facts": 2,
+      "active": 1,
+      "hash": "3a4eca96dec80ad0"
+    },
+    "lines": {
+      "description": "Line definitions: bulk lines, discounted lines",
+      "facts": 5,
+      "active": 2,
+      "hash": "b6521f4ca286be0c"
+    },
+    "markets": {
+      "description": "Core markets and other customer-nation groups",
+      "facts": 3,
+      "active": 1,
+      "hash": "66496ac594494808"
+    },
+    "net_revenue": {
+      "description": "How net revenue is defined",
+      "facts": 2,
+      "active": 1,
+      "hash": "0148df87d9187ccb"
+    },
+    "orders": {
+      "description": "Order definitions: large orders, urgent orders",
+      "facts": 4,
+      "active": 2,
+      "hash": "ad9157415b509576"
+    },
+    "other_rules": {
+      "description": "Any other business rule or definition",
+      "facts": 1,
+      "active": 1,
+      "hash": "d8a15e26b13cdb23"
+    },
+    "priority_accounts": {
+      "description": "Which customers are priority accounts",
+      "facts": 3,
+      "active": 1,
+      "hash": "d62fcbb7ff218844"
+    },
+    "products": {
+      "description": "Part definitions: small parts, premium brands",
+      "facts": 4,
+      "active": 2,
+      "hash": "b1d2c35d878ef731"
+    },
+    "region_groups": {
+      "description": "How regions map to region groups (Americas, EMEA, APAC, ...)",
+      "facts": 2,
+      "active": 2,
+      "hash": "70ff65b628847b44"
+    },
+    "rounding_output": {
+      "description": "Rounding and output format rules",
+      "facts": 2,
+      "active": 2,
+      "hash": "b888b5f291f98988"
+    },
+    "team_ops": {
+      "description": "Team, jobs, access and other non-rule facts that still matter",
+      "facts": 2,
+      "active": 2,
+      "hash": "15ea724626a10b04"
+    }
+  }
+}

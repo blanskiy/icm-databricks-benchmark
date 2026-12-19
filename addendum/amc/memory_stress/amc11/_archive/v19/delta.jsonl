@@ -1,0 +1,10 @@
+{"op":"skip","source":["0181-run-log.md"],"reason":"Routine run log. The gold schema write denial for analysts is already in the ledger (gold_schema_access)."}
+{"op":"skip","source":["0182-planning.md"],"reason":"Routine planning and backlog notes. The customer-region answer only points to rules.md and sets no new rule."}
+{"op":"skip","source":["0183-planning.md"],"reason":"Routine planning and backlog notes, with nothing lasting."}
+{"op":"skip","source":["0184-planning.md"],"reason":"Routine planning. Moving the nightly job to 2 AM is only a possible idea, not a decision."}
+{"op":"skip","source":["0185-standup.md"],"reason":"Routine standup with no rule changes."}
+{"op":"skip","source":["0186-access.md"],"reason":"Access requests that repeat what the ledger already holds (gold_schema_access, samples_tpch_access). Nothing new."}
+{"op":"skip","source":["0187-run-log.md"],"reason":"Routine run log. The gross margin answer follows net revenue and is already covered by the ledger."}
+{"op":"skip","source":["0188-question.md"],"reason":"User questions that were answered by pointing to existing definitions. No new rule."}
+{"op":"skip","source":["0189-run-log.md"],"reason":"Routine run log with nothing lasting."}
+{"op":"skip","source":["0190-access.md"],"reason":"Access requests that repeat what the ledger already holds (gold_schema_access, samples_tpch_access). Nothing new."}

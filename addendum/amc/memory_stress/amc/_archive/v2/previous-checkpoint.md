@@ -1,0 +1,17 @@
+# Checkpoint
+
+## Metric and business rules
+- Region means the customer's region, not the supplier's (rules.md). [F001]
+- Egypt's region follows the nation table as it is; no manual override between MIDDLE EAST and AFRICA. [F012]
+- Gross margin follows net revenue (net of returns); AOV and related definitions are in metrics.md. [F003]
+- Top-N nation lists (e.g. top 10) are ordered by the metric, ties broken by key. [F002]
+- Dashboards can differ when one uses ship date and the other order date; always state the date basis. [F004]
+- Revenue is reported in dollars only; no currency conversion. [F011]
+- The normal rounding rule is unchanged; a 3-decimal audit-sample report was a one-time exception. [F015]
+
+## Decisions and non-decisions
+- SHIP counting as express was proposed by Sales but NOT decided. The current express rule stays. [F013]
+- The marketing list of customers with balance over 6,000 was a one-off. It does not change the priority account rule. [F014]
+
+## Access
+- Analysts are read-only on the gold schema; write requests are denied. Read access to samples.tpch goes through the analysts group. [F005]

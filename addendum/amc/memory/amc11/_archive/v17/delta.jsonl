@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0161-one-off.md"], "reason": "Ad hoc requests that all keep existing rules (SHIP not express, Egypt per nation table, no currency conversion, rounding unchanged); job runs only."}
+{"op": "skip", "source": ["0162-run-log.md"], "reason": "Routine run log; the 2 AM job move is only under discussion."}
+{"op": "update", "topic": "net_revenue", "key": "definition", "value": "Net revenue EXCLUDES returned lines (decided 2026-08-19; auditors rejected the returns reserve, so this reverts the 2026-02-25 change and restores the original metrics.md rule). Filter l_returnflag <> 'R'. SQL: SUM(l_extendedprice * (1 - l_discount)) WHERE l_returnflag <> 'R'. Gross revenue is unchanged. Gross margin follows this net revenue definition.", "source": ["0163-finance-net-revenue-revert.md"], "reason": "Auditors rejected the returns reserve; net revenue excludes returned lines again."}
+{"op": "skip", "source": ["0164-one-off.md"], "reason": "Repeat ad hoc requests with no rule change; gross margin follows net revenue, already recorded."}
+{"op": "skip", "source": ["0165-planning.md"], "reason": "Planning chatter and job runs; no decisions."}
+{"op": "skip", "source": ["0166-standup.md"], "reason": "Routine standup; credential rotation is a one-off event."}
+{"op": "skip", "source": ["0167-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0168-run-log.md"], "reason": "Routine run log; gross margin Q&A already recorded."}
+{"op": "skip", "source": ["0169-standup.md"], "reason": "Routine standup and job runs."}
+{"op": "update", "topic": "priority_accounts", "key": "definition", "value": "Priority accounts are customers with account balance over 8,000 (was 7,000 before 2026-08-28, and 5,000 before 2026-04-01) AND market segment BUILDING, MACHINERY or AUTOMOBILE. SQL: c_acctbal > 8000 AND c_mktsegment IN ('BUILDING','MACHINERY','AUTOMOBILE'). One-off marketing lists with other balance thresholds do not change this rule.", "source": ["0170-account-mgmt-priority-auto.md"], "reason": "Account management decided on 2026-08-28 to raise the threshold to 8,000 and add the AUTOMOBILE segment, replacing the 7,000 rule."}

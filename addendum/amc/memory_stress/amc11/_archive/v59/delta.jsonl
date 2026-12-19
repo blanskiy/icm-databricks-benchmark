@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0581-question.md"], "reason": "Routine Q&A, job runs and an undecided idea about moving the nightly job. Nothing lasting."}
+{"op": "skip", "source": ["0582-planning.md"], "reason": "Backlog grooming, undecided nightly job idea, and a network-blip retry. No rule change."}
+{"op": "skip", "source": ["0583-one-off.md"], "reason": "One-off requests only (3-decimal audit report, euro request, marketing list, calendar-year slip, Egypt question). Existing rules unchanged."}
+{"op": "skip", "source": ["0584-standup.md"], "reason": "Standup chatter and a region question already answered by existing rules."}
+{"op": "skip", "source": ["0585-one-off.md"], "reason": "One-off requests only. Priority account, rounding, currency and fiscal year rules are unchanged."}
+{"op": "skip", "source": ["0586-standup.md"], "reason": "Standup chatter and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0587-planning.md"], "reason": "Planning chatter, undecided ideas and a network-blip retry. No decision."}
+{"op": "skip", "source": ["0588-access.md"], "reason": "Access outcomes match the existing gold_schema_access and samples_tpch_access facts. No change."}
+{"op": "skip", "source": ["0589-question.md"], "reason": "Routine Q&A. The currency rule is unchanged."}
+{"op": "update", "topic": "late_lines", "key": "late_line", "value": "Late line: l_receiptdate > DATE_ADD(l_commitdate, 1), i.e. received MORE than 1 day after the commit date. On-time rate follows the same rule (on-time = NOT late). Decision 2028-04-07 (Ops: Ken, Raj); was 3 days before (2 days before 2027-09-10).", "source": ["0590-ops-late-grace-1.md"], "reason": "Ops decided the late grace period is now 1 day."}

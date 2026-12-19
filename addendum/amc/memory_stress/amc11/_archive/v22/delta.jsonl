@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0211-run-log.md"], "reason": "Routine run log: job costs, DQ checks, secret rotation. No lasting rule."}
+{"op": "skip", "source": ["0212-access.md"], "reason": "Access grants and denials match existing ledger facts (samples.tpch read, gold read-only). Nothing new."}
+{"op": "skip", "source": ["0213-question.md"], "reason": "User Q&A pointing to existing rules, plus a vague forecast idea with no dates. No new rule."}
+{"op": "skip", "source": ["0214-run-log.md"], "reason": "Routine run log: costs, row counts, retry, demo moved. Nothing lasting."}
+{"op": "skip", "source": ["0215-standup.md"], "reason": "Standup logistics and a samples.tpch read grant already covered by the ledger."}
+{"op": "skip", "source": ["0216-one-off.md"], "reason": "SHIP express question still undecided (existing proposal.ship_express stays). The 4,000-balance marketing list is a one-off and does not change the priority account rule. Calendar vs fiscal year slide fix is not a rule change."}
+{"op": "skip", "source": ["0217-standup.md"], "reason": "Routine standup: reminders, dashboard layout, a top-10 answer. No rule change."}
+{"op": "skip", "source": ["0218-planning.md"], "reason": "Undecided ideas (nightly job at 2 AM, data dictionary, forecast view). No decisions."}
+{"op": "skip", "source": ["0219-access.md"], "reason": "Access decisions match existing ledger facts, and the no-currency-conversion rule already exists. Nothing new."}
+{"op": "skip", "source": ["0220-one-off.md"], "reason": "One-off marketing list with a 9,000 balance does not change the priority account rule. SHIP express still undecided. Gross margin question follows the existing net revenue rule."}

@@ -1,0 +1,10 @@
+{"op": "add", "topic": "priority_accounts", "key": "definition", "value": "Priority accounts are customers with account balance over 7,000 (was 5,000 before 2026-04-01) AND market segment BUILDING or MACHINERY. SQL: c_acctbal > 7000 AND c_mktsegment IN ('BUILDING','MACHINERY'). One-off marketing lists with other balance thresholds do not change this rule.", "source": ["0063-account-mgmt-priority.md"]}
+{"op": "skip", "source": ["0061-planning.md"], "reason": "Planning ideas and job runs only. The 3-decimal audit report is one-off and the rounding rule is unchanged."}
+{"op": "skip", "source": ["0062-question.md"], "reason": "Q&A restates existing rules (customer region, gross margin follows net revenue). The balance over 9,000 list is a one-off and does not change the priority rule."}
+{"op": "skip", "source": ["0064-access.md"], "reason": "Routine access grants through the analysts group, already in the ledger, plus job runs."}
+{"op": "skip", "source": ["0065-access.md"], "reason": "Routine access grants and a denied write request, already recorded in access.analysts. Job runs only otherwise."}
+{"op": "skip", "source": ["0066-standup.md"], "reason": "Routine standup, no lasting rule."}
+{"op": "skip", "source": ["0067-access.md"], "reason": "Routine access grants and a denied write request, already in the ledger."}
+{"op": "skip", "source": ["0068-access.md"], "reason": "Routine access requests and a Q&A on gross margin that restates an existing rule."}
+{"op": "skip", "source": ["0069-one-off.md"], "reason": "One-offs and undecided questions only: a slide fix, Egypt follows the nation table, a one-off balance list, a one-time 3-decimal report, and SHIP as express with no decision. No rules change."}
+{"op": "skip", "source": ["0070-standup.md"], "reason": "Routine standup, no lasting rule."}

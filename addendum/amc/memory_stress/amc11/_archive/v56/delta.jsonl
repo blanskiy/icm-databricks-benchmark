@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0551-standup.md"], "reason": "Routine standup: schedule, job runs, no rule change."}
+{"op": "skip", "source": ["0552-one-off.md"], "reason": "One-off marketing list (balance over 6,000) does not change the priority rule; currency, SHIP express and calendar-year items are already covered or undecided."}
+{"op": "skip", "source": ["0553-access.md"], "reason": "Routine access/audit note; gold schema write denial already recorded."}
+{"op": "skip", "source": ["0554-question.md"], "reason": "User Q&A and a one-off marketing list (balance over 6,500); no rule change."}
+{"op": "skip", "source": ["0555-planning.md"], "reason": "Planning ideas only; SHIP express still undecided and already recorded."}
+{"op": "skip", "source": ["0556-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0557-standup.md"], "reason": "Routine standup; gold schema write denial already recorded."}
+{"op": "skip", "source": ["0558-access.md"], "reason": "Routine access grants already covered by the existing samples.tpch access fact."}
+{"op": "skip", "source": ["0559-access.md"], "reason": "Routine access note; currency and access rules already recorded."}
+{"op": "update", "topic": "priority_accounts", "key": "priority_account", "value": "Priority account: c_acctbal > 8000 AND c_mktsegment IN ('BUILDING','AUTOMOBILE'). MACHINERY removed from priority segments (decision 2028-02-25). Before that: segments BUILDING, MACHINERY, AUTOMOBILE (AUTOMOBILE added 2027-02-26; balance was > 7000 with BUILDING, MACHINERY). One-off marketing lists with other balances do not change this rule.", "source": ["0560-accounts-priority-no-machinery.md"], "reason": "Decision removes MACHINERY from the priority segments."}

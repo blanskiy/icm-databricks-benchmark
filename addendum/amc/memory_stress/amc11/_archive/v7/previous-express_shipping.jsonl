@@ -1,0 +1,2 @@
+{"hash":"f270e4a1038f766b","id":"F0008","key":"express_modes","source":["0045-sales-express-fob.md"],"status":"active","topic":"express_shipping","value":"Express ship modes (l_shipmode): AIR, REG AIR and FOB. FOB was added by a Sales decision on 2026-03-06.","version":5}
+{"hash":"fc07352e1ea2f27b","id":"F0009","key":"proposal.ship_express","source":["0049-one-off.md"],"status":"active","topic":"express_shipping","value":"Sales asked whether SHIP should count as express. No decision was made, so keep the current rule: AIR, REG AIR and FOB.","version":5}

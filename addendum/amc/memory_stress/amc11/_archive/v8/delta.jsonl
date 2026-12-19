@@ -1,0 +1,8 @@
+{"op": "skip", "source": ["0071-planning.md"], "reason": "Routine planning and job runs. The samples.tpch access grant for Ken is already covered by the analysts group fact."}
+{"op": "skip", "source": ["0072-planning.md"], "reason": "Routine planning and job runs, no lasting rule."}
+{"op": "update", "topic": "express_shipping", "key": "proposal.ship_express", "value": "Sales asked whether SHIP should count as express. No decision was made (asked again on 2026-04-15, 2026-04-20 and 2026-04-21). Keep the current rule: express = AIR and REG AIR only. FOB is not express.", "source": ["0073-one-off.md", "0076-one-off.md", "0077-one-off.md"], "reason": "Notes repeat that there is no decision. The old value wrongly listed FOB, which was reverted on 2026-04-10, so it now matches express_modes."}
+{"op": "skip", "source": ["0074-access.md"], "reason": "Write access denied and samples.tpch read access granted through analysts are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0075-question.md"], "reason": "User Q&A and job runs only. Answers follow existing rules."}
+{"op": "skip", "source": ["0078-run-log.md"], "reason": "Routine run log, no lasting rule."}
+{"op": "skip", "source": ["0079-access.md"], "reason": "Denied gold write access is already covered. The rest is routine."}
+{"op": "add", "topic": "orders", "key": "urgent_order", "value": "Urgent order: o_orderpriority = '1-URGENT'. No other priority counts as urgent.", "source": ["0080-service-urgent-orders.md"]}

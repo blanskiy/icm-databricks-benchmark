@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0041-question.md"], "reason": "Routine Q&A and job runs. Region basis is already in the ledger."}
+{"op": "skip", "source": ["0042-run-log.md"], "reason": "Routine run log. The no-currency-conversion rule is already in the ledger."}
+{"op": "skip", "source": ["0043-standup.md"], "reason": "Routine standup. Region basis is already in the ledger."}
+{"op": "skip", "source": ["0044-run-log.md"], "reason": "Routine run log. Egypt follows the nation table, which is already in the ledger."}
+{"op": "skip", "source": ["0045-one-off.md"], "reason": "Only one-off requests and no decisions. The SHIP-as-express request got no decision, and the rounding, priority account and currency rules are unchanged."}
+{"op": "skip", "source": ["0046-access.md"], "reason": "Access facts are already in the ledger. The rest is routine."}
+{"op": "update", "topic": "express_shipping", "key": "modes", "value": "Express ship modes are AIR and REG AIR only. FOB was added 2026-02-03 and reverted 2026-03-10 because the carrier contract fell through. Standard shipping is every other ship mode, including FOB. SQL: l_shipmode IN ('AIR','REG AIR').", "source": ["0047-sales-ops-express-revert.md"], "reason": "The FOB addition was reverted, so express is back to AIR and REG AIR."}
+{"op": "skip", "source": ["0048-question.md"], "reason": "Routine Q&A. Region basis, gross margin and access are already in the ledger."}
+{"op": "skip", "source": ["0049-access.md"], "reason": "Access denial is already in the ledger. The 3-decimal report is a one-time request and the rounding rule is unchanged."}
+{"op": "skip", "source": ["0050-standup.md"], "reason": "Routine standup. The currency rule is already in the ledger."}

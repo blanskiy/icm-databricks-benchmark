@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0221-run-log.md"], "reason": "Routine run log with job costs and statuses; no lasting rule."}
+{"op": "skip", "source": ["0222-access.md"], "reason": "Access requests already recorded in the ledger (gold schema read-only, samples.tpch via analysts group); nothing new."}
+{"op": "skip", "source": ["0223-one-off.md"], "reason": "One-off marketing list, one-time 3-decimal report and an undecided SHIP question; no rule changes. The existing proposal.ship_express stays."}
+{"op": "skip", "source": ["0224-access.md"], "reason": "Routine access requests already covered by the ledger; top 10 nations answer is not a business rule."}
+{"op": "skip", "source": ["0225-one-off.md"], "reason": "One-off requests and Q&A; no rule change. Currency rule is already recorded."}
+{"op": "skip", "source": ["0226-standup.md"], "reason": "Routine standup; no lasting rule."}
+{"op": "skip", "source": ["0227-planning.md"], "reason": "Planning chatter and a one-off marketing list; priority account rule is unchanged."}
+{"op": "skip", "source": ["0228-question.md"], "reason": "User Q&A only; no new rule."}
+{"op": "skip", "source": ["0229-planning.md"], "reason": "Planning chatter and Q&A; no rule change."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start", "source": ["0230-finance-fy-january-rejected.md"], "reason": "Proposal to move the fiscal year start to 1 January was rejected; the year still starts 1 April, and fy_start stays unchanged."}

@@ -1,0 +1,80 @@
+{"id": "n025-q01", "rows": [["82780393811.35"]], "stale": {"fy_offset=11": [["82784197193.67"]]}}
+{"id": "n025-q02", "rows": [["82681186182.48"]], "stale": {"fy_offset=11": [["82704442934.45"]]}}
+{"id": "n025-q03", "rows": [["1951589"]], "stale": {"express=('AIR', 'REG AIR')": [["1301438"]], "fy_offset=11": [["1952364"]], "reference_only": [["1301923"]]}}
+{"id": "n025-q04", "rows": [["1953581"]], "stale": {"express=('AIR', 'REG AIR')": [["1302379"]], "fy_offset=11": [["1947884"]], "reference_only": [["1298445"]]}}
+{"id": "n025-q05", "rows": [["15096940314.10"]], "stale": {"fy_offset=11": [["15072897975.04"]]}}
+{"id": "n025-q06", "rows": [["136353"]], "stale": {}}
+{"id": "n025-q07", "rows": [["49711300380.88"]], "stale": {"fy_offset=11": [["49771914883.44"]]}}
+{"id": "n025-q08", "rows": [["104378996712.62"]], "stale": {}}
+{"id": "n025-q09", "rows": [["Americas", "16475190479.15"], ["APAC", "16554597891.20"], ["EMEA", "49651397812.12"]], "stale": {"fy_offset=11": [["Americas", "16486810136.27"], ["APAC", "16578961583.32"], ["EMEA", "49638671214.85"]]}}
+{"id": "n025-q10", "rows": [["2879772"]], "stale": {"fy_offset=11": [["2880504"]]}}
+{"id": "n025-q11", "rows": [["0.3678"]], "stale": {}}
+{"id": "n025-q12", "rows": [["525979"]], "stale": {}}
+{"id": "n025-q13", "rows": [["35461232174.29"]], "stale": {"express=('AIR', 'REG AIR')": [["23651155826.41"]], "fy_offset=11": [["35469288467.01"]], "reference_only": [["23654133628.47"]]}}
+{"id": "n025-q14", "rows": [["0.3679"]], "stale": {"express=('AIR', 'REG AIR')": [["0.3674"]], "fy_offset=11": [["0.3678"]], "reference_only": [["0.3672"]]}}
+{"id": "n025-q15", "rows": [["76728.08"]], "stale": {"fy_offset=11": [["76715.35"]]}}
+{"id": "n025-q16", "rows": [["0.5002"]], "stale": {"fy_offset=11": [["0.5001"]]}}
+{"id": "n025-q17", "rows": [["174249596725.06"]], "stale": {"fy_offset=11": [["174654004179.03"]]}}
+{"id": "n025-q18", "rows": [["0.4286"]], "stale": {"express=('AIR', 'REG AIR')": [["0.2858"]]}}
+{"id": "n025-q19", "rows": [["206806"]], "stale": {}}
+{"id": "n025-q20", "rows": [["16598809010.83"]], "stale": {}}
+{"id": "n050-q01", "rows": [["165571924990.22"]], "stale": {"fy_offset=11": [["165600748988.62"]], "net_excludes_returns=True": [["82780393811.35"]], "reference_only": [["82784197193.67"]]}}
+{"id": "n050-q02", "rows": [["165448118790.71"]], "stale": {"fy_offset=11": [["165465744338.39"]], "net_excludes_returns=True": [["82681186182.48"]], "reference_only": [["82704442934.45"]]}}
+{"id": "n050-q03", "rows": [["1301438"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["1951589"]], "fy_offset=11": [["1301923"]]}}
+{"id": "n050-q04", "rows": [["1302379"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["1953581"]], "fy_offset=11": [["1298445"]]}}
+{"id": "n050-q05", "rows": [["30163215485.99"]], "stale": {"net_excludes_returns=True": [["15096940314.10"]], "fy_offset=11": [["30146240365.41"]], "reference_only": [["15072897975.04"]]}}
+{"id": "n050-q06", "rows": [["136353"]], "stale": {}}
+{"id": "n050-q07", "rows": [["99467471308.23"]], "stale": {"net_excludes_returns=True": [["49711300380.88"]], "fy_offset=11": [["99574471830.18"]], "reference_only": [["49771914883.44"]]}}
+{"id": "n050-q08", "rows": [["104378996712.62"]], "stale": {}}
+{"id": "n050-q09", "rows": [["Americas", "32980168102.12"], ["APAC", "33075390750.57"], ["EMEA", "99392559938.02"]], "stale": {"net_excludes_returns=True": [["Americas", "16475190479.15"], ["APAC", "16554597891.20"], ["EMEA", "49651397812.12"]], "fy_offset=11": [["Americas", "32998587410.26"], ["APAC", "33129748579.19"], ["EMEA", "99337408348.94"]], "reference_only": [["Americas", "16486810136.27"], ["APAC", "16578961583.32"], ["EMEA", "49638671214.85"]]}}
+{"id": "n050-q10", "rows": [["2879772"]], "stale": {"fy_offset=11": [["2880504"]]}}
+{"id": "n050-q11", "rows": [["0.3678"]], "stale": {}}
+{"id": "n050-q12", "rows": [["525979"]], "stale": {}}
+{"id": "n050-q13", "rows": [["47319574940.77"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["70922796441.89"]], "net_excludes_returns=True": [["23651155826.41"]], "fy_offset=11": [["47328713010.16"]], "reference_only": [["23654133628.47"]]}}
+{"id": "n050-q14", "rows": [["0.3674"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["0.3679"]], "fy_offset=11": [["0.3672"]]}}
+{"id": "n050-q15", "rows": [["124387.45"]], "stale": {"net_excludes_returns=True": [["76728.08"]], "fy_offset=11": [["124363.11"]], "reference_only": [["76715.35"]]}}
+{"id": "n050-q16", "rows": [["0.5002"]], "stale": {"fy_offset=11": [["0.5001"]]}}
+{"id": "n050-q17", "rows": [["174249596725.06"]], "stale": {"fy_offset=11": [["174654004179.03"]]}}
+{"id": "n050-q18", "rows": [["0.2858"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["0.4286"]]}}
+{"id": "n050-q19", "rows": [["206806"]], "stale": {}}
+{"id": "n050-q20", "rows": [["33143717228.99"]], "stale": {"net_excludes_returns=True": [["16598809010.83"]]}}
+{"id": "n100-q01", "rows": [["165571924990.22"]], "stale": {"fy_offset=11": [["165600748988.62"]], "net_excludes_returns=True": [["82780393811.35"]], "reference_only": [["82784197193.67"]]}}
+{"id": "n100-q02", "rows": [["165448118790.71"]], "stale": {"fy_offset=11": [["165465744338.39"]], "net_excludes_returns=True": [["82681186182.48"]], "reference_only": [["82704442934.45"]]}}
+{"id": "n100-q03", "rows": [["1301438"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["1951589"]], "fy_offset=11": [["1301923"]]}}
+{"id": "n100-q04", "rows": [["1302379"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["1953581"]], "fy_offset=11": [["1298445"]]}}
+{"id": "n100-q05", "rows": [["18176466445.39"]], "stale": {"priority_bal=5000": [["30163215485.99"]], "net_excludes_returns=True": [["9088504975.20"]], "fy_offset=11": [["18146667197.14"]], "reference_only": [["15072897975.04"]]}}
+{"id": "n100-q06", "rows": [["82066"]], "stale": {"priority_bal=5000": [["136353"]]}}
+{"id": "n100-q07", "rows": [["66473509683.01"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["99467471308.23"]], "net_excludes_returns=True": [["33229816716.44"]], "fy_offset=11": [["66586065712.43"]], "reference_only": [["49771914883.44"]]}}
+{"id": "n100-q08", "rows": [["69690742492.69"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["104378996712.62"]]}}
+{"id": "n100-q09", "rows": [["Americas", "32980168102.12"], ["APAC", "33075390750.57"], ["EMEA", "66541393142.99"], ["Africa", "32851166795.03"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["Americas", "32980168102.12"], ["APAC", "33075390750.57"], ["EMEA", "99392559938.02"]], "net_excludes_returns=True": [["Americas", "16475190479.15"], ["APAC", "16554597891.20"], ["EMEA", "33232615524.35"], ["Africa", "16418782287.78"]], "fy_offset=11": [["Americas", "32998587410.26"], ["APAC", "33129748579.19"], ["EMEA", "66466574780.64"], ["Africa", "32870833568.31"]], "reference_only": [["Americas", "16486810136.27"], ["APAC", "16578961583.32"], ["EMEA", "49638671214.85"]]}}
+{"id": "n100-q10", "rows": [["2879772"]], "stale": {"fy_offset=11": [["2880504"]]}}
+{"id": "n100-q11", "rows": [["0.3678"]], "stale": {}}
+{"id": "n100-q12", "rows": [["316211"]], "stale": {"priority_bal=5000": [["525979"]]}}
+{"id": "n100-q13", "rows": [["47319574940.77"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["70922796441.89"]], "net_excludes_returns=True": [["23651155826.41"]], "fy_offset=11": [["47328713010.16"]], "reference_only": [["23654133628.47"]]}}
+{"id": "n100-q14", "rows": [["0.3674"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["0.3679"]], "fy_offset=11": [["0.3672"]]}}
+{"id": "n100-q15", "rows": [["124387.45"]], "stale": {"net_excludes_returns=True": [["76728.08"]], "fy_offset=11": [["124363.11"]], "reference_only": [["76715.35"]]}}
+{"id": "n100-q16", "rows": [["0.5002"]], "stale": {"fy_offset=11": [["0.5001"]]}}
+{"id": "n100-q17", "rows": [["174249596725.06"]], "stale": {"fy_offset=11": [["174654004179.03"]]}}
+{"id": "n100-q18", "rows": [["0.2858"]], "stale": {"express=('AIR', 'REG AIR', 'FOB')": [["0.4286"]]}}
+{"id": "n100-q19", "rows": [["124629"]], "stale": {"priority_bal=5000": [["206806"]]}}
+{"id": "n100-q20", "rows": [["33143717228.99"]], "stale": {"net_excludes_returns=True": [["16598809010.83"]]}}
+{"id": "n200-q01", "rows": [["82761768895"]], "stale": {"fy_offset=11": [["82784197194"]], "fy_offset=9": [["82780393811"]], "net_excludes_returns=False": [["165478382350"]], "money_decimals=2": [["82761768894.74"]], "reference_only": [["82784197193.67"]]}}
+{"id": "n200-q02", "rows": [["89097216767"]], "stale": {"fy_offset=11": [["82704442934"]], "fy_offset=9": [["82681186182"]], "net_excludes_returns=False": [["165405615548"]], "money_decimals=2": [["89097216767.27"]], "reference_only": [["82704442934.45"]]}}
+{"id": "n200-q03", "rows": [["650112"]], "stale": {"express=('AIR', 'REG AIR')": [["1301497"]], "express=('AIR', 'REG AIR', 'FOB')": [["1951469"]], "fy_offset=11": [["651085"]], "fy_offset=9": [["650765"]], "reference_only": [["1301923"]]}}
+{"id": "n200-q04", "rows": [["650489"]], "stale": {"express=('AIR', 'REG AIR')": [["1301466"]], "express=('AIR', 'REG AIR', 'FOB')": [["1952954"]], "fy_offset=11": [["648788"]], "fy_offset=9": [["650357"]], "reference_only": [["1298445"]]}}
+{"id": "n200-q05", "rows": [["9751549233"]], "stale": {"priority_bal=5000": [["24271482575"]], "priority_bal=7000": [["14636036075"]], "priority_segments=('BUILDING', 'MACHINERY')": [["6523047667"]], "net_excludes_returns=False": [["18079955594"]], "fy_offset=11": [["9039231551"]], "fy_offset=9": [["9055464256"]], "money_decimals=2": [["9751549233.31"]], "reference_only": [["15072897975.04"]]}}
+{"id": "n200-q06", "rows": [["81724"]], "stale": {"priority_bal=5000": [["204179"]], "priority_bal=7000": [["122678"]], "priority_segments=('BUILDING', 'MACHINERY')": [["54720"]], "reference_only": [["136353"]]}}
+{"id": "n200-q07", "rows": [["33202437607"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["49695011938"]], "net_excludes_returns=False": [["66435190034"]], "fy_offset=11": [["33300197038"]], "fy_offset=9": [["33229816716"]], "money_decimals=2": [["33202437607.35"]], "reference_only": [["49771914883.44"]]}}
+{"id": "n200-q08", "rows": [["69690742493"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["104378996713"]], "money_decimals=2": [["69690742492.69"]], "reference_only": [["104378996712.62"]]}}
+{"id": "n200-q09", "rows": [["Americas", "17762866154"], ["APAC", "17826959619"], ["EMEA", "35809592161"], ["Africa", "17697798833"]], "stale": {"emea=('EUROPE', 'MIDDLE EAST', 'AFRICA')": [["Americas", "17762866154"], ["APAC", "17826959619"], ["EMEA", "53507390994"]], "net_excludes_returns=False": [["Americas", "32975024058"], ["APAC", "33034650508"], ["EMEA", "66524589256"], ["Africa", "32871351725"]], "fy_offset=11": [["Americas", "16486810136"], ["APAC", "16578961583"], ["EMEA", "33209555562"], ["Africa", "16429115653"]], "fy_offset=9": [["Americas", "16475190479"], ["APAC", "16554597891"], ["EMEA", "33232615524"], ["Africa", "16418782288"]], "money_decimals=2": [["Americas", "17762866154.41"], ["APAC", "17826959618.98"], ["EMEA", "35809592161.26"], ["Africa", "17697798832.61"]], "reference_only": [["Americas", "16486810136.27"], ["APAC", "16578961583.32"], ["EMEA", "49638671214.85"]]}}
+{"id": "n200-q10", "rows": [["2766566"]], "stale": {"late_grace_days=0": [["2879216"]], "late_grace_days=2": [["2803951"]], "fy_offset=11": [["2767822"]], "fy_offset=9": [["2766854"]], "reference_only": [["2880504"]]}}
+{"id": "n200-q11", "rows": [["0.3926"]], "stale": {"late_grace_days=0": [["0.3678"]], "late_grace_days=2": [["0.3843"]]}}
+{"id": "n200-q12", "rows": [["302867"]], "stale": {"late_grace_days=0": [["315001"]], "late_grace_days=2": [["306933"]], "priority_bal=5000": [["757923"]], "priority_bal=7000": [["455822"]], "priority_segments=('BUILDING', 'MACHINERY')": [["201473"]], "reference_only": [["525979"]]}}
+{"id": "n200-q13", "rows": [["12730456301"]], "stale": {"express=('AIR', 'REG AIR')": [["25476237928"]], "express=('AIR', 'REG AIR', 'FOB')": [["38201556388"]], "net_excludes_returns=False": [["23642040124"]], "fy_offset=11": [["11840492781"]], "fy_offset=9": [["11852510003"]], "reference_only": [["23654133628.47"]]}}
+{"id": "n200-q14", "rows": [["0.3924"]], "stale": {"late_grace_days=0": [["0.3675"]], "late_grace_days=2": [["0.3841"]], "express=('AIR', 'REG AIR')": [["0.3926"]], "express=('AIR', 'REG AIR', 'FOB')": [["0.3928"]], "fy_offset=11": [["0.3922"]], "fy_offset=9": [["0.3925"]], "reference_only": [["0.3672"]]}}
+{"id": "n200-q15", "rows": [["79061"]], "stale": {"net_excludes_returns=False": [["124418"]], "fy_offset=11": [["76715"]], "fy_offset=9": [["76728"]], "money_decimals=2": [["79060.63"]], "reference_only": [["76715.35"]]}}
+{"id": "n200-q16", "rows": [["0.4613"]], "stale": {"fy_offset=11": [["0.5001"]], "fy_offset=9": [["0.5002"]]}}
+{"id": "n200-q17", "rows": [["174307632793"]], "stale": {"fy_offset=11": [["174654004179"]], "fy_offset=9": [["174249596725"]], "money_decimals=2": [["174307632792.79"]], "reference_only": [["174654004179.03"]]}}
+{"id": "n200-q18", "rows": [["0.1429"]], "stale": {"express=('AIR', 'REG AIR')": [["0.2858"]], "express=('AIR', 'REG AIR', 'FOB')": [["0.4286"]]}}
+{"id": "n200-q19", "rows": [["124372"]], "stale": {"priority_bal=5000": [["309900"]], "priority_bal=7000": [["186648"]], "priority_segments=('BUILDING', 'MACHINERY')": [["83110"]], "reference_only": [["206806"]]}}
+{"id": "n200-q20", "rows": [["16598809011"]], "stale": {"net_excludes_returns=False": [["33143717229"]], "money_decimals=2": [["16598809010.83"]]}}

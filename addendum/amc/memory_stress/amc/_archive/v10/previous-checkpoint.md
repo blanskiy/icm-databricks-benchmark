@@ -1,0 +1,26 @@
+# Checkpoint
+
+## Metric and business rules
+- Region means the customer's region, not the supplier's (rules.md). [F001]
+- Net revenue INCLUDES returned lines (decided by finance, controller). Formula: SUM(l_extendedprice * (1 - l_discount)) over all lines. This replaces the earlier net-of-returns definition. [F062]
+- Gross margin follows net revenue, so it now also includes returned lines; AOV and related definitions are in metrics.md. [F003]
+- Priority accounts need a customer balance over 7,000 (was 5,000), decided by account management on 2026-05-08. Segments stay BUILDING and MACHINERY. [F085]
+- Egypt's region follows the nation table as it is; no manual override between MIDDLE EAST and AFRICA. Reconfirmed repeatedly, latest on 2026-04-03. [F012]
+- A large order is an order with o_totalprice over 300,000. Use this for every question about large orders. [F026]
+- An urgent order is an order with o_orderpriority '1-URGENT'; no other priority counts (defined by customer service). [F075]
+- A bulk line is a line with l_quantity of 45 or more (defined by operations). [F031]
+- A discounted line is a line with l_discount of 0.08 or more (defined by pricing, final). [F041]
+- Express ship modes are AIR and REG AIR only. The earlier addition of FOB (Sales, note 0045) was reverted on 2026-04-10, so FOB is NOT express; SHIP is not express either. [F071]
+- Core markets are the customer nations UNITED STATES, GERMANY and JAPAN (defined by Strategy). Core market questions use the customer's nation. [F053]
+- Fiscal year starts on 1 April (decided by finance), not 1 February. FY1995 runs from 1994-04-01 to 1995-03-31. This replaces the February rule in metrics.md. [F036]
+- Top-N nation lists (e.g. top 10) are ordered by the metric, ties broken by key. [F002]
+- Dashboards can differ when one uses ship date and the other order date; always state the date basis. [F004]
+- Revenue is reported in dollars only; no currency conversion (reconfirmed, latest 2026-04-21). [F011]
+- The normal rounding rule is unchanged; a 3-decimal audit-sample report was a one-time exception. [F015]
+
+## Decisions and non-decisions
+- Sales proposed that SHIP count as express; this was NOT decided (asked again, latest 2026-04-21, no decision) and SHIP stays non-express. Express is AIR and REG AIR. [F013]
+- Marketing lists of customers with a balance over 4,000, 6,000 and 9,000 were one-offs (a 6,500 list was also pulled later). They do not change the priority account rule, which is only changed by the account management decision above. [F014]
+
+## Access
+- Analysts are read-only on the gold schema; write requests are denied. Read access to samples.tpch goes through the analysts group. [F005]

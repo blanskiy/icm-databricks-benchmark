@@ -1,0 +1,3 @@
+{"hash":"b2bfe0a52a50dff2","id":"F0001","key":"region.basis","source":["0001-one-off.md","0002-question.md"],"status":"active","topic":"other_rules","value":"Region is the customer's region (customer nation to region), not the supplier's.","version":1}
+{"hash":"d9c48680aeb22c48","id":"F0002","key":"currency","source":["0001-one-off.md","0006-one-off.md","0007-one-off.md","0009-run-log.md"],"status":"active","topic":"other_rules","value":"Do not convert currency. Always answer revenue in dollars, even if a partner asks for euros.","version":1}
+{"hash":"e5b69c954bfd45fb","id":"F0003","key":"gross_margin","source":["0002-question.md"],"status":"active","topic":"other_rules","value":"Gross margin follows the net revenue definition (see net_revenue topic).","version":1}

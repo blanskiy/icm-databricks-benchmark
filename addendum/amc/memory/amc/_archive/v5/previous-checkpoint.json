@@ -1,0 +1,413 @@
+{
+  "amc": "1.0",
+  "version": 4,
+  "covers_through": 40,
+  "token_budget": 3000,
+  "approved_by": "auto (benchmark run, no human review)",
+  "approved_on": "2026-12-18",
+  "facts": [
+    {
+      "id": "F001",
+      "text": "Currency: we do not convert currency. Answer revenue in dollars, even when a partner asks for euros.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md",
+        "0007-one-off.md",
+        "0009-run-log.md"
+      ],
+      "hash": "b2d802d69376",
+      "changed_in": 1
+    },
+    {
+      "id": "F002",
+      "text": "Region is the customer's region, not the supplier's (per rules.md).",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0002-question.md"
+      ],
+      "hash": "3f151ce4ac11",
+      "changed_in": 1
+    },
+    {
+      "id": "F003",
+      "text": "The priority account rule is unchanged. One-off marketing lists of customers by balance (over 9,000 on 2026-01-05 and 2026-02-23, over 6,000 on 2026-01-12 and 2026-02-26, over 4,000 on 2026-01-26) do not change it.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md",
+        "0016-one-off.md",
+        "0036-access.md",
+        "0039-one-off.md"
+      ],
+      "hash": "a9856b238777",
+      "changed_in": 4
+    },
+    {
+      "id": "F004",
+      "text": "The normal rounding rule is unchanged. One-time finance audit-sample reports with 3 decimals are exceptions and do not change it.",
+      "status": "active",
+      "source": [
+        "0001-one-off.md",
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "91dfdd0dc314",
+      "changed_in": 1
+    },
+    {
+      "id": "F005",
+      "text": "Gross margin follows net revenue (per metrics.md). Until 2026-02-25 net revenue excluded returned lines, so margin was net of returns. Since the 2026-02-25 finance decision, net revenue includes returned lines, so gross margin is no longer net of returns.",
+      "status": "active",
+      "source": [
+        "0002-question.md",
+        "0038-finance-net-revenue.md"
+      ],
+      "hash": "807e15488321",
+      "changed_in": 4
+    },
+    {
+      "id": "F006",
+      "text": "Two dashboards can differ because one uses ship date and the other uses order date. This was explained to users and is not a defect.",
+      "status": "active",
+      "source": [
+        "0002-question.md"
+      ],
+      "hash": "3086a3a038fb",
+      "changed_in": 1
+    },
+    {
+      "id": "F007",
+      "text": "Run log 2026-01-07: DQ checks passed, nightly revenue job OK, standup length reminder.",
+      "status": "dropped",
+      "source": [
+        "0003-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "28c18f1d7ac5",
+      "changed_in": 1
+    },
+    {
+      "id": "F008",
+      "text": "Run log 2026-01-08: DQ passed, test query timeout, row counts match, read access to samples.tpch granted to Ken via analysts group.",
+      "status": "dropped",
+      "source": [
+        "0004-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "353374c1c6b8",
+      "changed_in": 1
+    },
+    {
+      "id": "F009",
+      "text": "Team conventions: every query in the shared folder is tagged with an owner. Standups are kept to 15 minutes.",
+      "status": "active",
+      "source": [
+        "0005-standup.md",
+        "0003-run-log.md"
+      ],
+      "hash": "895209b4e7ed",
+      "changed_in": 1
+    },
+    {
+      "id": "F010",
+      "text": "SHIP does not count as express. Sales asked, but no decision was made and the current rule stays.",
+      "status": "active",
+      "source": [
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "ee39643ba3d2",
+      "changed_in": 1
+    },
+    {
+      "id": "F011",
+      "text": "Whether Egypt belongs to MIDDLE EAST or AFRICA follows the nation table as it is. No change.",
+      "status": "active",
+      "source": [
+        "0006-one-off.md",
+        "0007-one-off.md"
+      ],
+      "hash": "e94e47469218",
+      "changed_in": 1
+    },
+    {
+      "id": "F012",
+      "text": "Analysts have read-only access to the gold schema. Write access requests were denied on 2026-01-14, 2026-01-23 (Omar), 2026-02-12 (Priya), 2026-02-13 (Tom), 2026-02-19 (Raj), 2026-02-20 (Raj) and 2026-02-23 (Mia).",
+      "status": "active",
+      "source": [
+        "0008-access.md",
+        "0015-access.md",
+        "0029-access.md",
+        "0030-access.md",
+        "0034-access.md",
+        "0035-access.md",
+        "0036-access.md"
+      ],
+      "hash": "5f1f9510cc22",
+      "changed_in": 4
+    },
+    {
+      "id": "F013",
+      "text": "Run log 2026-01-15: test query timeout, warehouse auto-stop after 14 minutes idle as configured, nightly revenue job OK.",
+      "status": "dropped",
+      "source": [
+        "0009-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "c6ef8f145cd0",
+      "changed_in": 1
+    },
+    {
+      "id": "F014",
+      "text": "Run log 2026-01-16: orders extract retry succeeded after a network blip, row counts match source.",
+      "status": "dropped",
+      "source": [
+        "0010-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "b685a93e3ceb",
+      "changed_in": 1
+    },
+    {
+      "id": "F015",
+      "text": "User Q&A on 2026-01-19 (gross margin, region, dashboard differences, AOV) only repeated existing rules. Audit log review found nothing unusual.",
+      "status": "dropped",
+      "source": [
+        "0011-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2e5b10b044b3",
+      "changed_in": 2
+    },
+    {
+      "id": "F016",
+      "text": "Fiscal year starts on 1 April, not 1 February (decided in finance sync 2026-01-20). FY1995 runs from 1994-04-01 to 1995-03-31. This replaces the February rule in metrics.md and applies to every fiscal-year question from 2026-01-20. Calendar-year questions do not change.",
+      "status": "active",
+      "source": [
+        "0012-finance-sync-fiscal-year.md"
+      ],
+      "hash": "a84b8e29791e",
+      "changed_in": 2
+    },
+    {
+      "id": "F017",
+      "text": "Planning 2026-01-21: possible move of the nightly job to 2 AM (only to be discussed), alerting threshold review next month, forecast view wanted next quarter (no dates), data dictionary page idea. No decisions made.",
+      "status": "dropped",
+      "source": [
+        "0013-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "72a465e8dad6",
+      "changed_in": 2
+    },
+    {
+      "id": "F018",
+      "text": "Run log 2026-01-22: nightly revenue job and warehouse auto-stop were normal, and the region question was answered as the customer's region. No new rule.",
+      "status": "dropped",
+      "source": [
+        "0014-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "3edb4fd1e1e6",
+      "changed_in": 2
+    },
+    {
+      "id": "F019",
+      "text": "Run log 2026-01-27: orders extract retry succeeded, a test query timed out, row counts matched the source, and the dashboard service principal was rotated.",
+      "status": "dropped",
+      "source": [
+        "0017-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "7f436a2af0de",
+      "changed_in": 2
+    },
+    {
+      "id": "F020",
+      "text": "Planning 2026-01-28: data dictionary page idea (Sofia drafts), alerting threshold review next month, possible 2 AM nightly job move still only to be discussed. No decisions.",
+      "status": "dropped",
+      "source": [
+        "0018-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "948ce3463ec6",
+      "changed_in": 2
+    },
+    {
+      "id": "F021",
+      "text": "Run log 2026-01-29: routine run notes. The Egypt question was answered per the nation table, which is unchanged.",
+      "status": "dropped",
+      "source": [
+        "0019-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "5962ce8acc26",
+      "changed_in": 2
+    },
+    {
+      "id": "F022",
+      "text": "User Q&A on 2026-01-30 (AOV, gross margin, region, dashboard differences, top 10 nations ordered by metric with ties by key) only repeated existing rules.",
+      "status": "dropped",
+      "source": [
+        "0020-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "3693090a8500",
+      "changed_in": 2
+    },
+    {
+      "id": "F023",
+      "text": "Run log 2026-02-02: orders extract retry succeeded, data quality checks passed, Ken granted read access to samples.tpch. Routine.",
+      "status": "dropped",
+      "source": [
+        "0021-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "bdb16d1d8035",
+      "changed_in": 3
+    },
+    {
+      "id": "F024",
+      "text": "Express shipping: ship mode FOB now counts as express, next to AIR and REG AIR (decided 2026-02-03, sales ops, because FOB lines go by the premium carrier since the new contract). Standard shipping is everything else, as before.",
+      "status": "active",
+      "source": [
+        "0022-sales-ops-express.md"
+      ],
+      "hash": "8286bda77e42",
+      "changed_in": 3
+    },
+    {
+      "id": "F025",
+      "text": "Planning 2026-02-04: ideas only (data dictionary page, alerting threshold review, forecast view, nightly job at 2 AM). Nothing decided. Standups stay at 15 minutes, already recorded.",
+      "status": "dropped",
+      "source": [
+        "0023-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "4eab9ac6d5a2",
+      "changed_in": 3
+    },
+    {
+      "id": "F026",
+      "text": "User questions 2026-02-05: answers repeat existing rules (gross margin net of returns, ship vs order date dashboards, customer region, one-off marketing list over 6,000 does not change the priority rule).",
+      "status": "dropped",
+      "source": [
+        "0024-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "89a7a6af4c05",
+      "changed_in": 3
+    },
+    {
+      "id": "F027",
+      "text": "Run log 2026-02-06: checks passed, test query timed out, Egypt follows the nation table as already recorded.",
+      "status": "dropped",
+      "source": [
+        "0025-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "6c7873ae8480",
+      "changed_in": 3
+    },
+    {
+      "id": "F028",
+      "text": "Planning 2026-02-09: ideas only, nothing decided.",
+      "status": "dropped",
+      "source": [
+        "0026-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "48cee830eda9",
+      "changed_in": 3
+    },
+    {
+      "id": "F029",
+      "text": "Planning 2026-02-10: backlog grooming, dashboard ship/order date question explained again.",
+      "status": "dropped",
+      "source": [
+        "0027-planning.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "cfc1f75c1cec",
+      "changed_in": 3
+    },
+    {
+      "id": "F030",
+      "text": "Run log 2026-02-11: warehouse auto-stop, row counts match, test query timeout.",
+      "status": "dropped",
+      "source": [
+        "0028-run-log.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "3d5c1b9350cf",
+      "changed_in": 3
+    },
+    {
+      "id": "F031",
+      "text": "Net revenue now INCLUDES returned lines (finance decision 2026-02-25, Dana/Omar/Raj). Returns are booked as a separate reserve, so the net revenue metric no longer filters out l_returnflag = 'R'. Net revenue is still SUM(l_extendedprice * (1 - l_discount)), now over all lines. Gross revenue does not change.",
+      "status": "active",
+      "source": [
+        "0038-finance-net-revenue.md"
+      ],
+      "hash": "8e3f43ea52ce",
+      "changed_in": 4
+    },
+    {
+      "id": "F032",
+      "text": "2026-02-16 ad hoc requests: repeats of existing rulings (Egypt, SHIP, rounding, euros, fiscal vs calendar slide), data quality passed, job runs. No new rule.",
+      "status": "dropped",
+      "source": [
+        "0031-one-off.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "f47998d8fbb9",
+      "changed_in": 4
+    },
+    {
+      "id": "F033",
+      "text": "2026-02-17 standup: laptop policy sent to IT, sales demo moved, cover for Friday, AOV definition answered from metrics.md.",
+      "status": "dropped",
+      "source": [
+        "0032-standup.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "2b0a06bbc87b",
+      "changed_in": 4
+    },
+    {
+      "id": "F034",
+      "text": "2026-02-18 user questions: dashboards differ, region is customer's, top 10 nations, gross margin question; all answered with existing rules.",
+      "status": "dropped",
+      "source": [
+        "0033-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "c4c1dd7c57cd",
+      "changed_in": 4
+    },
+    {
+      "id": "F035",
+      "text": "2026-02-24 user questions: region, top 10 nations, gross margin, AOV, dashboards differ; all answered with existing rules.",
+      "status": "dropped",
+      "source": [
+        "0037-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "1d4e277971df",
+      "changed_in": 4
+    },
+    {
+      "id": "F036",
+      "text": "2026-02-27 user questions: dashboards differ, top 10 nations, AOV, gross margin; owner-tag reminder. No new rule.",
+      "status": "dropped",
+      "source": [
+        "0040-question.md"
+      ],
+      "reason": "routine, no lasting effect",
+      "hash": "755aeb4359d8",
+      "changed_in": 4
+    }
+  ]
+}

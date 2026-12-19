@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0481-question.md"], "reason": "User Q&A and job runs only; answers follow existing rules."}
+{"op": "skip", "source": ["0482-standup.md"], "reason": "Routine standup, no rule change."}
+{"op": "skip", "source": ["0483-run-log.md"], "reason": "Routine run log, no rule change."}
+{"op": "skip", "source": ["0484-question.md"], "reason": "User Q&A and job runs only; no rule change."}
+{"op": "skip", "source": ["0485-question.md"], "reason": "User Q&A and job runs only; no rule change."}
+{"op": "skip", "source": ["0486-one-off.md"], "reason": "One-off requests (euros, balance list, 3 decimals, Egypt) and SHIP express with no decision. Existing rules unchanged."}
+{"op": "skip", "source": ["0487-standup.md"], "reason": "Routine standup, no rule change."}
+{"op": "skip", "source": ["0488-standup.md"], "reason": "Routine standup; gold schema write denial is already in the ledger."}
+{"op": "skip", "source": ["0489-question.md"], "reason": "User Q&A and job runs only; no rule change."}
+{"op": "update", "topic": "products", "key": "premium_brands", "value": "Premium brands: p_brand IN ('Brand#11','Brand#22','Brand#33'). Brand#33 added 2027-11-19.", "source": ["0490-product-premium-33.md"], "reason": "Decision on 2027-11-19 adds Brand#33 as a premium brand."}

@@ -1,0 +1,10 @@
+{"op": "add", "topic": "region_groups", "key": "emea_africa_split", "value": "Decided 2026-04-22: AFRICA leaves EMEA and becomes its own region group, named Africa. EMEA is now EUROPE and MIDDLE EAST only. Americas and APAC do not change. Reports that list region groups show four groups: Americas, EMEA, Africa, APAC. Nations still map to regions exactly as in the nation table (see nation_table.as_is).", "source": ["0078-regional-review-emea.md"]}
+{"op": "skip", "source": ["0071-run-log.md"], "reason": "Routine run log. The region question is already covered by region.basis."}
+{"op": "skip", "source": ["0072-question.md"], "reason": "User Q&A and job runs. Nothing new, and the gross margin answer is already in the ledger."}
+{"op": "skip", "source": ["0073-run-log.md"], "reason": "Routine run log with passing checks. No rule change."}
+{"op": "skip", "source": ["0074-one-off.md"], "reason": "One-off requests only. The marketing balance list, the calendar-year slip, the SHIP question (no decision), Egypt, and the 3-decimal audit report change no rule."}
+{"op": "skip", "source": ["0075-question.md"], "reason": "User Q&A, job runs and a secret rotation. No lasting rule."}
+{"op": "skip", "source": ["0076-standup.md"], "reason": "Standup chatter. No rule change."}
+{"op": "skip", "source": ["0077-question.md"], "reason": "User Q&A. The 2 AM nightly job move is only a topic to discuss, not a decision."}
+{"op": "skip", "source": ["0079-planning.md"], "reason": "Planning ideas only. SHIP as express has no decision, and the 2 AM move is undecided."}
+{"op": "skip", "source": ["0080-one-off.md"], "reason": "One-off requests only. Egypt, the 3-decimal audit report, SHIP, the calendar-year slip and the euro request are covered by existing rules or have no decision."}

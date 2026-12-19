@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0331-access.md"], "reason": "Routine access grant and job runs; samples.tpch read access is already recorded."}
+{"op": "skip", "source": ["0332-question.md"], "reason": "Routine user Q&A pointing to existing definitions; no rule change."}
+{"op": "skip", "source": ["0333-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0334-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0335-access.md"], "reason": "Routine access items; gold schema read-only and samples.tpch access already recorded."}
+{"op": "skip", "source": ["0336-run-log.md"], "reason": "Routine run log and a Q&A already covered by existing rules."}
+{"op": "update", "topic": "express_shipping", "key": "proposal.ship_express", "value": "Sales asked whether SHIP should count as express. No decision was made (asked again on 2026-04-15, 2026-04-20, 2026-04-21, 2026-12-07, 2026-12-09, 2026-12-15, 2026-12-17 and 2027-04-20). Keep the current rule: express = AIR only. FOB and REG AIR are not express.", "source": ["0337-planning.md"], "reason": "Sales asked again on 2027-04-20; still no decision, rule unchanged."}
+{"op": "skip", "source": ["0338-standup.md"], "reason": "Routine standup; nothing lasting."}
+{"op": "skip", "source": ["0339-question.md"], "reason": "Routine user Q&A; no rule change."}
+{"op": "skip", "source": ["0340-access.md"], "reason": "Routine access items; already recorded in the ledger."}

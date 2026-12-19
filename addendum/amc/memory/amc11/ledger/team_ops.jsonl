@@ -1,0 +1,1 @@
+{"hash":"500ebe4a7b123cc5","id":"F0005","key":"access.analysts","source":["0004-run-log.md","0008-access.md"],"status":"active","topic":"team_ops","value":"The analysts group has read-only access to the gold schema (write access denied). Read access to samples.tpch is granted through the analysts group.","version":1}

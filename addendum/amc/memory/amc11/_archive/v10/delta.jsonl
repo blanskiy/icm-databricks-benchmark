@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0091-standup.md"], "reason": "Routine standup. The euro/currency answer repeats the existing other_rules.currency fact."}
+{"op": "skip", "source": ["0092-access.md"], "reason": "Routine access requests that repeat existing facts (analysts read-only gold, samples.tpch read, customer region basis)."}
+{"op": "skip", "source": ["0093-one-off.md"], "reason": "No decisions. Egypt follows the nation table, SHIP as express is undecided, and the 3-decimal report is a one-off. Existing rules stay."}
+{"op": "skip", "source": ["0094-access.md"], "reason": "Routine access requests that repeat existing access.analysts fact."}
+{"op": "skip", "source": ["0095-planning.md"], "reason": "Planning ideas with no decisions. The euro note repeats the existing currency rule."}
+{"op": "skip", "source": ["0096-run-log.md"], "reason": "Routine run log with nothing lasting."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start", "source": ["0097-finance-proposal-january-rejected.md"], "reason": "The 1 January proposal was rejected (audit cost too high). The fiscal year still starts on 1 April, as in fiscal_year.start."}
+{"op": "skip", "source": ["0098-question.md"], "reason": "User Q&A that repeats existing rules (customer region, gross margin follows net revenue, samples.tpch access)."}
+{"op": "skip", "source": ["0099-planning.md"], "reason": "Planning ideas and a routine retry, nothing lasting."}
+{"op": "skip", "source": ["0100-run-log.md"], "reason": "Routine run log. The gross margin Q&A repeats the existing rule."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0171-standup.md"], "reason": "Routine standup and job runs; the calendar-year slide fix is not a rule change."}
+{"op": "skip", "source": ["0172-planning.md"], "reason": "Planning ideas only, nothing decided. The gross margin answer matches the existing ledger fact."}
+{"op": "skip", "source": ["0173-run-log.md"], "reason": "Routine run log with a retry, DQ checks and row counts. No rule change."}
+{"op": "skip", "source": ["0174-question.md"], "reason": "User Q&A that restates existing rules (customer region). No change."}
+{"op": "skip", "source": ["0175-question.md"], "reason": "User Q&A. The access grant through the analysts group is already in the ledger (access.analysts). No change."}
+{"op": "skip", "source": ["0176-planning.md"], "reason": "Planning ideas with no decisions. The gross margin answer matches the existing ledger fact."}
+{"op": "skip", "source": ["0177-one-off.md"], "reason": "One-off requests only. Egypt follows the nation table, the 6,000 marketing list does not change the priority rule, and the rounding rule is unchanged."}
+{"op": "skip", "source": ["0178-one-off.md"], "reason": "One-off requests and reminders. SHIP as express has no decision, and the Egypt and rounding rules are unchanged."}
+{"op": "skip", "source": ["0179-question.md"], "reason": "User Q&A restating existing rules. No change."}
+{"op": "skip", "source": ["0180-standup.md"], "reason": "Routine standup, job runs and an IT referral. Nothing lasting."}

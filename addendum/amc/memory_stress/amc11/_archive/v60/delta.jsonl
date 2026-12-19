@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0591-access.md"], "reason": "Access requests repeat existing facts (analysts read-only on gold, samples.tpch read via analysts group); the rest is routine job runs."}
+{"op": "skip", "source": ["0592-standup.md"], "reason": "Routine standup. The no-currency-conversion rule is already in the ledger."}
+{"op": "skip", "source": ["0593-question.md"], "reason": "User Q&A and job runs only; no rule change."}
+{"op": "skip", "source": ["0594-access.md"], "reason": "Access requests repeat existing facts; nothing new."}
+{"op": "skip", "source": ["0595-one-off.md"], "reason": "SHIP express question was not decided and is already tracked in proposal.ship_express. The one-time 3-decimal report does not change rounding. No rule change."}
+{"op": "skip", "source": ["0596-planning.md"], "reason": "Undecided ideas (nightly job at 2 AM, data dictionary page) and routine job runs; nothing lasting."}
+{"op": "skip", "source": ["0597-standup.md"], "reason": "Routine standup and job runs; no rule change."}
+{"op": "skip", "source": ["0598-one-off.md"], "reason": "One-off marketing list (balance over 4,000) does not change the priority account rule. Egypt follows the nation table. Currency rule already in the ledger."}
+{"op": "skip", "source": ["0599-run-log.md"], "reason": "Run log with routine checks. The SHIP express question was not decided and is already tracked in proposal.ship_express."}
+{"op": "skip", "source": ["0600-standup.md"], "reason": "Routine standup; currency rule already in the ledger."}

@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0111-planning.md"], "reason": "Planning ideas and job runs only. The marketing list over 6,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0112-question.md"], "reason": "Routine user questions and job runs. No new rule."}
+{"op": "skip", "source": ["0113-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "skip", "source": ["0114-standup.md"], "reason": "Routine standup and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0115-access.md"], "reason": "Ken's samples.tpch read access through the analysts group is already covered by samples_tpch_access. Everything else is routine."}
+{"op": "skip", "source": ["0116-planning.md"], "reason": "Planning ideas and job runs only. No decision."}
+{"op": "skip", "source": ["0117-planning.md"], "reason": "Planning ideas and job runs only. Nothing lasting."}
+{"op": "skip", "source": ["0118-one-off.md"], "reason": "No rule changed. SHIP as express is still undecided, the 4,000 balance list is a one-off, Egypt follows the nation table, there is no currency conversion, and the 3-decimal report is a one-time request. The samples.tpch access is already recorded."}
+{"op": "skip", "source": ["0119-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "add", "topic": "region_groups", "key": "emea", "value": "EMEA region group = EUROPE and MIDDLE EAST regions only. AFRICA is no longer part of EMEA (decision 2026-06-19).", "source": ["0120-regional-emea-africa.md"]}
+{"op": "add", "topic": "region_groups", "key": "africa", "value": "AFRICA is its own region group, named 'Africa'. It left EMEA on 2026-06-19.", "source": ["0120-regional-emea-africa.md"]}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0151-standup.md"], "reason": "Routine standup. Currency conversion is already covered by the existing rule (dollars only); nothing new."}
+{"op": "skip", "source": ["0152-planning.md"], "reason": "Routine planning, no rule decisions."}
+{"op": "skip", "source": ["0153-standup.md"], "reason": "Routine standup. The one-time 3-decimal audit report does not change the normal rounding rule."}
+{"op": "skip", "source": ["0154-planning.md"], "reason": "Routine planning. The region question was answered by an existing rule, with no change."}
+{"op": "skip", "source": ["0155-planning.md"], "reason": "Routine planning and job runs; nothing lasting."}
+{"op": "skip", "source": ["0156-one-off.md"], "reason": "No decisions. SHIP-as-express is still undecided (already tracked in proposal.ship_express), currency and rounding rules are unchanged, and the calendar-year slide mistake was fixed with no rule change."}
+{"op": "skip", "source": ["0157-standup.md"], "reason": "Routine standup. The one-time 3-decimal report does not change the rounding rule."}
+{"op": "skip", "source": ["0158-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0159-access.md"], "reason": "Access facts already recorded: samples.tpch read through the analysts group, and gold schema write access denied."}
+{"op": "skip", "source": ["0160-run-log.md"], "reason": "Routine run log; nothing lasting."}

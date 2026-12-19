@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0341-access.md"], "reason": "Routine access requests, audit and job runs. Read access and read-only gold schema match existing team_ops facts."}
+{"op": "skip", "source": ["0342-run-log.md"], "reason": "Routine run log and job table. Nothing lasting."}
+{"op": "skip", "source": ["0343-access.md"], "reason": "Routine access requests and job runs. Matches existing access facts."}
+{"op": "skip", "source": ["0344-one-off.md"], "reason": "One-off requests only. Rounding, currency, SHIP express, fiscal year and region rules are unchanged. SHIP proposal still has no decision."}
+{"op": "skip", "source": ["0345-service-urgent-claim.md"], "reason": "Confirms the existing urgent rule: only '1-URGENT' counts. No change."}
+{"op": "skip", "source": ["0346-access.md"], "reason": "Routine access requests, audit and job runs. Nothing new."}
+{"op": "skip", "source": ["0347-planning.md"], "reason": "Planning chatter and undecided ideas. No rule decided."}
+{"op": "skip", "source": ["0348-planning.md"], "reason": "Planning chatter and undecided ideas. No rule change."}
+{"op": "skip", "source": ["0349-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "skip", "source": ["0350-run-log.md"], "reason": "Routine run log. The gross margin remark follows existing net revenue and sets no new rule."}

@@ -1,0 +1,23 @@
+# Checkpoint
+
+## Metric and business rules
+- Region means the customer's region, not the supplier's (rules.md). [F001]
+- Egypt's region follows the nation table as it is; no manual override between MIDDLE EAST and AFRICA. Reconfirmed in March. [F012]
+- Gross margin follows net revenue (net of returns); AOV and related definitions are in metrics.md. [F003]
+- A large order is an order with o_totalprice over 300,000. Use this for every question about large orders. [F026]
+- A bulk line is a line with l_quantity of 45 or more (defined by operations). [F031]
+- A discounted line is a line with l_discount of 0.08 or more (defined by pricing, final). [F041]
+- Express ship modes are AIR, REG AIR and FOB. FOB was added by a Sales decision; SHIP is not express. [F049]
+- Core markets are the customer nations UNITED STATES, GERMANY and JAPAN (defined by Strategy). Core market questions use the customer's nation. [F053]
+- Fiscal year starts on 1 April (decided by finance), not 1 February. FY1995 runs from 1994-04-01 to 1995-03-31. This replaces the February rule in metrics.md. [F036]
+- Top-N nation lists (e.g. top 10) are ordered by the metric, ties broken by key. [F002]
+- Dashboards can differ when one uses ship date and the other order date; always state the date basis. [F004]
+- Revenue is reported in dollars only; no currency conversion. [F011]
+- The normal rounding rule is unchanged; a 3-decimal audit-sample report was a one-time exception. [F015]
+
+## Decisions and non-decisions
+- Sales proposed that SHIP count as express; this was NOT decided and SHIP stays non-express. The only change to the express rule is the addition of FOB. [F013]
+- Marketing lists of customers with a balance over 6,000 and over 9,000 were one-offs. They do not change the priority account rule. [F014]
+
+## Access
+- Analysts are read-only on the gold schema; write requests are denied. Read access to samples.tpch goes through the analysts group. [F005]

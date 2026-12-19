@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0091-run-log.md"], "reason": "Routine run log: row counts, job runs, costs. No lasting rule."}
+{"op": "skip", "source": ["0092-question.md"], "reason": "Routine user questions answered from existing docs; job table only."}
+{"op": "skip", "source": ["0093-question.md"], "reason": "Routine questions and job runs; no new rule."}
+{"op": "skip", "source": ["0094-question.md"], "reason": "Routine questions, a test query timeout and job runs; no new rule."}
+{"op": "skip", "source": ["0095-access.md"], "reason": "samples.tpch read access for Tom is already covered by the analysts group fact; rotation and ideas are not lasting."}
+{"op": "skip", "source": ["0096-standup.md"], "reason": "Routine standup: scheduling and reminders, no business rule."}
+{"op": "skip", "source": ["0097-access.md"], "reason": "Gold schema write denial and samples.tpch read access already recorded; nothing new."}
+{"op": "skip", "source": ["0098-access.md"], "reason": "Access facts already recorded; slide mix-up fixed with no rule change."}
+{"op": "skip", "source": ["0099-standup.md"], "reason": "Routine standup and job runs; no lasting fact."}
+{"op": "add", "topic": "products", "key": "small_part", "value": "Small part: p_size <= 10.", "source": ["0100-product-small-parts.md"]}

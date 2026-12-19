@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0561-one-off.md"], "reason": "One-off 3-decimal audit report, SHIP express question with no decision, and a one-off marketing list (balance > 4000) change no rules. Egypt follows the nation table as is."}
+{"op": "skip", "source": ["0562-planning.md"], "reason": "Planning items with no dates or decisions, plus job run logs. Nothing lasting."}
+{"op": "skip", "source": ["0563-planning.md"], "reason": "Ideas and undecided discussions (data dictionary, nightly job time), plus job run logs. Nothing lasting."}
+{"op": "skip", "source": ["0564-access.md"], "reason": "Access grants and denials repeat the existing team_ops facts (samples.tpch read via analysts group, gold schema read-only). Routine rotation and job logs."}
+{"op": "skip", "source": ["0565-access.md"], "reason": "Repeats existing access facts (gold schema write denied, samples.tpch read granted). Routine Q&A and job logs."}
+{"op": "skip", "source": ["0566-standup.md"], "reason": "Routine standup chatter and job logs. No rule changes."}
+{"op": "skip", "source": ["0567-standup.md"], "reason": "Routine standup; samples.tpch access grant repeats the existing fact. Job logs only."}
+{"op": "skip", "source": ["0568-question.md"], "reason": "Routine user questions answered by existing rules (gross margin follows net revenue). No new decisions."}
+{"op": "skip", "source": ["0569-question.md"], "reason": "Routine Q&A, no new decisions. Customer's region per rules.md is not a change."}
+{"op": "skip", "source": ["0570-standup.md"], "reason": "Routine standup and job logs. Access grant repeats the existing fact."}
