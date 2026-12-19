@@ -696,3 +696,59 @@ pit-s20-2028-03-01 r2 ok           7.33s tok=220932+715 $0.0295
 }
 🏃 View run amc-stress-pit-full-20261219T014709 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/cdb723a4506b4ee4bc4b2e59088c4ebc
 🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
+=== Rerun: amc_history with history view v2 ===
+2026/12/18 17:54:13 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at C:\Users\blans\source\repos\icm-databricks-benchmark\.venv\Lib\site-packages\mlflow\assistant\skills\mlflow-trace-instrumentation\SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+[1;38;5;208mIf you are using MLflow Tracing, you can migrate your traces to Unity Catalog for unlimited storage, fine-grained access controls, and queryability from notebooks, SQL, and dashboards. [94mLearn more: https://docs.databricks.com/aws/en/mlflow3/genai/tracing/migrate-traces-to-uc[0m
+2026/12/18 17:57:46 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+pit-q02-2026-01-12 r1 ok           7.23s tok=5056+429 $0.0169 
+pit-q04-2026-01-28 r1 ok           4.13s tok=5057+382 $0.0046 
+pit-q03-2026-02-10 r1 ok           4.28s tok=5057+386 $0.0046 
+pit-q07-2026-02-20 r1 ok           6.43s tok=5060+844 $0.0092 
+pit-q01-2026-03-02 r1 ok           4.18s tok=5056+576 $0.0065 
+pit-q12-2026-03-02 r1 ok           6.25s tok=5060+806 $0.0088 
+pit-q18-2026-03-20 r1 ok           4.84s tok=5061+466 $0.0054 
+pit-q06-2026-04-10 r1 ok           2.94s tok=5051+251 $0.0032 
+pit-q08-2026-04-10 r1 ok           5.17s tok=5064+651 $0.0073 
+pit-q09-2026-05-12 r1 ok           7.05s tok=5063+973 $0.0105 
+pit-q16-2026-05-12 r1 ok           4.36s tok=5055+420 $0.0049 
+pit-q13-2026-06-15 r1 ok           5.39s tok=5060+746 $0.0082 
+pit-q11-2026-06-15 r1 ok           3.18s tok=5058+290 $0.0036 
+pit-q10-2026-07-01 r1 ok           4.16s tok=5057+445 $0.0052 
+pit-q17-2026-07-24 r1 ok            4.7s tok=5058+506 $0.0058 
+pit-q15-2026-08-10 r1 other_date   5.09s tok=5052+698 $0.0077 ['other_date:rules_from_2026-02-25']
+pit-q05-2026-08-24 r1 wrong        6.56s tok=5062+996 $0.0107 
+pit-q19-2026-09-10 r1 ok           4.36s tok=5061+465 $0.0054 
+pit-q14-2026-09-23 r1 ok           4.27s tok=5063+508 $0.0058 
+pit-q20-2026-10-05 r1 ok           4.91s tok=5061+549 $0.0062 
+pit-q02-2026-01-12 r2 ok           3.97s tok=5056+419 $0.0049 
+pit-q04-2026-01-28 r2 ok           3.54s tok=5057+396 $0.0047 
+pit-q03-2026-02-10 r2 ok           4.34s tok=5057+497 $0.0057 
+pit-q07-2026-02-20 r2 ok           6.14s tok=5060+851 $0.0092 
+pit-q01-2026-03-02 r2 ok           4.48s tok=5056+615 $0.0069 
+pit-q12-2026-03-02 r2 ok           4.98s tok=5060+607 $0.0068 
+pit-q18-2026-03-20 r2 ok           4.08s tok=5061+391 $0.0046 
+pit-q06-2026-04-10 r2 ok            2.6s tok=5051+221 $0.0029 
+pit-q08-2026-04-10 r2 ok           4.91s tok=5064+563 $0.0064 
+pit-q09-2026-05-12 r2 ok           7.26s tok=5063+1104 $0.0118 
+pit-q16-2026-05-12 r2 ok            4.7s tok=5055+475 $0.0055 
+pit-q13-2026-06-15 r2 ok           5.35s tok=5060+706 $0.0078 
+pit-q11-2026-06-15 r2 ok           3.73s tok=5058+341 $0.0042 
+pit-q10-2026-07-01 r2 ok           4.64s tok=5057+543 $0.0062 
+pit-q17-2026-07-24 r2 ok           4.36s tok=5058+532 $0.0061 
+pit-q15-2026-08-10 r2 other_date   5.64s tok=5052+710 $0.0078 ['other_date:rules_from_2026-02-25']
+pit-q05-2026-08-24 r2 wrong        6.88s tok=5062+985 $0.0106 
+pit-q19-2026-09-10 r2 ok            4.2s tok=5061+507 $0.0058 
+pit-q14-2026-09-23 r2 ok           4.98s tok=5063+581 $0.0066 
+pit-q20-2026-10-05 r2 ok           4.29s tok=5061+512 $0.0059 
+{
+  "run": "amc-pit-amc_history-20261219T015423",
+  "accuracy": 0.9,
+  "current_rate": 0.0,
+  "other_date_rate": 0.05,
+  "avg_prompt_tokens": 5058.6,
+  "usd": 0.27074,
+  "pit_total_usd": 10.595120000000001,
+  "stopped": false
+}
+🏃 View run amc-pit-amc_history-20261219T015423 at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483/runs/5823507217d748e3afb478d9deeecf83
+🧪 View experiment at: https://adb-7405606630901588.8.azuredatabricks.net/ml/experiments/1762729423971483
