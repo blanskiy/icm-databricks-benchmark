@@ -56,9 +56,9 @@ organized and maintained. We expect small runtime gaps there and larger change-c
 - Load: 1, 5 and 10 concurrent users for 5 minutes per arm. Count errors and throughput.
 - Change cost: 5 planned rule changes, applied to each arm. Count files touched and test regressions.
 
-## Budget
+## Cost
 
-Hard cap: $100 for the whole study. Budget alert at $50 and $80. Small pilot before full runs.
+Billing alerts on. Small pilot before full runs. Each results file reports its model cost.
 
 ## Changes before the first full run
 
@@ -103,7 +103,7 @@ Models:
 Test run: 40 test questions x 2 repeats per arm configuration. Judges (fair-test rules 6
 and 7) are not used: every question has gold SQL, so grading is execution accuracy.
 
-## Addendum A: context scale (added after lock, approved by Bruce 14 Dec)
+## Addendum A: context scale (added after lock, 14 Dec)
 
 Question: does ICM's routing pay off when the reference is large? The locked reference is
 about 1k tokens, so the locked test cannot show it. Everything lives in `addendum/scale/`;
@@ -118,7 +118,7 @@ the locked arms, files and results are unchanged.
   rag_scale (the locked hybrid retrieval over chunks of all files),
   icm_scale (01_plan reads AGENTS.md + index.md and names at most 3 files; 02_build loads
   those + rules.md + schema.md; 03_review loads rules.md + those). Contracts: `addendum/scale/icm/`.
-- Runs: dev 15 x 1 (crash fixes only), then test 40 x 1. Claude cap $20.
+- Runs: dev 15 x 1 (crash fixes only), then test 40 x 1.
 
 ## Addendum B: governance (added after lock)
 
@@ -137,7 +137,7 @@ Everything lives in `addendum/governance/`. No Claude.
   shared-metric questions. The original rule is restored afterwards; the 6 spaces stay
   (ids in `addendum/governance/spaces.json`).
 
-## Addendum C: metric views (added after lock, approved by Bruce 14 Dec)
+## Addendum C: metric views (added after lock, 14 Dec)
 
 Question: does a Genie Agent built on Unity Catalog metric views, generated from the same ICM
 files, match or beat G2? The locked arms are unchanged.
@@ -156,7 +156,7 @@ files, match or beat G2? The locked arms are unchanged.
 - Runs: dev 15 x 1 (crash check, no tuning), then test 40 x 2 with `eval/run_genie.py --arm g3`
   and the same grader.
 
-## Addendum D: AMC, Agent Memory Checkpoints (added after lock, approved by Bruce 18 Dec)
+## Addendum D: AMC, Agent Memory Checkpoints (added after lock, 18 Dec)
 
 Question: as an agent's notes folder grows, does AMC keep answers right with a flat reading
 load, against all notes, the last 20 notes, or an LLM-rewritten summary? The locked arms are
@@ -169,8 +169,8 @@ unchanged.
   v1.0.0), AMC v1.1 (ledger by topic, delta only; amc.py from PR #3), plain summary. Gate
   automatic and recorded in `approved_by`.
 - Arms: none, window, full, summary, amc, amc_ledger, amc_topics (`run_amc.py`). One SQL call,
-  one retry on error, prompt caching on. Budget cap $25. Results: `results/addendum_amc.md`.
-- Point-in-time test (approved by Bruce 19 Dec, cap $15): 20 past-date questions per scenario,
+  one retry on error, prompt caching on. Results: `results/addendum_amc.md`.
+- Point-in-time test (19 Dec): 20 past-date questions per scenario,
   asked after the last note, 2 repeats (`pit_questions.py`). Arms: full, summary,
   summary_history (new summary told to keep a dated rule history), amc_ledger, amc_history
   (script view of the v1.1 ledger with every fact and its valid dates) (`pit_memory.py`,
