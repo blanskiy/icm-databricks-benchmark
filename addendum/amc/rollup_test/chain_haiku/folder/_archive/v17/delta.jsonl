@@ -1,0 +1,10 @@
+{"op": "add", "topic": "lines", "key": "proposal.bulk_line_threshold", "value": "PROPOSAL, not decided: lower bulk line threshold from l_quantity >= 45 to >= 30. Keep 45 (bulk_line) until a note decides it.", "source": ["0165-ops-bulk-proposal.md"]}
+{"op": "skip", "source": ["0161-access.md"], "reason": "Routine access log and job runs. Gold schema write denial, dashboard secret rotation and samples.tpch access are already recorded."}
+{"op": "skip", "source": ["0162-question.md"], "reason": "Q&A restating existing rules (gross margin, region, top-N, date basis). AOV definition lives in metrics.md, which is not in this ledger. Job runs routine."}
+{"op": "skip", "source": ["0163-one-off.md"], "reason": "One-off balance list (9,000) does not change the priority rule. Calendar-year slip, SHIP, Egypt, 3-decimal audit and region questions change nothing."}
+{"op": "skip", "source": ["0164-one-off.md"], "reason": "One-off balance list (6,500) does not change the priority rule. Euro request, Egypt, SHIP, 3-decimal audit and row-count check change nothing."}
+{"op": "skip", "source": ["0166-run-log.md"], "reason": "Routine run log: DQ pass, extract retry, warehouse auto-stop, job stats. AOV question answered from metrics.md."}
+{"op": "skip", "source": ["0167-planning.md"], "reason": "Planning only. The 2 AM nightly job move is still under discussion and already tracked as proposal.nightly_job_time. Other items are not business rules."}
+{"op": "skip", "source": ["0168-one-off.md"], "reason": "One-off balance list (4,000) does not change the priority rule. SHIP, Egypt, calendar-year slip, euro request and write-access denial change nothing."}
+{"op": "skip", "source": ["0169-one-off.md"], "reason": "Repeats existing decisions: no currency conversion, SHIP not express, Egypt per nation table, calendar-year slip has no rule change, gold schema read-only."}
+{"op": "skip", "source": ["0170-one-off.md"], "reason": "Repeats existing decisions: 3-decimal audit is one-off, SHIP not express, Egypt per nation table, calendar-year slip has no rule change."}

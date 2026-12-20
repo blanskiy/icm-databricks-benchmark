@@ -1,0 +1,1 @@
+{"hash":"c672d7964bd431e2","id":"F0015","key":"bulk_line","source":["0025-ops-bulk-lines.md"],"status":"active","topic":"lines","value":"Bulk line = line with l_quantity >= 45 (SQL: l_quantity >= 45).","version":3}

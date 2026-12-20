@@ -1,0 +1,10 @@
+{"op":"skip","source":["0591-access.md"],"reason":"Mia's read access and the denied write access to the gold schema are already in the ledger (samples_tpch_access, gold_schema_access). The rest is routine job runs."}
+{"op":"skip","source":["0592-standup.md"],"reason":"Routine standup. The euro question is already covered by the currency rule."}
+{"op":"skip","source":["0593-question.md"],"reason":"Q&A only. Customer region and top-N ordering are already in the ledger. No new rule."}
+{"op":"skip","source":["0594-access.md"],"reason":"Omar's denied write access and Priya's read access are already in the ledger. Routine job runs."}
+{"op":"skip","source":["0595-one-off.md"],"reason":"No decisions. The SHIP express request is undecided, and the audit report with 3 decimals is a one-time exception. The currency rule is unchanged."}
+{"op":"skip","source":["0596-planning.md"],"reason":"The 2 AM nightly job idea is still a proposal and is already recorded as proposal.nightly_job_time. Nothing else lasting."}
+{"op":"skip","source":["0597-standup.md"],"reason":"Routine standup chatter and a dashboard question. No rule change."}
+{"op":"skip","source":["0598-one-off.md"],"reason":"The marketing list is a one-off and does not change the priority account rule. The Egypt question follows the nation table. The currency rule is already recorded."}
+{"op":"skip","source":["0599-run-log.md"],"reason":"Run log only. The SHIP express request has no decision, so the current rule stays."}
+{"op":"skip","source":["0600-standup.md"],"reason":"Routine standup. The euro question is already covered by the currency rule."}

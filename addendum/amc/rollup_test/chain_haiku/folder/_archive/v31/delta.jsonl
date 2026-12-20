@@ -1,0 +1,9 @@
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar, Ken, Mia, Tom, Raj). Raj granted 2026-07-01. Lee granted 2027-01-19. Priya granted 2027-01-27. Sofia granted 2027-02-01 (asked again and granted 2027-03-04). Ken granted 2027-03-01.", "source": ["0301-run-log.md", "0304-access.md"], "reason": "Ken granted read access 2027-03-01; Sofia's 2027-03-04 request was granted through the same group."}
+{"op": "add", "topic": "priority_accounts", "key": "balance_6500_list", "value": "One-off marketing list of customers with balance over 6,500 (2026-03-12 ad hoc request). This does NOT define priority accounts. Priority account rule is priority_accounts.definition.", "source": ["0310-one-off.md"]}
+{"op": "skip", "source": ["0302-planning.md"], "reason": "Planning only. Nightly 2 AM move is still a proposal (proposal.nightly_job_time); no decision. Routine job runs."}
+{"op": "skip", "source": ["0303-question.md"], "reason": "Q&A restating existing rules (date basis, gross margin basis, customer region, top-N ties). Nothing new."}
+{"op": "skip", "source": ["0305-planning.md"], "reason": "3-decimal audit report is already recorded (one_off_3_decimals); normal rounding unchanged. Other items routine."}
+{"op": "skip", "source": ["0306-run-log.md"], "reason": "Routine run log: job timings, DBU, auto-stop, coverage note. Nothing lasting."}
+{"op": "skip", "source": ["0307-question.md"], "reason": "Q&A restating existing region and top-N rules. Routine job runs."}
+{"op": "skip", "source": ["0308-planning.md"], "reason": "Planning and backlog notes. Nightly 2 AM still a proposal; no decision. Query-tagging reminder is not a business rule."}
+{"op": "skip", "source": ["0309-planning.md"], "reason": "Planning and backlog notes, plus a restated region rule already recorded. Nothing new."}

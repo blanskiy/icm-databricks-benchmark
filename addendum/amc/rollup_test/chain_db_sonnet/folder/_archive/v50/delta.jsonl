@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0491-planning.md"], "reason": "Routine planning. The nightly job move is already tracked as a proposal, and the one-off customer list does not change the priority account rule."}
+{"op": "skip", "source": ["0492-one-off.md"], "reason": "One-off requests only. Currency, rounding, Egypt and SHIP express are all unchanged, and the euro, 4,000 balance and 3-decimal requests change no rule."}
+{"op": "skip", "source": ["0493-standup.md"], "reason": "Routine standup and job runs. The slide fix changes no rule."}
+{"op": "skip", "source": ["0494-standup.md"], "reason": "Routine standup and job runs. Egypt follows the nation table, which is unchanged."}
+{"op": "skip", "source": ["0495-access.md"], "reason": "Access items already covered in the ledger: analysts are read-only on gold, and Lee and Raj already have samples.tpch read access."}
+{"op": "skip", "source": ["0496-run-log.md"], "reason": "Run log. Priya already has samples.tpch read access in the ledger."}
+{"op": "skip", "source": ["0497-run-log.md"], "reason": "Routine run log and data quality results. Nothing lasting."}
+{"op": "skip", "source": ["0498-standup.md"], "reason": "Routine standup and job runs. Egypt follows the nation table, which is unchanged."}
+{"op": "skip", "source": ["0499-run-log.md"], "reason": "Routine run log and a data dictionary idea. Nothing decided."}
+{"op": "add", "topic": "rounding_output", "key": "money_rounding", "value": "Round money amounts to whole dollars (0 decimals), e.g. ROUND(x, 0). Decided 2027-12-03. Rates are not affected.", "source": ["0500-finance-whole-dollars.md"]}

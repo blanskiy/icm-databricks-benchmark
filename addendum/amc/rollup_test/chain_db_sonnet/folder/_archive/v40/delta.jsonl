@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0391-run-log.md"], "reason": "Routine run log; Egypt question answered by following the nation table, no rule change"}
+{"op": "skip", "source": ["0392-run-log.md"], "reason": "Routine run log; one-off marketing list does not change the priority account rule"}
+{"op": "skip", "source": ["0393-standup.md"], "reason": "Routine standup, nothing lasting"}
+{"op": "skip", "source": ["0394-run-log.md"], "reason": "Routine run log; one-off marketing list does not change the priority account rule"}
+{"op": "skip", "source": ["0395-one-off.md"], "reason": "Ad hoc requests only; no decisions, existing rules (dollars only, current express rule, rounding) unchanged"}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_omar", "value": "Omar was granted read access to samples.tpch through the analysts group (2027-07-12). Mia's write access to the gold schema was denied (read-only for analysts).", "source": ["0396-access.md"]}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_lee_2027-07-13", "value": "Lee was granted read access to samples.tpch through the analysts group (re-confirmed 2027-07-13).", "source": ["0397-standup.md"]}
+{"op": "skip", "source": ["0398-standup.md"], "reason": "Ken's gold schema write denial is already covered by the read-only analysts rule; nothing new"}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access_sofia", "value": "Sofia was granted read access to samples.tpch through the analysts group (re-confirmed 2027-07-15). Write access to the gold schema was denied for Dana and for Sofia (read-only for analysts).", "source": ["0399-standup.md"], "reason": "Sofia's read access re-confirmed on 2027-07-15"}
+{"op": "update", "topic": "fiscal_year", "key": "fy_start", "value": "Fiscal year starts on 1 July (board-approved 2027-07-16; replaces the 1 April rule). FY1995 runs 1994-07-01 to 1995-06-30.", "source": ["0400-board-fiscal-july.md"], "reason": "Board approved a 1 July fiscal year start, replacing the 1 April rule"}

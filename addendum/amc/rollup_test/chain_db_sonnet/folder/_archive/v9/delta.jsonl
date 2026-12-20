@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0081-planning.md"], "reason": "Planning ideas and job runs only. The top-N ordering rule is already in the ledger."}
+{"op": "skip", "source": ["0082-one-off.md"], "reason": "One-off requests and no rule decisions. Currency, rounding, express and priority rules are unchanged."}
+{"op": "skip", "source": ["0083-run-log.md"], "reason": "Routine run log. The region rule is already in the ledger."}
+{"op": "skip", "source": ["0084-standup.md"], "reason": "Routine standup. The calendar-year slide fix is not a rule change."}
+{"op": "skip", "source": ["0085-standup.md"], "reason": "Routine standup with nothing lasting."}
+{"op": "skip", "source": ["0086-one-off.md"], "reason": "One-off requests and no rule decisions. The Egypt question follows the nation table as is."}
+{"op": "skip", "source": ["0087-run-log.md"], "reason": "Routine run log with nothing lasting."}
+{"op": "skip", "source": ["0088-one-off.md"], "reason": "One-off requests and no rule decisions. The region rule is already in the ledger."}
+{"op": "skip", "source": ["0089-standup.md"], "reason": "Routine standup. Gross margin pointer to metrics.md is not a new rule."}
+{"op": "add", "topic": "priority_accounts", "key": "priority_account_def", "value": "Priority account: c_acctbal > 7000 (raised from 5000) AND c_mktsegment IN ('BUILDING','MACHINERY'). Decided by account management (Lee).", "source": ["0090-accounts-priority-7000.md"]}

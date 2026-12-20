@@ -1,0 +1,11 @@
+{"op":"skip","source":["0531-access.md"],"reason":"Routine access requests; Mia's read access is already recorded, and Raj's write request was denied under the existing read-only rule."}
+{"op":"skip","source":["0532-standup.md"],"reason":"Standup chatter. SHIP as express was not decided, so the current rule stays."}
+{"op":"skip","source":["0533-run-log.md"],"reason":"Run log with nothing lasting."}
+{"op":"skip","source":["0534-one-off.md"],"reason":"One-off list and answers that restate existing rules. No rule changes."}
+{"op":"skip","source":["0535-access.md"],"reason":"Routine access requests that follow existing rules; the slide fix is not a rule change."}
+{"op":"skip","source":["0536-one-off.md"],"reason":"One-off 3-decimal report and other items that change no rules."}
+{"op":"skip","source":["0537-planning.md"],"reason":"Nightly job move is only discussed. The existing proposal key already covers it, and nothing was decided."}
+{"op":"skip","source":["0538-standup.md"],"reason":"Standup chatter. The top-N answer restates an existing rule."}
+{"op":"skip","source":["0539-standup.md"],"reason":"Standup chatter. The region answer restates an existing rule."}
+{"op":"add","topic":"rounding_output","key":"rate_rounding","value":"Round rates (on-time rate, return rate, shares) to 3 decimals, e.g. ROUND(x, 3), not 4. Decided by finance 2028-01-28.","source":["0540-finance-rate-decimals.md"]}
+{"op":"update","topic":"rounding_output","key":"money_rounding","value":"Round money amounts to whole dollars (0 decimals), e.g. ROUND(x, 0). Decided 2027-12-03. Rates follow rate_rounding (3 decimals).","source":["0540-finance-rate-decimals.md"],"reason":"Clarify that rates now have their own 3-decimal rule."}

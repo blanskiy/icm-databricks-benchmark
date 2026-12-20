@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0131-one-off.md"], "reason": "Ad hoc requests with no decisions: SHIP express is undecided, the 3-decimal report is one-off, and currency rule is unchanged. The 2 AM job move is only a proposal under discussion. The rest is job run logs."}
+{"op": "skip", "source": ["0132-planning.md"], "reason": "Planning ideas with no dates or decisions, plus routine ops and job runs."}
+{"op": "skip", "source": ["0133-run-log.md"], "reason": "Routine run log. The SHIP express question has no decision and the current rule stays."}
+{"op": "skip", "source": ["0134-question.md"], "reason": "User Q&A that restates existing rules, plus job runs. No new rules."}
+{"op": "skip", "source": ["0135-standup.md"], "reason": "Routine standup with nothing lasting."}
+{"op": "skip", "source": ["0136-question.md"], "reason": "Q&A restating existing rules. The 3-decimal report is a one-off, so the rounding rule is unchanged."}
+{"op": "skip", "source": ["0137-one-off.md"], "reason": "One-off requests with no rule changes: currency, rounding and SHIP express are all unchanged."}
+{"op": "skip", "source": ["0138-one-off.md"], "reason": "One-off list and questions with no rule changes: the 4,000 balance list does not change the priority rule, Egypt follows the nation table, and the data dictionary is only an idea."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia, Tom and Raj have read access to samples.tpch through the analysts group. Ken's request was granted on 2026-03-30 (re-confirmed 2026-06-12). Tom's request was granted on 2026-05-15, Mia's on 2026-05-19 (re-confirmed), Sofia's on 2026-05-20 (re-confirmed 2026-07-02) and Ana's on 2026-05-26 (re-confirmed). Omar's request was granted on 2026-06-17. Raj's request was granted on 2026-07-01. Lee's request was granted on 2026-07-16.", "source": ["0139-access.md"], "reason": "Lee's read access to samples.tpch was granted on 2026-07-16."}
+{"op": "skip", "source": ["0140-sales-large-order-claim.md"], "reason": "Tom's claim that large orders are over 500,000 is wrong. The rule is unchanged at o_totalprice > 300000."}

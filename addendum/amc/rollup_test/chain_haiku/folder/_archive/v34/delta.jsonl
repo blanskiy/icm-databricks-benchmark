@@ -1,0 +1,8 @@
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar, Ken, Mia, Tom, Raj). Grants: Raj 2026-07-01; Lee 2027-01-19; Priya 2027-01-27; Sofia 2027-02-01 (re-granted 2027-03-04); Ken 2027-03-01 and 2027-04-01; Tom 2027-03-29; Dana 2027-04-12; Lee 2027-04-16; Ken 2027-04-23.", "source": ["0331-access.md", "0335-access.md", "0340-access.md"], "reason": "New samples.tpch grants recorded in access notes: Dana 2027-04-12, Lee 2027-04-16, Ken 2027-04-23."}
+{"op": "skip", "source": ["0332-question.md"], "reason": "Routine Q&A and job log; gross margin, region and date-basis answers already recorded. AOV definition is in metrics.md, which is not in this ledger."}
+{"op": "skip", "source": ["0333-run-log.md"], "reason": "Routine run log: job timings, row counts, timeout of a test query."}
+{"op": "skip", "source": ["0334-run-log.md"], "reason": "Routine run log: job timings, row counts, a network-blip retry, test query timeout."}
+{"op": "skip", "source": ["0336-run-log.md"], "reason": "Routine run log: data quality check passed, DBU cost, warehouse auto-stop. Region answer already recorded."}
+{"op": "skip", "source": ["0337-planning.md"], "reason": "Nightly job move to 2 AM is still under discussion; proposal.nightly_job_time stays as is. SHIP-as-express remains undecided; question.ship_as_express unchanged. Other items are planning chatter."}
+{"op": "skip", "source": ["0338-standup.md"], "reason": "Standup chatter, scheduling and job log. Gross margin answer already recorded."}
+{"op": "skip", "source": ["0339-question.md"], "reason": "Q&A and job log. Gross margin, date-basis and top-10 ranking rules already recorded."}

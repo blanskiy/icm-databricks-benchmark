@@ -1,0 +1,9 @@
+{"op": "skip", "source": ["0031-question.md"], "reason": "Restates existing rules (customer region, net-of-returns margin, top-N ties, ship vs order date). Job table is routine. AOV definition is not in the note."}
+{"op": "skip", "source": ["0032-standup.md"], "reason": "Standup logistics, laptop policy, and a repeat of the ship vs order date explanation. Job table is routine."}
+{"op": "add", "topic": "lines", "key": "discounted_line", "value": "Discounted line = line with l_discount >= 0.08 (SQL: l_discount >= 0.08). Final definition per pricing.", "source": ["0035-pricing-discounted-lines.md"]}
+{"op": "skip", "source": ["0034-run-log.md"], "reason": "Data quality pass, warehouse auto-stop, a network-blip retry, and routine job runs. Dashboard secret rotation is already recorded."}
+{"op": "skip", "source": ["0036-one-off.md"], "reason": "Egypt mapping, no-SHIP-as-express decision, currency rule, and customer-region answer are already in the ledger. The balance-over-9000 list is a one-off that does not change the priority rule."}
+{"op": "skip", "source": ["0037-question.md"], "reason": "Repeats existing rules (gross margin, customer region, top-10 nations, AOV). Job table is routine."}
+{"op": "skip", "source": ["0038-question.md"], "reason": "Repeats existing rules (ship vs order date, customer region, AOV, gross margin, top-10). Job table is routine."}
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar, Ken, Mia).", "source": ["0033-access.md", "0039-access.md"], "reason": "Ken (2026-02-18) and Mia (2026-02-26) were granted read access through the analysts group."}
+{"op": "skip", "source": ["0040-question.md"], "reason": "Repeats existing rules (gross margin, top-10, customer region, AOV, ship vs order date). Retry note and job table are routine."}

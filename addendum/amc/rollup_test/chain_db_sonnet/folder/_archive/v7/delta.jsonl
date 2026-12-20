@@ -1,0 +1,10 @@
+{"op":"skip","source":["0061-access.md"],"reason":"Routine access log; Ken's samples.tpch access is already covered by the ledger and the gold write denial is already recorded."}
+{"op":"skip","source":["0062-planning.md"],"reason":"Ideas and job runs only; no decided rule."}
+{"op":"skip","source":["0063-standup.md"],"reason":"Routine standup, nothing lasting."}
+{"op":"skip","source":["0064-standup.md"],"reason":"Routine standup; the gold write denial is already in the ledger."}
+{"op":"skip","source":["0065-one-off.md"],"reason":"No rule changes: SHIP express is undecided, the nation table is kept, the one-off balance list does not change the priority rule, and the no-currency-conversion rule is already recorded."}
+{"op":"skip","source":["0066-run-log.md"],"reason":"Routine run log."}
+{"op":"skip","source":["0067-run-log.md"],"reason":"Routine run log."}
+{"op":"skip","source":["0068-planning.md"],"reason":"Ideas and job runs only; no decided rule."}
+{"op":"skip","source":["0069-planning.md"],"reason":"Ideas and job runs only; no decided rule."}
+{"op":"update","topic":"express_shipping","key":"express_modes","value":"Express ship modes: AIR and REG AIR only. FOB is NOT express (the FOB change was reverted). l_shipmode IN ('AIR','REG AIR').","source":["0070-sales-express-fob-revert.md"],"reason":"Note 0070 reverts the FOB express change, so FOB is no longer express."}

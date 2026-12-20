@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0011-standup.md"], "reason": "Standup and job-run logs. Gold-schema write denial is already in team_ops access.gold_schema."}
+{"op": "skip", "source": ["0012-one-off.md"], "reason": "Repeats existing facts: Egypt mapping, calendar-year slide fix (no rule change), balance-6000 list (not a rule), 3-decimal audit report, SHIP question still open."}
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana).", "source": ["0013-one-off.md"], "reason": "Dana was granted read access to samples.tpch through the analysts group on 2026-01-21."}
+{"op": "skip", "source": ["0014-run-log.md"], "reason": "Run log. SHIP-as-express question still undecided; current rule already recorded."}
+{"op": "skip", "source": ["0015-run-log.md"], "reason": "Run log. Dashboard service principal rotation already recorded in team_ops."}
+{"op": "skip", "source": ["0016-run-log.md"], "reason": "Run log and an AOV definition pointer to metrics.md. The definition is not in this note, so nothing to record."}
+{"op": "skip", "source": ["0017-one-off.md"], "reason": "Repeats existing facts: Egypt mapping, balance-6500 list (not a rule), 3-decimal audit report, calendar-year slide fix, SHIP still open."}
+{"op": "skip", "source": ["0018-question.md"], "reason": "Q&A repeating existing rules: customer region basis, top-N tie-break, ship vs order date. AOV definition is in metrics.md, not in this note."}
+{"op": "skip", "source": ["0019-one-off.md"], "reason": "Repeats existing facts: 3-decimal audit report, Egypt mapping, SHIP still open. Demo date is not a business rule."}
+{"op": "add", "topic": "orders", "key": "large_order", "value": "Large order = order with o_totalprice over 300000 (SQL: o_totalprice > 300000). Use for every large-orders question.", "source": ["0020-sales-large-orders.md"]}

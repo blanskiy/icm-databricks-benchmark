@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0481-question.md"], "reason": "Routine Q&A and job runs; answers match existing rules."}
+{"op": "skip", "source": ["0482-standup.md"], "reason": "Routine standup, nothing lasting."}
+{"op": "skip", "source": ["0483-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0484-question.md"], "reason": "Routine Q&A and job runs."}
+{"op": "skip", "source": ["0485-question.md"], "reason": "Routine Q&A and job runs."}
+{"op": "skip", "source": ["0486-one-off.md"], "reason": "One-off requests and undecided questions. No rule changes: dollars only, priority account rule unchanged, SHIP not express, rounding unchanged, nation table unchanged."}
+{"op": "skip", "source": ["0487-standup.md"], "reason": "Routine standup, nothing lasting."}
+{"op": "skip", "source": ["0488-standup.md"], "reason": "Routine standup. Tom's write access denial is already covered by the existing rule that write access requests are always denied."}
+{"op": "skip", "source": ["0489-question.md"], "reason": "Routine Q&A and job runs."}
+{"op": "update", "topic": "products", "key": "premium_brands", "value": "Premium brands: p_brand IN ('Brand#11','Brand#22','Brand#33'). Brand#33 added in note 0490.", "source": ["0490-product-premium-33.md"], "reason": "Decision: Brand#33 is now a premium brand."}

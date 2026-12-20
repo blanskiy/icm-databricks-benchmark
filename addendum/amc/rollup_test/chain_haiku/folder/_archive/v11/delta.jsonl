@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0101-question.md"], "reason": "Q&A restates existing rules (AOV, gross margin, region, date basis, top-N, 3-decimal one-off). No new rule. Job table is routine."}
+{"op": "skip", "source": ["0102-access.md"], "reason": "Access grants and denials already recorded (access.samples_tpch, access.gold_schema, dashboard_sp_rotation). Routine job runs."}
+{"op": "skip", "source": ["0103-planning.md"], "reason": "Planning only. The 2 AM job move is a proposal under discussion, not a decision. Other items are routine."}
+{"op": "skip", "source": ["0104-run-log.md"], "reason": "Routine run log: row counts, job timings, a test-query timeout. No business rule."}
+{"op": "skip", "source": ["0105-run-log.md"], "reason": "Routine run log: nightly job, retry from a network blip, audit review. No business rule."}
+{"op": "skip", "source": ["0106-planning.md"], "reason": "Planning only. Alerting review, the 2 AM proposal (undecided) and a data dictionary idea. No rule."}
+{"op": "skip", "source": ["0107-one-off.md"], "reason": "One-off balance-over-9000 list explicitly does not change priority accounts (covered by balance_6000_list). Egypt, currency and 3-decimal points already recorded. Calendar-vs-fiscal slide fix is not a rule change."}
+{"op": "skip", "source": ["0108-standup.md"], "reason": "Standup and staffing notes. Gold-schema write denial already recorded in access.gold_schema."}
+{"op": "skip", "source": ["0109-one-off.md"], "reason": "Repeats existing decisions: SHIP stays non-express (question.ship_as_express), no currency conversion, Egypt unchanged, one-off list does not define priority accounts."}
+{"op": "add", "topic": "products", "key": "premium_brand", "value": "Premium brand = part with p_brand IN ('Brand#11','Brand#22') (SQL: p_brand IN ('Brand#11','Brand#22')). Decided 2026-06-05.", "source": ["0110-product-premium-brands.md"]}

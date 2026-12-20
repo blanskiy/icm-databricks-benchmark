@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0461-run-log.md"], "reason": "Routine run log: retries, job stats and audit review. No rule or lasting fact."}
+{"op": "skip", "source": ["0462-access.md"], "reason": "Sofia's write denial and Priya's read grant are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0463-run-log.md"], "reason": "Routine run log. The Egypt question was answered with 'follow the nation table', so no rule changes."}
+{"op": "skip", "source": ["0464-one-off.md"], "reason": "One-off marketing list, which does not change the priority account rule. The no-currency-conversion rule is already recorded."}
+{"op": "skip", "source": ["0465-one-off.md"], "reason": "SHIP as express was not decided and the current rule stays. One-off list, slide fix and AOV question change no rule."}
+{"op": "skip", "source": ["0466-question.md"], "reason": "Q&A only. Top N ordering is already recorded and gross margin follows net revenue."}
+{"op": "skip", "source": ["0467-planning.md"], "reason": "The 2 AM nightly job move is still only a proposal and the ledger already tracks it. Other items are routine planning."}
+{"op": "skip", "source": ["0468-access.md"], "reason": "Ana's read grant and Priya's write denial are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0469-access.md"], "reason": "Ken's read grant and Sofia's write denial are already in the ledger. The rest is routine."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 48 (raised from 40).", "source": ["0470-ops-bulk-48.md"], "reason": "Note decided the bulk line threshold is now 48 or more, replacing 40."}

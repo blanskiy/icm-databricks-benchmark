@@ -1,0 +1,1 @@
+{"hash":"ce2822d30d655015","id":"F0014","key":"large_order","source":["0020-sales-large-orders.md"],"status":"active","topic":"orders","value":"Large order = order with o_totalprice over 300000 (SQL: o_totalprice > 300000). Use for every large-orders question.","version":2}

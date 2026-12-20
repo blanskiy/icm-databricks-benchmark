@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0351-question.md"], "reason": "Routine Q&A and job runs; answers restate existing rules (customer region, top N ordering), no change."}
+{"op": "skip", "source": ["0352-run-log.md"], "reason": "Routine run log; marketing's one-off balance list does not change the priority account rule."}
+{"op": "skip", "source": ["0353-planning.md"], "reason": "Planning chatter with no decided rule or lasting fact."}
+{"op": "skip", "source": ["0354-run-log.md"], "reason": "Routine run log, nothing lasting."}
+{"op": "skip", "source": ["0355-one-off.md"], "reason": "One-off requests: no currency conversion (already recorded), SHIP express not decided, one-time 3-decimal report does not change rounding."}
+{"op": "skip", "source": ["0356-one-off.md"], "reason": "One-off requests and questions; SHIP express not decided, one-off balance list does not change the priority rule, no rule changes."}
+{"op": "skip", "source": ["0357-standup.md"], "reason": "Routine standup; slide fix is not a rule change."}
+{"op": "skip", "source": ["0358-question.md"], "reason": "Routine Q&A restating existing rules (customer region, top N ordering, no currency conversion)."}
+{"op": "skip", "source": ["0359-standup.md"], "reason": "Routine standup, nothing lasting."}
+{"op": "update", "topic": "products", "key": "small_part", "value": "Small part: p_size <= 5 (lowered from 10).", "source": ["0360-product-small-5.md"], "reason": "Decision lowers the small part threshold from 10 to 5."}

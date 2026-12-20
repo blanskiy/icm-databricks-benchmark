@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0281-access.md"], "reason": "Sofia's read access and the denial of Dana's gold write access are already in the ledger. The rest is routine job runs and a pointer to metrics.md."}
+{"op": "skip", "source": ["0282-standup.md"], "reason": "Routine standup. The marketing list of balances over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0283-planning.md"], "reason": "The 2 AM nightly job move is still only 'to be discussed' and is already tracked as proposal.nightly_job_time. The region answer matches region_basis. The rest is ideas and routine items."}
+{"op": "skip", "source": ["0284-run-log.md"], "reason": "Routine run log with passed checks, a retry and a test query timeout. Nothing lasting."}
+{"op": "skip", "source": ["0285-planning.md"], "reason": "Undecided ideas and routine backlog notes. The 2 AM proposal is already recorded and nothing new was decided."}
+{"op": "skip", "source": ["0286-planning.md"], "reason": "Routine planning. The region answer matches the existing region_basis rule."}
+{"op": "skip", "source": ["0287-run-log.md"], "reason": "Routine run log. The marketing list of balances over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0288-run-log.md"], "reason": "Routine run log with costs and job stats. No rule or decision."}
+{"op": "skip", "source": ["0289-standup.md"], "reason": "Routine standup with scheduling and reminders. Nothing lasting."}
+{"op": "skip", "source": ["0290-question.md"], "reason": "Q&A that repeats existing rules (customer region, top N ordering by metric then key) and points to metrics.md. No new facts."}

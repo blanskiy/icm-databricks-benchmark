@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0071-planning.md"], "reason": "Ken's samples.tpch access is already in the ledger. The rest is planning chatter and job runs."}
+{"op": "skip", "source": ["0072-planning.md"], "reason": "Planning chatter and job runs only, nothing lasting."}
+{"op": "skip", "source": ["0073-one-off.md"], "reason": "One-off requests and open questions. Currency, priority account and express rules are unchanged."}
+{"op": "skip", "source": ["0074-access.md"], "reason": "Gold write denial and Ana's samples.tpch access are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0075-question.md"], "reason": "Q&A that restates existing rules. No new decision."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia, Tom and Priya have read access to samples.tpch through the analysts group.", "source": ["0076-one-off.md"], "reason": "Priya was granted read access to samples.tpch through the analysts group."}
+{"op": "skip", "source": ["0077-one-off.md"], "reason": "One-off requests only. Express, rounding, currency and priority account rules are unchanged."}
+{"op": "skip", "source": ["0078-run-log.md"], "reason": "Routine run log, nothing lasting."}
+{"op": "skip", "source": ["0079-access.md"], "reason": "Gold write denial is already in the ledger. The rest is routine."}
+{"op": "add", "topic": "orders", "key": "urgent_order", "value": "Urgent order: o_orderpriority = '1-URGENT'. No other priority counts.", "source": ["0080-service-urgent-orders.md"]}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0441-standup.md"], "reason": "Routine standup and job runs; no business rule or lasting fact."}
+{"op": "skip", "source": ["0442-access.md"], "reason": "Omar's read grant and Mia's write denial are already covered by the existing access facts (analysts have read access to samples.tpch; gold write is always denied). Nothing new."}
+{"op": "skip", "source": ["0443-standup.md"], "reason": "Routine standup and job runs; no lasting rule."}
+{"op": "skip", "source": ["0444-planning.md"], "reason": "Only ideas and undecided items (data dictionary, moving the nightly job to 2 AM, forecast view); no decision."}
+{"op": "skip", "source": ["0445-access.md"], "reason": "Raj's read grant and Priya's write denial are already covered by the existing access facts. Nothing new."}
+{"op": "skip", "source": ["0446-one-off.md"], "reason": "One-off requests and undecided questions (3-decimal audit report, SHIP as express, balance over 4,000 list, Egypt region). No rule changes."}
+{"op": "skip", "source": ["0447-access.md"], "reason": "Ana's read grant and Priya's write denial are already covered by the existing access facts. Nothing new."}
+{"op": "skip", "source": ["0448-planning.md"], "reason": "Ideas only; the slide fix about fiscal vs calendar year changes no rule."}
+{"op": "skip", "source": ["0449-question.md"], "reason": "User Q&A restating existing rules; no new decision."}
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and CHINA (JAPAN removed). Use the customer's nation (not the supplier's) for core market questions.", "source": ["0450-strategy-core-no-japan.md"], "reason": "Note 0450 decided that JAPAN leaves the core markets."}

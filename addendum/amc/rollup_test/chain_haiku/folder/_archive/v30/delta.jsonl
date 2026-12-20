@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0291-access.md"], "reason": "Routine access and job notes. Dashboard secret rotation, gold write denial, samples.tpch grant (Dana, already listed) and SHIP-as-express 'no decision' are already in the ledger."}
+{"op": "skip", "source": ["0292-run-log.md"], "reason": "Routine run log. The 2 AM job move is still an undecided proposal (proposal.nightly_job_time), so no change."}
+{"op": "skip", "source": ["0293-one-off.md"], "reason": "Ad hoc requests. The balance over 9,000 list is a one-off that does not change the priority rule; currency and dashboard-rotation facts are already recorded."}
+{"op": "skip", "source": ["0294-standup.md"], "reason": "Staffing and scheduling only. Nothing lasting for the data rules."}
+{"op": "skip", "source": ["0295-question.md"], "reason": "Q&A restating existing rules: date-basis explanation, top-N ordering with ties by key, customer-based region. All already in the ledger."}
+{"op": "skip", "source": ["0296-standup.md"], "reason": "Routine standup, demo date and laptop policy. Nothing lasting."}
+{"op": "skip", "source": ["0297-run-log.md"], "reason": "Routine run log. Currency rule (no conversion) already recorded."}
+{"op": "skip", "source": ["0298-access.md"], "reason": "Access requests: gold write denied (already recorded), Tom's samples.tpch read granted (Tom already in the analysts list). Forecast view has no dates."}
+{"op": "skip", "source": ["0299-question.md"], "reason": "Q&A restating existing rules: gross margin follows net revenue, date-basis explanation, customer-based region. AOV is defined in metrics.md, not in this ledger's scope."}
+{"op": "update", "topic": "priority_accounts", "key": "definition", "value": "Priority account = customer with c_acctbal > 8000 (SQL: c_acctbal > 8000) AND c_mktsegment IN ('BUILDING','MACHINERY','AUTOMOBILE'). Decided 2027-02-26; replaces the 2026-05-08 rule (balance > 7000, segments BUILDING and MACHINERY only).", "source": ["0300-accounts-priority-8000.md"], "reason": "Decision recorded in 0300: threshold raised to 8000 and AUTOMOBILE added to the segment list."}

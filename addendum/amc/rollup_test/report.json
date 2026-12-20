@@ -1,0 +1,156 @@
+{
+  "chains": {
+    "sonnet_endpoint_addendum_d": {
+      "model": "claude-sonnet-5-5 (Databricks serving endpoint)",
+      "calls": 60,
+      "input_tokens": 351598,
+      "output_tokens": 41987,
+      "cost_usd": 1.1231,
+      "seconds_total": 299.0,
+      "seconds_p50": 4.5,
+      "seconds_p95": 7.73
+    },
+    "chain_sonnet": {
+      "model": "claude-sonnet-5-5",
+      "rollups": 60,
+      "calls": 60,
+      "promoted": 60,
+      "not_promoted": 0,
+      "first_try_pass": 60,
+      "first_try_pass_ci95": [
+        0.94,
+        1.0
+      ],
+      "retries": 0,
+      "input_tokens": 368815,
+      "output_tokens": 77370,
+      "cost_usd": 1.5113,
+      "cost_usd_if_batch": 0.7557,
+      "seconds_total": 498.8,
+      "seconds_p50": 7.7,
+      "seconds_p95": 14.5
+    },
+    "chain_haiku": {
+      "model": "claude-haiku-5-5",
+      "rollups": 60,
+      "calls": 61,
+      "promoted": 60,
+      "not_promoted": 0,
+      "first_try_pass": 59,
+      "first_try_pass_ci95": [
+        0.911,
+        0.997
+      ],
+      "retries": 1,
+      "input_tokens": 409905,
+      "output_tokens": 138673,
+      "cost_usd": 0.1103,
+      "cost_usd_if_batch": 0.0552,
+      "seconds_total": 586.3,
+      "seconds_p50": 9.33,
+      "seconds_p95": 15.0
+    }
+  },
+  "batch": {
+    "sonnet": {
+      "model": "claude-sonnet-5-5",
+      "requests": 60,
+      "succeeded": 60,
+      "verify_pass_one_try": 60,
+      "verify_pass_ci95": [
+        0.94,
+        1.0
+      ],
+      "input_tokens": 368815,
+      "output_tokens": 78399,
+      "cost_usd_batch": 0.7608,
+      "cost_usd_same_tokens_normal": 1.5216,
+      "batch_wall_seconds": 92.6
+    },
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "requests": 60,
+      "succeeded": 60,
+      "verify_pass_one_try": 58,
+      "verify_pass_ci95": [
+        0.886,
+        0.991
+      ],
+      "input_tokens": 368815,
+      "output_tokens": 160646,
+      "cost_usd_batch": 0.0586,
+      "cost_usd_same_tokens_normal": 0.1172,
+      "batch_wall_seconds": 123.1
+    },
+    "haiku_vs_sonnet_fact_op_overlap": 0.42
+  },
+  "judge": {
+    "sonnet_endpoint_addendum_d": {
+      "right": 30,
+      "stale": 2,
+      "missing": 0,
+      "cells": 32,
+      "decoys_adopted": 0,
+      "decoys": 16,
+      "judge_tokens": [
+        15293,
+        2146
+      ],
+      "right_rate": 0.938,
+      "right_ci95": [
+        0.799,
+        0.983
+      ]
+    },
+    "chain_sonnet": {
+      "right": 61,
+      "stale": 0,
+      "missing": 0,
+      "cells": 61,
+      "decoys_adopted": 0,
+      "decoys": 25,
+      "judge_tokens": [
+        16057,
+        3521
+      ],
+      "right_rate": 1.0,
+      "right_ci95": [
+        0.941,
+        1.0
+      ]
+    },
+    "chain_haiku": {
+      "right": 61,
+      "stale": 0,
+      "missing": 0,
+      "cells": 61,
+      "decoys_adopted": 0,
+      "decoys": 25,
+      "judge_tokens": [
+        18539,
+        3693
+      ],
+      "right_rate": 1.0,
+      "right_ci95": [
+        0.941,
+        1.0
+      ]
+    },
+    "mcnemar_sonnet_vs_haiku": {
+      "pairs": 61,
+      "sonnet_only_right": 0,
+      "haiku_only_right": 0,
+      "p_value": 1.0
+    }
+  },
+  "prices_per_mtok": {
+    "claude-sonnet-5-5": [
+      2.0,
+      10.0
+    ],
+    "claude-haiku-5-5": [
+      0.1,
+      0.5
+    ]
+  }
+}

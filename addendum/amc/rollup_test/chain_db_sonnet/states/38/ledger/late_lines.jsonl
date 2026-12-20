@@ -1,0 +1,1 @@
+{"hash":"3ff59aa0c22e33f3","id":"F0032","key":"late_line_def","source":["0150-ops-late-grace-2.md"],"status":"active","topic":"late_lines","value":"Late line: received MORE than 2 days after the commit date. l_receiptdate > DATE_ADD(l_commitdate, 2). On-time rate follows the same rule.","version":15}

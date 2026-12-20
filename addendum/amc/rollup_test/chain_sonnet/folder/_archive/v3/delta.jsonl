@@ -1,0 +1,9 @@
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee and Omar have read access to samples.tpch through the analysts group.", "source": ["0021-access.md", "0022-one-off.md"], "reason": "Lee and Omar were granted the same read access through the analysts group."}
+{"op": "skip", "source": ["0023-planning.md"], "reason": "Only undecided ideas and routine job runs. No rule or fact."}
+{"op": "skip", "source": ["0024-planning.md"], "reason": "Only undecided ideas and routine job runs. No rule or fact."}
+{"op": "add", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 45.", "source": ["0025-ops-bulk-lines.md"], "reason": "New definition from operations."}
+{"op": "skip", "source": ["0026-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "skip", "source": ["0027-question.md"], "reason": "User Q&A that repeats existing rules (customer region). No new fact."}
+{"op": "skip", "source": ["0028-planning.md"], "reason": "Only undecided ideas and routine job runs. No rule or fact."}
+{"op": "skip", "source": ["0029-run-log.md"], "reason": "Routine run log. No rule change."}
+{"op": "add", "topic": "fiscal_year", "key": "fy_start", "value": "Fiscal year starts on 1 April (replaces the old 1 February start). FY1995 runs 1994-04-01 to 1995-03-31.", "source": ["0030-finance-fiscal-april.md"], "reason": "Finance decision. The ledger had no fiscal year fact, so this is an add."}

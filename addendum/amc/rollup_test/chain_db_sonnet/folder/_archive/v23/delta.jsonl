@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0221-run-log.md"], "reason": "Routine run log: job cost, auto-stop, data quality check and backlog. No lasting rule."}
+{"op": "skip", "source": ["0222-access.md"], "reason": "Omar's read access and the denied write access for Tom are already in the ledger. The 2 AM nightly job is still only a proposal, already recorded as proposal.nightly_job_time."}
+{"op": "skip", "source": ["0223-one-off.md"], "reason": "One-off requests (balance list over 4,000, 3-decimal audit report) and an undecided SHIP question. No rule changes."}
+{"op": "skip", "source": ["0224-access.md"], "reason": "Mia's denied write access, Ana's read access and the top-N ordering rule are already in the ledger."}
+{"op": "skip", "source": ["0225-one-off.md"], "reason": "One-off 3-decimal report, a slide fix, and answers that restate existing rules (nation table, dollars only, customer region). No rule changes."}
+{"op": "skip", "source": ["0226-standup.md"], "reason": "Routine standup: reminders, pairing, coverage and a dashboard explanation. No lasting rule."}
+{"op": "skip", "source": ["0227-planning.md"], "reason": "Planning chatter. The nightly job move is still undecided (proposal already recorded). The 9,000 balance list is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0228-question.md"], "reason": "User Q&A that restates existing rules (customer region, top N ordering, nation table). No new rule."}
+{"op": "skip", "source": ["0229-planning.md"], "reason": "Planning chatter and a Q&A on gross margin that restates net revenue. The nightly job move is still undecided. No new rule."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start", "source": ["0230-finance-fy-january-rejected.md"], "reason": "The 1 January fiscal-year proposal was rejected. fy_start stays 1 April."}

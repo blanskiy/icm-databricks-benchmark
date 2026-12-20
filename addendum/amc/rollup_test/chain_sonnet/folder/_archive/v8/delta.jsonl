@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0071-planning.md"], "reason": "Planning chatter and job runs. Ken's samples.tpch access is already in the ledger fact samples_tpch_access."}
+{"op": "skip", "source": ["0072-planning.md"], "reason": "Planning chatter and job runs, no lasting rule."}
+{"op": "skip", "source": ["0073-one-off.md"], "reason": "One-off list and no-decision questions. Currency, express and priority rules are unchanged."}
+{"op": "skip", "source": ["0074-access.md"], "reason": "Access items already in the ledger: analysts read-only on gold, Ana has samples.tpch access. Nothing new."}
+{"op": "skip", "source": ["0075-question.md"], "reason": "User Q&A restating existing rules. No new rule."}
+{"op": "skip", "source": ["0076-one-off.md"], "reason": "One-off requests with no rule change. Priya's samples.tpch access is a routine grant, so it is not recorded as a lasting fact."}
+{"op": "skip", "source": ["0077-one-off.md"], "reason": "One-off requests and a one-time 3-decimal report. No rule change."}
+{"op": "skip", "source": ["0078-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0079-access.md"], "reason": "Routine access review. Write access to gold was denied again, which the ledger already records."}
+{"op": "add", "topic": "orders", "key": "urgent_order", "value": "Urgent order: o_orderpriority = '1-URGENT'. No other priority counts.", "source": ["0080-service-urgent-orders.md"]}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0411-planning.md"], "reason": "Routine planning notes and job runs. Nothing is decided."}
+{"op": "skip", "source": ["0412-one-off.md"], "reason": "Egypt follows the nation table, SHIP express has no decision, and the no-currency-conversion rule already exists. Nothing new."}
+{"op": "skip", "source": ["0413-question.md"], "reason": "Answers to user questions that restate existing rules. Nothing new."}
+{"op": "skip", "source": ["0414-planning.md"], "reason": "Routine planning and a passing data quality check. Nothing lasting."}
+{"op": "skip", "source": ["0415-question.md"], "reason": "Routine Q&A and an audit log review. No rule change."}
+{"op": "skip", "source": ["0416-standup.md"], "reason": "Standup chatter. Nothing lasting."}
+{"op": "skip", "source": ["0417-planning.md"], "reason": "Routine planning and job runs. Nothing decided."}
+{"op": "skip", "source": ["0418-question.md"], "reason": "Routine Q&A. Tom's samples.tpch access is already recorded as granted."}
+{"op": "skip", "source": ["0419-one-off.md"], "reason": "Slide fix with no rule change, SHIP express has no decision, and the no-currency-conversion rule already exists."}
+{"op": "update", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 250000 (was 350000, 300000 before that). Use for all large-order questions.", "source": ["0420-sales-large-250k.md"], "reason": "Decision in note 0420 lowers the large-order threshold from 350,000 to 250,000."}

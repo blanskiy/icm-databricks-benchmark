@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0121-question.md"], "reason": "Routine Q&A restating existing rules; Dana's read access to samples.tpch is a routine grant, not a lasting rule change."}
+{"op": "skip", "source": ["0122-question.md"], "reason": "Routine Q&A restating existing rules (region basis, top N, no currency conversion); nothing new."}
+{"op": "skip", "source": ["0123-standup.md"], "reason": "Routine standup, no lasting rule or fact."}
+{"op": "skip", "source": ["0124-run-log.md"], "reason": "Routine run log with job stats; nothing lasting."}
+{"op": "skip", "source": ["0125-standup.md"], "reason": "Routine standup, no lasting rule or fact."}
+{"op": "skip", "source": ["0126-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0127-question.md"], "reason": "Routine Q&A; the 2 AM job move is only a possible discussion, not a decision."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_raj", "value": "Raj was granted read access to samples.tpch through the analysts group. Ana's write access to the gold schema was denied (read-only for analysts).", "source": ["0128-access.md"]}
+{"op": "add", "topic": "team_ops", "key": "gold_schema_write_denied_omar", "value": "Omar's write access to the gold schema was denied (read-only for analysts).", "source": ["0129-access.md"]}
+{"op": "add", "topic": "customers", "key": "vip_customer_def", "value": "VIP customer: c_mktsegment = 'HOUSEHOLD' AND c_acctbal > 9000. Stable rule, no change planned.", "source": ["0130-accounts-vip.md"]}

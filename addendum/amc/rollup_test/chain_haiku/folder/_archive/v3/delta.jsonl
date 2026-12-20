@@ -1,0 +1,9 @@
+{"op": "add", "topic": "lines", "key": "bulk_line", "value": "Bulk line = line with l_quantity >= 45 (SQL: l_quantity >= 45).", "source": ["0025-ops-bulk-lines.md"]}
+{"op": "add", "topic": "fiscal_year", "key": "fy_start", "value": "Fiscal year starts 1 April (not 1 February). Fiscal year N runs from (N-1)-04-01 to N-03-31. Example: FY1995 = 1994-04-01 to 1995-03-31.", "source": ["0030-finance-fiscal-april.md"]}
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar).", "source": ["0021-access.md", "0022-one-off.md"], "reason": "Lee (0021) and Omar (0022) were granted read access via the analysts group."}
+{"op": "skip", "source": ["0023-planning.md"], "reason": "Forecast view, data dictionary page, and 2 AM job move are undecided plans. AOV question points to metrics.md, which is not in the ledger."}
+{"op": "skip", "source": ["0024-planning.md"], "reason": "Top-N ordering rule already recorded in other_rules.top_n_ranking. Other items are plans or routine job runs."}
+{"op": "skip", "source": ["0026-run-log.md"], "reason": "Routine run log: data quality check, job timings, retry. No lasting rule."}
+{"op": "skip", "source": ["0027-question.md"], "reason": "Answers repeat existing rules (date basis, region basis, gross margin). Routine retry and job runs."}
+{"op": "skip", "source": ["0028-planning.md"], "reason": "Planning items (alert threshold review, forecast view, data dictionary) and routine job runs. No decision."}
+{"op": "skip", "source": ["0029-run-log.md"], "reason": "Routine run log: row count checks, a test query timeout, retry. Calendar-vs-fiscal slide fix is no rule change."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0421-access.md"], "reason": "Routine access requests (Omar read granted, Sofia write denied) already covered by existing access facts; job runs are noise."}
+{"op": "skip", "source": ["0422-one-off.md"], "reason": "One-off requests; euro and fiscal-year answers match existing rules, Egypt follows nation table, no rule change."}
+{"op": "skip", "source": ["0423-access.md"], "reason": "Routine access: Ana read granted, Raj write denied, already covered. No rule change."}
+{"op": "skip", "source": ["0424-planning.md"], "reason": "Backlog and ideas only. SHIP as express has no decision, so the current rule stays."}
+{"op": "skip", "source": ["0425-planning.md"], "reason": "The 2 AM nightly job move is only 'to be discussed' and the existing proposal key already covers it. Nothing new decided."}
+{"op": "skip", "source": ["0426-question.md"], "reason": "User Q&A restating existing rules (customer region, top N ordering, gross margin follows net revenue). No change."}
+{"op": "skip", "source": ["0427-one-off.md"], "reason": "One-off requests: the 3-decimal audit report does not change rounding, SHIP express undecided, no rule change."}
+{"op": "skip", "source": ["0428-one-off.md"], "reason": "One-off requests; the marketing list with balance over 4,000 does not change the priority account rule."}
+{"op": "skip", "source": ["0429-one-off.md"], "reason": "One-off requests and answers consistent with existing rules. No rule change."}
+{"op": "skip", "source": ["0430-access.md"], "reason": "Routine access: Ken read granted, Tom write denied, already covered. No rule change."}

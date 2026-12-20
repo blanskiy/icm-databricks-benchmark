@@ -1,0 +1,2 @@
+{"hash":"f119d1fdd828820d","id":"F0009","key":"one_off_3_decimals","source":["0009-one-off.md"],"status":"active","topic":"rounding_output","value":"One-time audit sample report used 3 decimals. The normal rounding rule is unchanged.","version":1}
+{"hash":"89d367cde1ed431f","id":"F0086","key":"money_decimals","source":["0500-finance-whole-dollars.md"],"status":"active","topic":"rounding_output","value":"Money amounts are rounded to whole dollars (0 decimals). Rates are not affected by this rule. Decided 2027-12-03 by Dana and Raj.","version":50}

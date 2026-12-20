@@ -1,0 +1,10 @@
+{"op":"skip","source":["0551-standup.md"],"reason":"Routine standup and job runs, no rule change."}
+{"op":"skip","source":["0552-one-off.md"],"reason":"One-off marketing list (balance over 6,000) does not change the priority rule; currency and SHIP express rules unchanged; no decision."}
+{"op":"skip","source":["0553-access.md"],"reason":"Routine access denial already covered by gold_schema_access; rotation and audit notes are not lasting."}
+{"op":"skip","source":["0554-question.md"],"reason":"Q&A restating existing rules; one-off list (balance over 6,500) does not change the priority rule."}
+{"op":"skip","source":["0555-planning.md"],"reason":"Planning ideas with no decisions; SHIP express question undecided, current rule kept."}
+{"op":"skip","source":["0556-run-log.md"],"reason":"Routine run log, no lasting facts."}
+{"op":"skip","source":["0557-standup.md"],"reason":"Routine standup; write access denial already covered by gold_schema_access."}
+{"op":"skip","source":["0558-access.md"],"reason":"Routine access: read grant and write denial already covered by existing access facts."}
+{"op":"skip","source":["0559-access.md"],"reason":"Routine access: read grant and write denial already covered by existing access facts; currency rule unchanged."}
+{"op":"update","topic":"priority_accounts","key":"priority_account_rule","value":"Priority account: c_acctbal > 8000 AND c_mktsegment IN ('BUILDING','AUTOMOBILE'). MACHINERY removed from priority segments. Balance threshold was 7,000 before (5,000 earlier).","source":["0560-accounts-priority-no-machinery.md"],"reason":"Decision: MACHINERY leaves the priority segments."}

@@ -1,0 +1,10 @@
+{"op": "add", "topic": "region_groups", "key": "emea_africa_split", "value": "Decided 2026-06-19: AFRICA leaves EMEA and becomes its own region group named Africa. EMEA is now EUROPE and MIDDLE EAST only.", "source": ["0120-regional-emea-africa.md"]}
+{"op": "skip", "source": ["0111-planning.md"], "reason": "Routine planning. The 6,000 balance list is a one-off already recorded in priority_accounts.balance_6000_list. Job runs are routine."}
+{"op": "skip", "source": ["0112-question.md"], "reason": "Q&A restates existing rules: date basis, top-N ties, gross margin follows net revenue. AOV is defined in metrics.md, not in this ledger. Job runs are routine."}
+{"op": "skip", "source": ["0113-run-log.md"], "reason": "Run log: retry blip, row counts, DBU cost. Nothing lasting. Forecast view has no date."}
+{"op": "skip", "source": ["0114-standup.md"], "reason": "Standup. Dashboard secret rotation is already in team_ops.dashboard_sp_rotation. Other items are not data rules."}
+{"op": "skip", "source": ["0115-access.md"], "reason": "Ken's samples.tpch access is already listed in team_ops.access.samples_tpch. Audit review and top-10 question add nothing new."}
+{"op": "skip", "source": ["0116-planning.md"], "reason": "Planning and backlog notes. Gross margin question restates an existing rule. Nightly job move is only proposed, not decided."}
+{"op": "skip", "source": ["0117-planning.md"], "reason": "Planning and backlog notes with no rule changes."}
+{"op": "skip", "source": ["0118-one-off.md"], "reason": "All rules restated are already recorded: SHIP stays non-express (question open, keep current rule), 4,000 list is one-off, Egypt follows nation table, no currency conversion, 3-decimal audit is one-time, Omar's access is already listed."}
+{"op": "skip", "source": ["0119-run-log.md"], "reason": "Run log: retry, DBU cost, row counts, and a dashboard date-basis explanation already recorded in other_rules.date_basis."}

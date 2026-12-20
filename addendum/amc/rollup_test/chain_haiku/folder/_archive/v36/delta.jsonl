@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0351-question.md"], "reason": "Q&A and job runs. Region, date basis, gross margin, top-N and currency answers already in ledger; AOV definition lives in metrics.md, not in this ledger."}
+{"op": "skip", "source": ["0352-run-log.md"], "reason": "Run log. Balance-over-6,500 list is a one-off marketing list already recorded as balance_6500_list; it does not change priority accounts."}
+{"op": "skip", "source": ["0353-planning.md"], "reason": "Planning and backlog notes with no dates or rules. Nothing lasting."}
+{"op": "skip", "source": ["0354-run-log.md"], "reason": "Run log and backlog counts. Nothing lasting."}
+{"op": "skip", "source": ["0355-one-off.md"], "reason": "Restates existing rules: currency not converted, SHIP not express (open question), 3-decimal audit report is one-off, gross margin follows net revenue."}
+{"op": "skip", "source": ["0356-one-off.md"], "reason": "Restates existing rules: SHIP not express, 3-decimal one-off, balance-over-4,000 list is one-off, Egypt follows nation table, calendar-year slide fixed with no rule change."}
+{"op": "skip", "source": ["0357-standup.md"], "reason": "Standup, demo timing, and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0358-question.md"], "reason": "Q&A restating existing rules: customer region, date basis, gross margin net of returns, top-10 ordering, no currency conversion."}
+{"op": "skip", "source": ["0359-standup.md"], "reason": "Standup, laptop policy (not our topic), and job runs. AOV question answered in metrics.md. Nothing lasting."}
+{"op": "update", "topic": "products", "key": "small_part", "value": "Small part = part with p_size <= 5 (SQL: p_size <= 5). Decided 2027-05-21; replaces the old 10 threshold.", "source": ["0360-product-small-5.md"], "reason": "Decision by Ana and Raj on 2027-05-21 changed the small part threshold from p_size <= 10 to p_size <= 5."}

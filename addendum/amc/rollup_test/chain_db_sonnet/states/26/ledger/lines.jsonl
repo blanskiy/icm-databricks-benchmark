@@ -1,0 +1,3 @@
+{"hash":"45a5d198bee5ab73","id":"F0008","key":"bulk_line","source":["0025-ops-bulk-lines.md"],"status":"active","topic":"lines","value":"Bulk line: l_quantity >= 45.","version":3}
+{"hash":"e6e9041c4bbb7481","id":"F0010","key":"discounted_line","source":["0035-pricing-discounted-lines.md"],"status":"active","topic":"lines","value":"Discounted line: l_discount >= 0.08. Final decision from pricing.","version":4}
+{"hash":"ed807b665520f77d","id":"F0033","key":"proposal.bulk_line","source":["0165-ops-bulk-proposal.md"],"status":"active","topic":"lines","value":"PROPOSAL, not decided: lower the bulk line threshold from 45 to 30. Keep l_quantity >= 45 until a note decides it.","version":17}

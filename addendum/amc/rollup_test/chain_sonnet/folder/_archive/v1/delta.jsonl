@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0001-question.md"], "reason": "Routine user Q&A, a service principal rotation and job runs. No business rule is decided."}
+{"op": "skip", "source": ["0002-access.md"], "reason": "Routine access requests, audit review and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0003-question.md"], "reason": "Routine user Q&A and job runs. No rule decided. The data dictionary page is only an idea."}
+{"op": "skip", "source": ["0004-access.md"], "reason": "Routine access requests, a service principal rotation and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0005-question.md"], "reason": "Routine Q&A and job runs. The calendar-year vs fiscal-year slide mix-up was fixed with no rule change."}
+{"op": "skip", "source": ["0006-question.md"], "reason": "Routine Q&A, a job cost remark and job runs. No rule decided."}
+{"op": "skip", "source": ["0007-planning.md"], "reason": "Planning chatter (data dictionary idea, forecast view with no dates, backlog grooming) and job runs. No decisions."}
+{"op": "skip", "source": ["0008-one-off.md"], "reason": "One-off requests. SHIP as express was not decided and the current rule stays. Egypt follows the nation table. The balance over 6,000 list is a one-off and does not change the priority rule. No change to any rule."}
+{"op": "skip", "source": ["0009-one-off.md"], "reason": "One-off requests. No currency conversion, the 3-decimal audit report is a one-time exception and the normal rounding rule is unchanged. A test query timed out."}
+{"op": "skip", "source": ["0010-run-log.md"], "reason": "Routine run log with a successful retry, a passing data quality check, a test query timeout and an audit review. Nothing lasting."}

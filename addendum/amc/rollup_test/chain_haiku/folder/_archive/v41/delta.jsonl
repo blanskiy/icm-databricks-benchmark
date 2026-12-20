@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0401-run-log.md"], "reason": "Run log: job stats, retries and a top-10 nations Q already covered by other_rules.top_n_ranking. No rule change."}
+{"op": "skip", "source": ["0402-run-log.md"], "reason": "Run log: retries, row counts, warehouse auto-stop. Forecast view has no dates. No rule change."}
+{"op": "skip", "source": ["0403-run-log.md"], "reason": "Run log: test query timeout and calendar-vs-fiscal slide fix. Note states no rule change; fy_start already recorded."}
+{"op": "skip", "source": ["0404-standup.md"], "reason": "Standup logistics, demo date, audit log review. Nothing lasting for business rules."}
+{"op": "skip", "source": ["0405-planning.md"], "reason": "Planning: alerting review, forecast view with no dates, backlog counts. Nothing lasting."}
+{"op": "skip", "source": ["0406-question.md"], "reason": "User Q&A restating existing rules: gross margin follows net revenue, region is customer-based. Already in ledger."}
+{"op": "skip", "source": ["0407-standup.md"], "reason": "Standup: SQL style guide pairing, tagging reminder, job cost. Nothing lasting."}
+{"op": "skip", "source": ["0408-planning.md"], "reason": "Nightly job move to 2 AM is still under discussion, no decision. Proposal key nightly_job_time stays unchanged. Other items are routine."}
+{"op": "skip", "source": ["0409-one-off.md"], "reason": "Restates existing rules: no currency conversion, SHIP not express (open), one-off 3-decimal audit, one-off 9000 balance list does not define priority accounts. All already in ledger."}
+{"op": "skip", "source": ["0410-planning.md"], "reason": "Planning: data dictionary idea, alert review, top-10 nations Q already covered. Nothing lasting."}

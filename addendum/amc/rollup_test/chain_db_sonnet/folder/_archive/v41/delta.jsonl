@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0401-run-log.md"], "reason": "Routine run log; top 10 ordering already recorded in top_n_ordering."}
+{"op": "skip", "source": ["0402-run-log.md"], "reason": "Routine run log; nothing lasting. Forecast view has no dates."}
+{"op": "skip", "source": ["0403-run-log.md"], "reason": "Routine run log; calendar vs fiscal year slide fix is not a rule change."}
+{"op": "skip", "source": ["0404-standup.md"], "reason": "Routine standup and job runs; no rules or lasting facts."}
+{"op": "skip", "source": ["0405-planning.md"], "reason": "Routine planning; no decisions or rule changes."}
+{"op": "skip", "source": ["0406-question.md"], "reason": "Questions answered with existing rules (customer region, net revenue); no change."}
+{"op": "skip", "source": ["0407-standup.md"], "reason": "Routine standup; no rule changes."}
+{"op": "skip", "source": ["0408-planning.md"], "reason": "Nightly job 2 AM move is only 'to be discussed'; the existing proposal key already covers it. No decision."}
+{"op": "skip", "source": ["0409-one-off.md"], "reason": "One-off requests; no currency conversion (already recorded), SHIP not express (no decision), 3-decimal report is one-time, priority rule unchanged."}
+{"op": "skip", "source": ["0410-planning.md"], "reason": "Routine planning; top 10 ordering already recorded."}

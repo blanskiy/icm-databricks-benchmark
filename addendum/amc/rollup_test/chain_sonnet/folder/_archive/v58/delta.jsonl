@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0571-access.md"], "reason": "Routine access requests: Lee's read grant and Sofia's write denial match the existing access rules, and individual dates are no longer tracked. The rest is job status."}
+{"op": "skip", "source": ["0572-run-log.md"], "reason": "Routine run log. The calendar-year slide mix-up was fixed and changes no rule."}
+{"op": "skip", "source": ["0573-question.md"], "reason": "User Q&A only. The answers restate existing rules (region is the customer's, gross margin follows net revenue)."}
+{"op": "skip", "source": ["0574-planning.md"], "reason": "Only ideas and undecided plans (forecast view, 2 AM job move, data dictionary), with no decisions or rule changes."}
+{"op": "skip", "source": ["0575-sales-large-claim.md"], "reason": "A report cited the old 300,000 large-order threshold. The note says the rule is unchanged, so large_order (> 250000) stays."}
+{"op": "skip", "source": ["0576-standup.md"], "reason": "Standup chatter. The marketing list of balances over 4,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0577-standup.md"], "reason": "Standup chatter and routine job runs, with nothing lasting."}
+{"op": "skip", "source": ["0578-access.md"], "reason": "Raj's write-access denial matches the existing read-only rule. The marketing list is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0579-run-log.md"], "reason": "Routine run log with no rule changes."}
+{"op": "skip", "source": ["0580-question.md"], "reason": "User Q&A restating existing definitions, plus routine job runs."}

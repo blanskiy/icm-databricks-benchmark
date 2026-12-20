@@ -1,0 +1,10 @@
+{"op":"skip","source":["0211-run-log.md"],"reason":"Routine run log: job runs, costs and a secret rotation. No lasting rule."}
+{"op":"skip","source":["0212-access.md"],"reason":"Ken's read access and the gold-schema write denial for Dana are already in the ledger (samples_tpch_access_ken, samples_tpch_access_sofia). The rest is routine."}
+{"op":"skip","source":["0213-question.md"],"reason":"User questions answered from existing rules (customer region, gross margin follows net revenue). Nothing new."}
+{"op":"skip","source":["0214-run-log.md"],"reason":"Routine run log and a demo date change. No lasting rule."}
+{"op":"skip","source":["0215-standup.md"],"reason":"Standup. Dana's read access to samples.tpch is already in samples_tpch_access. The rest is routine."}
+{"op":"skip","source":["0216-one-off.md"],"reason":"Only one-off requests and 'no decision' items (SHIP as express, Egypt, a balance over 4,000 list). No rule changed."}
+{"op":"skip","source":["0217-standup.md"],"reason":"Standup. Top-N ordering is already in top_n_ordering. The rest is routine."}
+{"op":"skip","source":["0218-planning.md"],"reason":"The 2 AM nightly job move is still only discussed. The proposal.nightly_job_time key already covers it, and there is no decision."}
+{"op":"skip","source":["0219-access.md"],"reason":"Lee's read access and Ken's write denial are already in the ledger. No currency conversion is already in the currency rule."}
+{"op":"skip","source":["0220-one-off.md"],"reason":"One-off campaign list (balance over 9,000) that does not change the priority account rule. SHIP as express was not decided, and nothing else changed."}

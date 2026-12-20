@@ -1,0 +1,2 @@
+{"hash":"c672d7964bd431e2","id":"F0015","key":"bulk_line","source":["0025-ops-bulk-lines.md"],"status":"active","topic":"lines","value":"Bulk line = line with l_quantity >= 45 (SQL: l_quantity >= 45).","version":3}
+{"hash":"09088a37ef03a3a1","id":"F0018","key":"discounted_line","source":["0035-pricing-discounted-lines.md"],"status":"active","topic":"lines","value":"Discounted line = line with l_discount >= 0.08 (SQL: l_discount >= 0.08). Final definition per pricing.","version":4}

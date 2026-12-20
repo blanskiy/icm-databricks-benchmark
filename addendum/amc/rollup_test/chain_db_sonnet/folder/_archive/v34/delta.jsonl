@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0331-access.md"], "reason": "Dana's read access to samples.tpch is already in the ledger. The rest is routine job runs and audit notes."}
+{"op": "skip", "source": ["0332-question.md"], "reason": "User Q&A that repeats existing rules (customer region, gross margin follows net revenue), plus job runs. Nothing new."}
+{"op": "skip", "source": ["0333-run-log.md"], "reason": "Routine run log and job table. No rule or decision."}
+{"op": "skip", "source": ["0334-run-log.md"], "reason": "Routine run log, a network-blip retry and backlog grooming. Nothing lasting."}
+{"op": "skip", "source": ["0335-access.md"], "reason": "Dana's write denial and Lee's read grant are already in the ledger (read-only gold schema, analysts group read access). The rest is routine."}
+{"op": "skip", "source": ["0336-run-log.md"], "reason": "Routine run log. The Q&A repeats the existing customer-region rule."}
+{"op": "skip", "source": ["0337-planning.md"], "reason": "The 2 AM nightly job idea is already recorded as proposal.nightly_job_time and is still undecided. SHIP as express has no decision, so the express rule stays. The rest is routine."}
+{"op": "skip", "source": ["0338-standup.md"], "reason": "Standup chatter and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0339-question.md"], "reason": "User Q&A that repeats existing rules (top N ordering, gross margin follows net revenue). Nothing new."}
+{"op": "skip", "source": ["0340-access.md"], "reason": "Priya's write denial and Ken's read grant follow the existing access rules (read-only gold schema, analysts group read access). The rest is routine."}

@@ -1,0 +1,5 @@
+{
+  "model": "claude-haiku-5-5",
+  "requests": 60,
+  "wall_seconds": 123.1
+}

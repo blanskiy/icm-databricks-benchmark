@@ -1,0 +1,21 @@
+{
+  "run_start": "2026-12-20T16:59:00+00:00",
+  "routes": {
+    "sonnet": {
+      "endpoint": "dev_blanskiy_icm-claude-sonnet-5-5",
+      "hosted": false,
+      "reply": "OK."
+    },
+    "haiku": {
+      "endpoint": "icm-claude-haiku-5-5",
+      "hosted": false,
+      "reply": "OK"
+    }
+  },
+  "user": "blanskiy",
+  "chain_sonnet_start": "2026-12-20T16:59:49+00:00",
+  "claude_usd_so_far": 1.4189,
+  "chain_sonnet_end": "2026-12-20T17:06:46+00:00",
+  "run_end": "2026-12-20T17:10:25+00:00",
+  "run_minutes": 2.8
+}

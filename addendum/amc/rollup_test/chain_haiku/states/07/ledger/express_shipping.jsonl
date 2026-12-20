@@ -1,0 +1,2 @@
+{"hash":"2077af906f458a06","id":"F0007","key":"question.ship_as_express","source":["0008-one-off.md"],"status":"active","topic":"express_shipping","value":"Open question: whether SHIP counts as express. No decision. Keep the current rule.","version":1}
+{"hash":"af85c4636ee73c45","id":"F0020","key":"express_modes","source":["0045-sales-express-fob.md"],"status":"active","topic":"express_shipping","value":"Express ship modes: AIR, REG AIR, FOB (SQL: l_shipmode IN ('AIR','REG AIR','FOB')). SHIP is not express (open question, see question.ship_as_express).","version":5}

@@ -1,0 +1,7 @@
+{
+  "model": "claude-sonnet-5-5",
+  "rollups": 60,
+  "promoted": 60,
+  "not_promoted": 0,
+  "wall_seconds": 416.9
+}

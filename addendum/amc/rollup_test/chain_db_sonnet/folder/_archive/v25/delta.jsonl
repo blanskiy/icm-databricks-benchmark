@@ -1,0 +1,10 @@
+{"op":"skip","source":["0241-one-off.md"],"reason":"Ad hoc requests and job stats only. No decisions, no rule changes."}
+{"op":"skip","source":["0242-standup.md"],"reason":"Routine standup, nothing lasting."}
+{"op":"skip","source":["0243-one-off.md"],"reason":"Ad hoc requests and job stats only. No rule changes."}
+{"op":"skip","source":["0244-planning.md"],"reason":"The 2 AM nightly job move is only 'may move, to be discussed'. The existing proposal key already covers it, and nothing was decided."}
+{"op":"skip","source":["0245-run-log.md"],"reason":"Routine run log, nothing lasting."}
+{"op":"add","topic":"team_ops","key":"samples_tpch_access_raj_2026-12-14","value":"Raj was granted read access to samples.tpch through the analysts group (re-confirmed 2026-12-14).","source":["0246-access.md"]}
+{"op":"skip","source":["0247-one-off.md"],"reason":"One-off list and ad hoc requests. No rule changes."}
+{"op":"skip","source":["0248-question.md"],"reason":"User Q&A, restates existing rules, nothing new."}
+{"op":"skip","source":["0249-run-log.md"],"reason":"Routine run log. The SHIP express question has no decision."}
+{"op":"update","topic":"express_shipping","key":"express_modes","value":"Express ship mode: AIR only. REG AIR is now standard, not express. FOB is NOT express (the FOB change was reverted). l_shipmode = 'AIR'.","source":["0250-sales-express-air-only.md"],"reason":"Decision on 2026-12-18: express is now AIR only, REG AIR moves to standard."}

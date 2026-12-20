@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0561-one-off.md"], "reason": "One-off requests and no decisions. The rounding, express, priority account and region rules are unchanged."}
+{"op": "skip", "source": ["0562-planning.md"], "reason": "Planning chatter and job runs only. Nothing lasting."}
+{"op": "skip", "source": ["0563-planning.md"], "reason": "The 2 AM nightly job idea is still undecided and already recorded as proposal.nightly_job_time. Nothing else lasting."}
+{"op": "skip", "source": ["0564-access.md"], "reason": "Omar's read access and the denial of Sofia's write access are already covered by existing ledger facts. Routine re-confirmation."}
+{"op": "skip", "source": ["0565-access.md"], "reason": "Raj's read access and the denial of Dana's write access are already covered by existing ledger facts. The top-N ordering rule is unchanged."}
+{"op": "skip", "source": ["0566-standup.md"], "reason": "Routine standup. Nothing lasting."}
+{"op": "skip", "source": ["0567-standup.md"], "reason": "Routine standup. Tom's read access is already covered by samples_tpch_access."}
+{"op": "skip", "source": ["0568-question.md"], "reason": "User questions answered from existing rules. Dana's read access is already covered. No new rule."}
+{"op": "skip", "source": ["0569-question.md"], "reason": "User questions answered from existing rules (top-N ordering, customer region, net revenue). No change."}
+{"op": "skip", "source": ["0570-standup.md"], "reason": "Routine standup. Tom's read access is already covered by samples_tpch_access."}

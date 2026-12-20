@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0211-run-log.md"], "reason": "Routine run log. Dashboard secret rotation is already recorded in team_ops (dashboard_sp_rotation)."}
+{"op": "skip", "source": ["0212-access.md"], "reason": "Access grant and write denial match existing team_ops access entries. Routine job runs."}
+{"op": "skip", "source": ["0213-question.md"], "reason": "Q&A restates existing rules (region_basis, date_basis, gross_margin_basis). Forecast view has no dates or rule."}
+{"op": "skip", "source": ["0214-run-log.md"], "reason": "Routine run log. Demo move and network retry have no lasting rule."}
+{"op": "skip", "source": ["0215-standup.md"], "reason": "Standup logistics and an access grant already covered by team_ops. No rule change."}
+{"op": "add", "topic": "priority_accounts", "key": "balance_4000_list", "value": "One-off marketing list of customers with balance over 4,000 (2026-11-02). This does NOT define priority accounts. Priority account rule is priority_accounts.definition.", "source": ["0216-one-off.md"]}
+{"op": "skip", "source": ["0217-standup.md"], "reason": "Top-N ordering already in other_rules (top_n_ranking). Tagging reminder and laptop policy are not data rules."}
+{"op": "skip", "source": ["0218-planning.md"], "reason": "Nightly job move to 2 AM is still under discussion. Proposal already recorded as proposal.nightly_job_time; no decision yet."}
+{"op": "skip", "source": ["0219-access.md"], "reason": "Access decisions and currency rule already recorded (team_ops access entries, other_rules currency)."}
+{"op": "add", "topic": "priority_accounts", "key": "balance_9000_list_nov2026", "value": "One-off marketing campaign list of customers with balance over 9,000 (2026-11-06). This does NOT define priority accounts. Priority account rule is priority_accounts.definition.", "source": ["0220-one-off.md"]}

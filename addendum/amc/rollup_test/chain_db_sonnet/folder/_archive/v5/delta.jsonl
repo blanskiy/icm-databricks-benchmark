@@ -1,0 +1,8 @@
+{"op": "skip", "source": ["0041-run-log.md"], "reason": "Routine run log: job stats, warehouse auto-stop and a secret rotation. Nothing lasting."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia and Ken have read access to samples.tpch through the analysts group.", "source": ["0042-access.md", "0044-access.md", "0047-access.md"], "reason": "New read grants for Ana, Mia and Ken. Write access to the gold schema was denied again, which the ledger already records."}
+{"op": "skip", "source": ["0043-planning.md"], "reason": "Only undecided plans (forecast view, 2 AM job). Egypt follows the nation table as it is, so no rule changes."}
+{"op": "add", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes: AIR, REG AIR and FOB. l_shipmode IN ('AIR','REG AIR','FOB').", "source": ["0045-sales-express-fob.md"]}
+{"op": "skip", "source": ["0046-run-log.md"], "reason": "Routine run log and data quality pass. The data dictionary is only an idea."}
+{"op": "skip", "source": ["0048-question.md"], "reason": "Q&A that only restates existing rules. No new decision."}
+{"op": "skip", "source": ["0049-one-off.md"], "reason": "One-off marketing list, no change to the priority rule. SHIP as express was not decided. Slide fix is not a rule change."}
+{"op": "add", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and JAPAN. Use the customer's nation (c_nationkey -> nation), not the supplier's.", "source": ["0050-strategy-core-markets.md"]}

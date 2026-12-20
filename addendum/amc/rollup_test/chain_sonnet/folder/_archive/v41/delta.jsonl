@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0401-run-log.md"], "reason": "Routine run log: row counts, job costs and retries. No rule or lasting fact."}
+{"op": "skip", "source": ["0402-run-log.md"], "reason": "Routine run log. The forecast view idea has no dates and is not a decision."}
+{"op": "skip", "source": ["0403-run-log.md"], "reason": "Routine run log. The calendar-year slide mix-up was fixed and no rule changed."}
+{"op": "skip", "source": ["0404-standup.md"], "reason": "Routine standup and job table. No rule change."}
+{"op": "skip", "source": ["0405-planning.md"], "reason": "Routine planning. The forecast view has no dates and the alerting review is only a reminder."}
+{"op": "skip", "source": ["0406-question.md"], "reason": "User questions answered with existing rules (region is the customer's, gross margin follows net revenue). No new rule."}
+{"op": "skip", "source": ["0407-standup.md"], "reason": "Routine standup and job table. Nothing lasting."}
+{"op": "skip", "source": ["0408-planning.md"], "reason": "Moving the nightly job to 2 AM is only a possibility, not decided. The rest is routine."}
+{"op": "skip", "source": ["0409-one-off.md"], "reason": "Only restates existing rules (no currency conversion, SHIP is not express, normal rounding, priority account rule unchanged). The 3-decimal report and the over-9,000 customer list are one-offs."}
+{"op": "skip", "source": ["0410-planning.md"], "reason": "Routine planning. The top 10 nations answer is a one-off display answer and the rest is not a rule."}

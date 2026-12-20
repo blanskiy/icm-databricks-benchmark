@@ -1,0 +1,9 @@
+{"op": "skip", "source": ["0091-run-log.md"], "reason": "Routine run log, nothing lasting"}
+{"op": "skip", "source": ["0092-question.md"], "reason": "Routine user questions answered from existing docs, no new rule"}
+{"op": "skip", "source": ["0093-question.md"], "reason": "Routine user questions and job runs, no new rule"}
+{"op": "skip", "source": ["0094-question.md"], "reason": "Routine user questions and job runs, no new rule"}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia and Tom have read access to samples.tpch through the analysts group. Ken's request was granted on 2026-03-30. Tom's request was granted on 2026-05-15, Mia's on 2026-05-19 (re-confirmed) and Sofia's on 2026-05-20.", "source": ["0095-access.md", "0097-access.md", "0098-access.md"], "reason": "Access grants re-confirmed on 2026-05-15, 2026-05-19 and 2026-05-20; list unchanged"}
+{"op": "skip", "source": ["0096-standup.md"], "reason": "Routine standup, nothing lasting"}
+{"op": "update", "topic": "team_ops", "key": "gold_schema_access", "value": "Analysts have read-only access to the gold schema. Write access was requested and denied (Ken on 2026-05-19, Dana on 2026-05-20).", "source": ["0097-access.md", "0098-access.md"], "reason": "Further write-access requests denied; policy unchanged"}
+{"op": "skip", "source": ["0099-standup.md"], "reason": "Routine standup, nothing lasting"}
+{"op": "add", "topic": "products", "key": "small_part", "value": "Small part: p_size <= 10.", "source": ["0100-product-small-parts.md"]}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0351-question.md"], "reason": "Routine Q&A and job runs; no rule change."}
+{"op": "skip", "source": ["0352-run-log.md"], "reason": "Run log; the one-off balance list explicitly does not change the priority account rule."}
+{"op": "skip", "source": ["0353-planning.md"], "reason": "Planning chatter with no decided rule."}
+{"op": "skip", "source": ["0354-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0355-one-off.md"], "reason": "One-off requests; no decisions. Currency, express and rounding rules are unchanged."}
+{"op": "skip", "source": ["0356-one-off.md"], "reason": "One-off requests; no rule changes."}
+{"op": "skip", "source": ["0357-standup.md"], "reason": "Routine standup; no rule change."}
+{"op": "skip", "source": ["0358-question.md"], "reason": "Routine Q&A; existing rules restated, no change."}
+{"op": "skip", "source": ["0359-standup.md"], "reason": "Routine standup; nothing lasting."}
+{"op": "update", "topic": "products", "key": "small_part", "value": "Small part: p_size <= 5 (was 10).", "source": ["0360-product-small-5.md"], "reason": "Note 0360 decided the small part threshold changed from 10 to 5."}

@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0371-run-log.md"], "reason": "Run log: warehouse auto-stop, DBU cost, a test query timeout and a network retry. No business rule or lasting fact."}
+{"op": "skip", "source": ["0372-standup.md"], "reason": "Standup: laptop policy, dashboard layout, style-guide pairing, and a ship-date vs order-date explanation already covered by other_rules.date_basis. No new rule."}
+{"op": "skip", "source": ["0373-planning.md"], "reason": "Planning: nightly job move to 2 AM is still undecided and already recorded as proposal.nightly_job_time. Forecast view has no dates. No rule change."}
+{"op": "skip", "source": ["0374-question.md"], "reason": "User Q&A restating existing rules (gross margin follows net revenue, customer region, top-N ordering, ship vs order date). Slide fix made, no rule change."}
+{"op": "skip", "source": ["0375-one-off.md"], "reason": "One-time 3-decimal audit report (already one_off_3_decimals), no currency conversion (already currency), Egypt follows nation table (already egypt). Normal rounding unchanged. No new rule."}
+{"op": "skip", "source": ["0376-question.md"], "reason": "User Q&A restating existing rules (region is customer's, gross margin follows net revenue, AOV via metrics.md). Nightly job move still undecided. No rule change."}
+{"op": "skip", "source": ["0377-question.md"], "reason": "User Q&A restating existing rules (AOV, top-10 nations ordering, ship vs order date). Tagging reminder is not a business rule."}
+{"op": "skip", "source": ["0378-standup.md"], "reason": "Standup: staffing cover, pairing, meeting length, tagging reminder, and a top-10 nations Q already covered. No lasting rule."}
+{"op": "skip", "source": ["0379-run-log.md"], "reason": "Run log: row counts match source, DBU cost, test query timeout, retry, data dictionary idea. No business rule."}
+{"op": "add", "topic": "priority_accounts", "key": "balance_6000_household_list", "value": "One-off campaign list of HOUSEHOLD customers with balance over 6,000 (2027-06-18). This does NOT define priority accounts or VIP customers. Priority account rule is priority_accounts.definition; VIP rule is vip_customer.", "source": ["0380-accounts-vip-campaign.md"]}
+{"op": "skip", "source": ["0380-accounts-vip-campaign.md"], "reason": "Ledger note: VIP rule (vip_customer) unchanged. The campaign list is recorded above as a one-off list only."}

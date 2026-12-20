@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0311-access.md"], "reason": "Raj's gold write request was denied and Omar was granted read access to samples.tpch. Both are already covered by gold_schema_access and samples_tpch_access. The rest is a job table and audit routine."}
+{"op": "skip", "source": ["0312-one-off.md"], "reason": "One-off requests only: slide fix, one-time 3-decimal report, Egypt follows the nation table, and the SHIP-as-express question has no decision. No rule changed."}
+{"op": "skip", "source": ["0313-question.md"], "reason": "User Q&A that points to existing rules (top N ordering, net revenue) and a service principal rotation. Nothing lasting."}
+{"op": "skip", "source": ["0314-run-log.md"], "reason": "Run log. The customer-region answer is already in region_basis."}
+{"op": "skip", "source": ["0315-access.md"], "reason": "Priya's gold write request was denied and Mia was granted read access. Both are already covered by gold_schema_access and samples_tpch_access."}
+{"op": "skip", "source": ["0316-standup.md"], "reason": "Standup chatter, schedules and job table. No rule or lasting fact."}
+{"op": "skip", "source": ["0317-access.md"], "reason": "Priya's read access is already in samples_tpch_access. Ana's gold write request was denied, which gold_schema_access already covers."}
+{"op": "skip", "source": ["0318-access.md"], "reason": "Dana's gold write request was denied and Mia was granted read access. Both are already covered. The one-time 3-decimal report does not change the rounding rule."}
+{"op": "skip", "source": ["0319-question.md"], "reason": "User Q&A pointing to existing rules, plus a network-blip retry. Nothing lasting."}
+{"op": "skip", "source": ["0320-access.md"], "reason": "Lee's gold write request was denied and Omar was granted read access. Both are already covered by gold_schema_access and samples_tpch_access."}

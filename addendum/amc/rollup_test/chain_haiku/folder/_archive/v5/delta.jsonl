@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0041-run-log.md"], "reason": "Routine run log. Dashboard secret rotation already recorded in team_ops."}
+{"op": "skip", "source": ["0042-access.md"], "reason": "Access grants and denials already recorded in team_ops. Routine job runs."}
+{"op": "skip", "source": ["0043-planning.md"], "reason": "Forecast view and 2 AM job move are undecided. Egypt rule already recorded in region_groups."}
+{"op": "skip", "source": ["0044-access.md"], "reason": "Access grants and denials already recorded in team_ops. Routine job runs."}
+{"op": "add", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes: AIR, REG AIR, FOB (SQL: l_shipmode IN ('AIR','REG AIR','FOB')). SHIP is not express (open question, see question.ship_as_express).", "source": ["0045-sales-express-fob.md"]}
+{"op": "skip", "source": ["0046-run-log.md"], "reason": "Routine run log: DQ pass and nightly job status. No rule change."}
+{"op": "skip", "source": ["0047-access.md"], "reason": "Access decisions and secret rotation already recorded. Calendar-year slide fix explicitly made no rule change."}
+{"op": "skip", "source": ["0048-question.md"], "reason": "Q&A answered with existing rules (gross margin, top-N, date basis, region basis). No new rule."}
+{"op": "skip", "source": ["0049-one-off.md"], "reason": "One-off balance over 9,000 list does not define priority accounts (covered by balance_6000_list). SHIP express question still undecided. Calendar-year slide fix made no rule change."}
+{"op": "add", "topic": "markets", "key": "core_markets", "value": "Core markets = customer nation IN ('UNITED STATES','GERMANY','JAPAN'). Core market questions use the customer's nation.", "source": ["0050-strategy-core-markets.md"]}

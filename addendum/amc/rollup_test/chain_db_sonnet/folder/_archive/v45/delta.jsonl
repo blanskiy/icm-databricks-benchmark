@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0441-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0442-access.md"], "reason": "Omar's read access and the denial of Mia's gold write access are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0443-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0444-planning.md"], "reason": "The 2 AM nightly job move is still only a proposal and is already recorded as proposal.nightly_job_time. No decision was made."}
+{"op": "skip", "source": ["0445-access.md"], "reason": "Raj's read access and the denial of Priya's gold write access are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0446-one-off.md"], "reason": "One-off requests and open questions. No rule changed: rounding, express, priority accounts and regions stay as they are."}
+{"op": "skip", "source": ["0447-access.md"], "reason": "Ana's read access and the denial of Priya's gold write access are already in the ledger. The rest is routine."}
+{"op": "skip", "source": ["0448-planning.md"], "reason": "Only ideas, an undecided proposal already in the ledger, and a slide fix. No rule change."}
+{"op": "skip", "source": ["0449-question.md"], "reason": "User Q&A that restates existing rules. Nothing new."}
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and CHINA (JAPAN removed). Use the customer's nation (c_nationkey -> nation), not the supplier's.", "source": ["0450-strategy-core-no-japan.md"], "reason": "Decision: JAPAN leaves the core markets."}

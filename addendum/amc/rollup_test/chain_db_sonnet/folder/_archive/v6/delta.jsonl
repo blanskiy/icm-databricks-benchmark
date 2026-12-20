@@ -1,0 +1,9 @@
+{"op": "skip", "source": ["0051-question.md"], "reason": "Routine Q&A and job runs. The 3-decimal request is a one-off audit sample and the rounding rule does not change."}
+{"op": "skip", "source": ["0052-planning.md"], "reason": "Undecided plans and routine job runs. The region answer repeats an existing rule."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia and Tom have read access to samples.tpch through the analysts group.", "source": ["0053-standup.md", "0055-planning.md"], "reason": "Sofia (0053) and Tom (0055) were granted read access through the analysts group."}
+{"op": "skip", "source": ["0054-one-off.md"], "reason": "No decisions. SHIP is not express, so the current rule stands. Currency and fiscal year rules are unchanged."}
+{"op": "skip", "source": ["0056-planning.md"], "reason": "Only routine planning and job runs."}
+{"op": "skip", "source": ["0057-one-off.md"], "reason": "One-off marketing list that does not change the priority account rule. No other decisions."}
+{"op": "skip", "source": ["0058-question.md"], "reason": "Routine Q&A and a secret rotation. Nothing lasting."}
+{"op": "skip", "source": ["0059-question.md"], "reason": "Routine Q&A that repeats existing rules. No new decisions."}
+{"op": "add", "topic": "net_revenue", "key": "net_revenue_def", "value": "Net revenue = SUM(l_extendedprice * (1 - l_discount)) over ALL lines, including returned lines (no l_returnflag filter). Decided by finance (controller Omar).", "source": ["0060-finance-net-incl-returns.md"]}

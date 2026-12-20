@@ -1,0 +1,10 @@
+{"op":"skip","source":["0261-question.md"],"reason":"Routine Q&A already covered by ledger rules (top N ordering, customer region). The 2 AM job move is already tracked as proposal.nightly_job_time and no decision was made."}
+{"op":"skip","source":["0262-access.md"],"reason":"Lee's gold write denial and Tom's read access grant are already in the ledger. The rest is routine job and audit noise."}
+{"op":"skip","source":["0263-run-log.md"],"reason":"Routine run log, row counts and job cost. Nothing lasting."}
+{"op":"skip","source":["0264-question.md"],"reason":"Routine Q&A. The customer region rule is already in the ledger."}
+{"op":"skip","source":["0265-access.md"],"reason":"Sofia's gold write denial and Dana's read access are already in the ledger. The rest is routine job and audit noise."}
+{"op":"skip","source":["0266-planning.md"],"reason":"No decisions. Future plans are undated, and top N ordering is already in the ledger."}
+{"op":"skip","source":["0267-standup.md"],"reason":"Routine standup chatter and job runs. Nothing lasting."}
+{"op":"skip","source":["0268-access.md"],"reason":"Sofia's gold write denial is already in the ledger. The rest is routine."}
+{"op":"skip","source":["0269-run-log.md"],"reason":"Routine run log and data quality checks. Nothing lasting."}
+{"op":"skip","source":["0270-standup.md"],"reason":"The no-currency-conversion rule is already in the ledger (currency). The rest is routine."}

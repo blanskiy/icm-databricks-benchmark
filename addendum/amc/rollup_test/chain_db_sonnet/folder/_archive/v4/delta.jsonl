@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0031-question.md"], "reason": "Routine Q&A and job runs; rules already in ledger (customer region, top N ordering)."}
+{"op": "skip", "source": ["0032-standup.md"], "reason": "Routine standup chatter and job runs; no lasting rule."}
+{"op": "skip", "source": ["0033-access.md"], "reason": "Access facts (gold read-only, samples.tpch read via analysts group) already in ledger; rest is routine."}
+{"op": "skip", "source": ["0034-run-log.md"], "reason": "Routine run log, data quality pass and credential rotation; nothing lasting."}
+{"op": "add", "topic": "lines", "key": "discounted_line", "value": "Discounted line: l_discount >= 0.08. Final decision from pricing.", "source": ["0035-pricing-discounted-lines.md"]}
+{"op": "skip", "source": ["0036-one-off.md"], "reason": "Egypt follows nation table, SHIP express undecided (keep current rule), one-off balance list does not change priority rule, no currency conversion and customer region already in ledger."}
+{"op": "skip", "source": ["0037-question.md"], "reason": "Routine Q&A and job runs; rules already in ledger."}
+{"op": "skip", "source": ["0038-question.md"], "reason": "Routine Q&A and job runs; rules already in ledger."}
+{"op": "skip", "source": ["0039-access.md"], "reason": "Access facts already in ledger; Egypt follows nation table; rest routine."}
+{"op": "skip", "source": ["0040-question.md"], "reason": "Routine Q&A and job runs; rules already in ledger."}

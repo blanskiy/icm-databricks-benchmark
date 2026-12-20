@@ -1,0 +1,1 @@
+{"hash":"753571566fa9adfe","id":"F0023","key":"definition","source":["0060-finance-net-incl-returns.md"],"status":"active","topic":"net_revenue","value":"SUM(l_extendedprice * (1 - l_discount)) over ALL lines, including returned lines. Returns are not deducted.","version":6}

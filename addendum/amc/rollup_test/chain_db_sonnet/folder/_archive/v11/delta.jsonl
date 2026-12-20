@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0101-question.md"], "reason": "Q&A and job runs only. The one-time 3-decimal report does not change the rounding rule."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_ana", "value": "Ana was granted read access to samples.tpch through the analysts group.", "source": ["0102-access.md"]}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access_tom", "value": "Tom was granted read access to samples.tpch through the analysts group. Tom's write access to the gold schema was denied (read-only for analysts).", "source": ["0102-access.md"], "reason": "Note 0102 records that Tom's gold schema write request was denied."}
+{"op": "skip", "source": ["0103-planning.md"], "reason": "Only undecided ideas and routine job runs. No decision."}
+{"op": "skip", "source": ["0104-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0105-run-log.md"], "reason": "Routine run log."}
+{"op": "skip", "source": ["0106-planning.md"], "reason": "Undecided ideas and routine job runs only."}
+{"op": "skip", "source": ["0107-one-off.md"], "reason": "One-off requests. No rule changes; the notes restate existing rules."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access_sofia", "value": "Sofia was granted read access to samples.tpch through the analysts group. Write access to the gold schema was denied for Dana and for Sofia (read-only for analysts).", "source": ["0108-standup.md"], "reason": "Note 0108 records that Sofia's gold schema write request was denied."}
+{"op": "skip", "source": ["0109-one-off.md"], "reason": "One-off requests. SHIP as express was not decided, so the current rule stands."}
+{"op": "add", "topic": "products", "key": "premium_brands", "value": "Premium brands: p_brand IN ('Brand#11','Brand#22').", "source": ["0110-product-premium-brands.md"]}

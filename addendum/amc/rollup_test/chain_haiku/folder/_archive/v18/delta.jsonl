@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0171-question.md"], "reason": "Q&A restating existing rules (customer region, gross margin follows net revenue); no new fact. Job timeout was a test query."}
+{"op": "skip", "source": ["0172-standup.md"], "reason": "Standup logistics, job runs and planning items with no business rule."}
+{"op": "skip", "source": ["0173-access.md"], "reason": "Dashboard secret rotation, read-only gold schema and samples.tpch access are already in the ledger. Fiscal-year slide fix needs no rule change."}
+{"op": "skip", "source": ["0174-run-log.md"], "reason": "Run log: cost, retries and row counts only. Test-query timeout is not a rule."}
+{"op": "skip", "source": ["0175-run-log.md"], "reason": "Run log. Top-10 nations ordering is already recorded in top_n_ranking."}
+{"op": "skip", "source": ["0176-run-log.md"], "reason": "Run log: auto-stop, retry and row-count checks. Nothing lasting."}
+{"op": "add", "topic": "priority_accounts", "key": "balance_9000_list", "value": "One-off marketing campaign list of customers with balance over 9,000 (2026-09-08). This does NOT define priority accounts. Priority account rule is priority_accounts.definition.", "source": ["0177-planning.md"]}
+{"op": "skip", "source": ["0178-one-off.md"], "reason": "Currency (no conversion), 3-decimal one-off audit report, fiscal-year slide fix and alert review; all already recorded or no rule change."}
+{"op": "skip", "source": ["0179-question.md"], "reason": "Repeat Q&A: AOV and gross margin pointers, customer region basis and ship vs order date difference are already in the ledger."}
+{"op": "update", "topic": "orders", "key": "large_order", "value": "Large order = order with o_totalprice over 350000 (SQL: o_totalprice > 350000). Decided 2026-09-11; replaces the old 300000 threshold. Use for every large-orders question.", "source": ["0180-sales-large-350k.md"], "reason": "Decision on 2026-09-11 raised the large order threshold from 300000 to 350000."}
+{"op": "skip", "source": ["0177-planning.md"], "reason": "Nightly job move to 2 AM is still under discussion; proposal.nightly_job_time stays as is. Balance list recorded as a one-off above."}

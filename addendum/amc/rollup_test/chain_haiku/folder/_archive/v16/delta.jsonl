@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0151-standup.md"], "reason": "Standup and job table only. Currency rule (no conversion, answer in dollars) is already recorded in other_rules.currency."}
+{"op": "skip", "source": ["0152-planning.md"], "reason": "Planning and backlog notes with no business rule. Job table only."}
+{"op": "skip", "source": ["0153-standup.md"], "reason": "One-time 3-decimal audit report. Already recorded in rounding_output.one_off_3_decimals; normal rounding unchanged."}
+{"op": "skip", "source": ["0154-planning.md"], "reason": "Nightly job 2 AM is still under discussion, so proposal.nightly_job_time stays as is. Region basis (customer's location) is already recorded in region_groups.region_basis."}
+{"op": "skip", "source": ["0155-planning.md"], "reason": "Planning notes and a test query timeout. No lasting rule or fact."}
+{"op": "skip", "source": ["0156-one-off.md"], "reason": "SHIP-as-express is still undecided (question.ship_as_express keeps current rule). Euro and 3-decimal requests restate existing rules. Calendar-vs-fiscal slide fix is explicitly no rule change."}
+{"op": "skip", "source": ["0157-standup.md"], "reason": "Standup and job table only. 3-decimal one-off already recorded."}
+{"op": "skip", "source": ["0158-run-log.md"], "reason": "Routine data quality and row-count checks. Nothing lasting to record."}
+{"op": "skip", "source": ["0159-access.md"], "reason": "Dashboard secret rotation is already in team_ops.dashboard_sp_rotation. Dana's samples.tpch access is via the analysts group, and Dana is already listed in access.samples_tpch. Gold schema read-only is already recorded in access.gold_schema."}
+{"op": "skip", "source": ["0160-run-log.md"], "reason": "Routine run log: DBU cost, retry, test-query timeout, auto-stop and audit review. No rule or lasting fact."}

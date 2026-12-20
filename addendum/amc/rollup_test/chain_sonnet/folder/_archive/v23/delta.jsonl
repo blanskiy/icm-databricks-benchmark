@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0221-run-log.md"], "reason": "Routine run log: job costs and statuses, no rule or decision."}
+{"op": "skip", "source": ["0222-access.md"], "reason": "Routine access items already covered by existing facts: write access to gold is denied, and Omar already has samples.tpch read access. No rule change."}
+{"op": "skip", "source": ["0223-one-off.md"], "reason": "One-off requests and an undecided SHIP question. The priority account, express and rounding rules are unchanged."}
+{"op": "skip", "source": ["0224-access.md"], "reason": "Routine access items already covered by existing facts: write access to gold is denied, and Ana already has samples.tpch read access. No rule change."}
+{"op": "skip", "source": ["0225-one-off.md"], "reason": "One-off requests and Q&A that restate existing rules (no currency conversion, customer region). No rule change."}
+{"op": "skip", "source": ["0226-standup.md"], "reason": "Routine standup with nothing lasting."}
+{"op": "skip", "source": ["0227-planning.md"], "reason": "Planning chatter and a one-off marketing list. The priority account rule is unchanged."}
+{"op": "skip", "source": ["0228-question.md"], "reason": "Q&A that restates existing rules. No change."}
+{"op": "skip", "source": ["0229-planning.md"], "reason": "Planning chatter with nothing lasting."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start", "source": ["0230-finance-fy-january-rejected.md"], "reason": "The 1 January fiscal-year proposal was rejected. The fiscal year still starts 1 April (fy_start is unchanged)."}
