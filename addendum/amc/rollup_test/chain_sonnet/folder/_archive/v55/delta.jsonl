@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0541-run-log.md"], "reason": "Routine run log. The 3-decimal audit report is one-time and the rounding rule is unchanged."}
+{"op": "skip", "source": ["0542-run-log.md"], "reason": "Routine run log with job stats and a test query timeout. No lasting rule."}
+{"op": "skip", "source": ["0543-planning.md"], "reason": "Planning ideas with no decisions. Dana's samples.tpch read grant is already covered by the access fact, and individual grant dates are not tracked."}
+{"op": "skip", "source": ["0544-question.md"], "reason": "User Q&A that points to existing definitions. No new rule."}
+{"op": "skip", "source": ["0545-planning.md"], "reason": "Planning chatter. The Egypt question was answered with 'follow the nation table as it is', so no rule changes."}
+{"op": "skip", "source": ["0546-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "skip", "source": ["0547-access.md"], "reason": "Priya's write denial and Tom's read grant match the existing access facts. Individual dates are not tracked."}
+{"op": "skip", "source": ["0548-question.md"], "reason": "User Q&A that restates existing rules (customer region, gross margin follows net revenue). No change."}
+{"op": "skip", "source": ["0549-run-log.md"], "reason": "Routine run log and data quality check passed. Nothing lasting."}
+{"op": "skip", "source": ["0550-planning.md"], "reason": "Planning ideas only. Tom's read grant is already covered by the access fact and individual dates are not tracked."}

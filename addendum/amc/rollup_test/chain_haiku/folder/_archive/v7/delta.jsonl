@@ -1,0 +1,10 @@
+{"op": "update", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes: AIR, REG AIR (SQL: l_shipmode IN ('AIR','REG AIR')). FOB is not express. SHIP is not express (open question, see question.ship_as_express).", "source": ["0070-sales-express-fob-revert.md"], "reason": "Note 0070 reverts the FOB express change from note 0045. Express is AIR and REG AIR only."}
+{"op": "skip", "source": ["0061-access.md"], "reason": "Routine access and job log. Read access to samples.tpch and denied gold-schema write are already in the ledger."}
+{"op": "skip", "source": ["0062-planning.md"], "reason": "Planning and job log only. No business rule or lasting fact."}
+{"op": "skip", "source": ["0063-standup.md"], "reason": "Standup and job log only. No business rule or lasting fact."}
+{"op": "skip", "source": ["0064-standup.md"], "reason": "Standup and job log. Denied gold-schema write is already recorded in access.gold_schema."}
+{"op": "skip", "source": ["0065-one-off.md"], "reason": "Restates facts already in the ledger: SHIP not express, Egypt group, balance list is not priority rule, no currency conversion, row counts routine."}
+{"op": "skip", "source": ["0066-run-log.md"], "reason": "Run log and routine retry. No lasting rule or fact."}
+{"op": "skip", "source": ["0067-run-log.md"], "reason": "Run log. No lasting rule or fact."}
+{"op": "skip", "source": ["0068-planning.md"], "reason": "Planning and job log only. No business rule or lasting fact."}
+{"op": "skip", "source": ["0069-planning.md"], "reason": "Planning and job log. Dashboard date-basis difference is already in other_rules.date_basis."}

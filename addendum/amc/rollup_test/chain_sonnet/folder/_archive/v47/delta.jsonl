@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0461-run-log.md"], "reason": "Routine run log: job statuses, a network-blip retry and a test query timeout. No rule or lasting fact."}
+{"op": "skip", "source": ["0462-access.md"], "reason": "Routine access requests. Sofia's write request was denied and Priya's read request was granted, which the existing gold_schema_access and samples_tpch_access facts already cover. The secret rotation is a one-time event."}
+{"op": "skip", "source": ["0463-run-log.md"], "reason": "Routine run log. Egypt stays as in the nation table, so there is no rule change."}
+{"op": "skip", "source": ["0464-one-off.md"], "reason": "One-off marketing list with a balance over 6,000 does not change the priority account rule. The currency rule is unchanged, and the data dictionary page is only an idea."}
+{"op": "skip", "source": ["0465-one-off.md"], "reason": "No decision on SHIP as express, so the current rule stays. The calendar vs fiscal year slide was fixed with no rule change. The one-off list with a balance over 4,000 and the euro request change nothing."}
+{"op": "skip", "source": ["0466-question.md"], "reason": "Q&A only: top 10 nations, gross margin follows net revenue, AOV pointer to metrics.md. No new rule."}
+{"op": "skip", "source": ["0467-planning.md"], "reason": "Planning ideas with no decisions: alerting review, forecast view, a possible 2 AM job move, a data dictionary page."}
+{"op": "skip", "source": ["0468-access.md"], "reason": "Routine access requests: Ana's read access was granted and Priya's write access was denied. Both are already covered by the existing access facts. The secret rotation is a one-time event."}
+{"op": "skip", "source": ["0469-access.md"], "reason": "Routine access requests: Ken's read access was granted and Sofia's write access was denied. Both are already covered by the existing access facts. The secret rotation is a one-time event."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 48 (was 40, 45 before that). Decided in note 0470.", "source": ["0470-ops-bulk-48.md"], "reason": "Note 0470 decides the bulk line threshold is now 48 or more, up from 40."}

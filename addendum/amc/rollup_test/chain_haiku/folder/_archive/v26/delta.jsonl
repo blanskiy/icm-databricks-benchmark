@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0251-run-log.md"], "reason": "Routine run log; gold-schema write denial is already recorded in team_ops access.gold_schema."}
+{"op": "skip", "source": ["0252-standup.md"], "reason": "Standup and job runs; dashboard secret rotation is already recorded in team_ops dashboard_sp_rotation."}
+{"op": "skip", "source": ["0253-access.md"], "reason": "Access requests and audit review; no new lasting fact. Gold-schema denial and samples.tpch grant already recorded."}
+{"op": "skip", "source": ["0254-standup.md"], "reason": "Standup and routine job runs with no lasting rule or fact."}
+{"op": "skip", "source": ["0255-question.md"], "reason": "Q&A restates existing rules: top_n_ranking, region_basis, gross_margin_basis, date_basis, and Tom's samples.tpch access already listed."}
+{"op": "skip", "source": ["0256-run-log.md"], "reason": "Routine run log. Calendar-vs-fiscal slide error was fixed with no rule change; fy_start is unchanged."}
+{"op": "skip", "source": ["0257-one-off.md"], "reason": "One-off 6,000 balance list does not define priority accounts (balance_6000_list already recorded). Egypt follows the nation table (egypt already recorded). Write denial already recorded."}
+{"op": "skip", "source": ["0258-run-log.md"], "reason": "Routine run log. Ship-vs-order date explanation is already covered by other_rules date_basis."}
+{"op": "skip", "source": ["0259-one-off.md"], "reason": "One-off 6,500 balance list does not define priority accounts. Egypt and currency rules already recorded (egypt, currency)."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line = line with l_quantity >= 40 (SQL: l_quantity >= 40). Decided 2027-01-01; replaces the old 45 threshold.", "source": ["0260-ops-bulk-40.md"], "reason": "Decision in 0260 sets bulk threshold to 40, replacing 45."}
+{"op": "drop", "topic": "lines", "key": "proposal.bulk_line_threshold", "source": ["0260-ops-bulk-40.md"], "reason": "Proposal to lower to 30 is decided: threshold is 40 per 0260, so the 30 proposal is superseded."}

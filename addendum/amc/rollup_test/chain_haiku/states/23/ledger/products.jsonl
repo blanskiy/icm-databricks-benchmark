@@ -1,0 +1,2 @@
+{"hash":"1e668d5e80b12343","id":"F0028","key":"small_part","source":["0100-product-small-parts.md"],"status":"active","topic":"products","value":"Small part = part with p_size <= 10 (SQL: p_size <= 10).","version":10}
+{"hash":"78a8799bd1be04db","id":"F0029","key":"premium_brand","source":["0110-product-premium-brands.md"],"status":"active","topic":"products","value":"Premium brand = part with p_brand IN ('Brand#11','Brand#22') (SQL: p_brand IN ('Brand#11','Brand#22')). Decided 2026-06-05.","version":11}

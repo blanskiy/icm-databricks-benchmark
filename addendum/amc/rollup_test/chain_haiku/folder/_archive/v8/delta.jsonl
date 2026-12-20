@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0071-planning.md"], "reason": "Routine planning and job table. Samples.tpch access is already recorded in team_ops; no new rule."}
+{"op": "skip", "source": ["0072-planning.md"], "reason": "Routine planning and job table. Nightly job move is undecided; no rule change."}
+{"op": "skip", "source": ["0073-one-off.md"], "reason": "One-off balance-over-4,000 list does not define priority accounts. Euro and SHIP points repeat existing rules (other_rules.currency, question.ship_as_express)."}
+{"op": "skip", "source": ["0074-access.md"], "reason": "Access requests and dashboard secret rotation are already in team_ops. Orders extract retry was a network blip."}
+{"op": "skip", "source": ["0075-question.md"], "reason": "Answers repeat existing rules: top_n_ranking, region_groups.region_basis, other_rules.date_basis, other_rules.gross_margin_basis."}
+{"op": "skip", "source": ["0076-one-off.md"], "reason": "Euro request, calendar-vs-fiscal slide fix (no rule change), one-off balance list, SHIP still undecided. Nothing new."}
+{"op": "skip", "source": ["0077-one-off.md"], "reason": "One-off balance-over-9,000 list, one-time 3-decimal audit report (normal rounding unchanged), and repeated gross margin answer. Nothing new."}
+{"op": "skip", "source": ["0078-run-log.md"], "reason": "Run log: row count checks, a test query timeout, DQ pass and cost note. No lasting business rule."}
+{"op": "skip", "source": ["0079-access.md"], "reason": "Write access to gold schema denied again (already in team_ops.access.gold_schema). Secret rotation already recorded."}
+{"op": "add", "topic": "orders", "key": "urgent_order", "value": "Urgent order = order with o_orderpriority = '1-URGENT' (SQL: o_orderpriority = '1-URGENT'). No other o_orderpriority value counts as urgent.", "source": ["0080-service-urgent-orders.md"]}

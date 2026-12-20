@@ -1,0 +1,11 @@
+{"op": "add", "topic": "team_ops", "key": "gold_schema_access", "value": "Analysts have read-only access to the gold schema. Write access was requested and denied.", "source": ["0011-standup.md"]}
+{"op": "skip", "source": ["0012-one-off.md"], "reason": "One-off requests and job runs only. The Egypt answer, the balance list, the 3-decimal report and the SHIP question change no rule."}
+{"op": "add", "topic": "other_rules", "key": "currency", "value": "Do not convert currency. Report revenue in dollars.", "source": ["0013-one-off.md"]}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana has read access to samples.tpch through the analysts group.", "source": ["0013-one-off.md"]}
+{"op": "skip", "source": ["0014-run-log.md"], "reason": "Routine run log. SHIP question had no decision."}
+{"op": "skip", "source": ["0015-run-log.md"], "reason": "Routine run log. Secret rotation is not a lasting fact."}
+{"op": "skip", "source": ["0016-run-log.md"], "reason": "Routine run log and an AOV question answered from metrics.md."}
+{"op": "skip", "source": ["0017-one-off.md"], "reason": "One-off requests only. No rule change."}
+{"op": "add", "topic": "other_rules", "key": "region_is_customer", "value": "Region is the customer's region, not the supplier's.", "source": ["0018-question.md"]}
+{"op": "skip", "source": ["0019-one-off.md"], "reason": "One-off requests and job runs. No rule change."}
+{"op": "add", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 300000. Use for all large-order questions.", "source": ["0020-sales-large-orders.md"]}

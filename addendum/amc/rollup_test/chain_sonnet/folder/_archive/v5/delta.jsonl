@@ -1,0 +1,8 @@
+{"op": "skip", "source": ["0041-run-log.md"], "reason": "Routine run log: job runs, warehouse auto-stop and secret rotation. No lasting rule."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia and Ken have read access to samples.tpch through the analysts group.", "source": ["0042-access.md", "0044-access.md", "0047-access.md"], "reason": "Ana, Mia and Ken were granted read access through the analysts group."}
+{"op": "skip", "source": ["0043-planning.md"], "reason": "Only undecided plans and backlog grooming. The Egypt answer just says to follow the nation table as it is, so no rule change."}
+{"op": "add", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes: AIR, REG AIR, FOB (l_shipmode IN ('AIR','REG AIR','FOB')). SHIP is not express.", "source": ["0045-sales-express-fob.md", "0049-one-off.md"]}
+{"op": "skip", "source": ["0046-run-log.md"], "reason": "Routine run log and a data dictionary idea. No rule."}
+{"op": "skip", "source": ["0048-question.md"], "reason": "User Q&A that restates existing rules. Nothing new."}
+{"op": "skip", "source": ["0049-one-off.md"], "reason": "One-off marketing list with no effect on the priority rule. SHIP as express was not decided. The fiscal-year/calendar-year slide fix is not a rule change."}
+{"op": "add", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY and JAPAN. Use the customer's nation (not the supplier's) for core market questions.", "source": ["0050-strategy-core-markets.md"]}

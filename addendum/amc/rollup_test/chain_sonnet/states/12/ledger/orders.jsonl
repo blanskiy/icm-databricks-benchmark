@@ -1,0 +1,2 @@
+{"hash":"5d1ce68fbebdefd2","id":"F0005","key":"large_order","source":["0020-sales-large-orders.md"],"status":"active","topic":"orders","value":"Large order: o_totalprice > 300000. Use for all large-order questions.","version":2}
+{"hash":"314d788e36f69551","id":"F0017","key":"urgent_order","source":["0080-service-urgent-orders.md"],"status":"active","topic":"orders","value":"Urgent order: o_orderpriority = '1-URGENT'. No other priority counts.","version":8}

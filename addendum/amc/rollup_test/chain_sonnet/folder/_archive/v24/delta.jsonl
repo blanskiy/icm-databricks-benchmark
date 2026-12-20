@@ -1,0 +1,10 @@
+{"op": "update", "topic": "team_ops", "key": "gold_schema_access", "value": "Analysts have read-only access to the gold schema. Write access requests are always denied. Denied so far: Ken (2026-05-19, 2026-08-13, 2026-09-14, 2026-11-05), Dana (2026-05-20, 2026-10-27), Tom (2026-05-26, 2026-08-17, 2026-10-14, 2026-10-19), Sofia (2026-06-03, 2026-08-26, 2026-08-27), Ana (2026-07-01, 2026-10-16), Omar (2026-07-02, 2026-10-07), Priya (2026-07-28, 2026-09-25, 2026-10-12), Mia (2026-09-02, 2026-10-05, 2026-11-23), Lee (2026-09-21, 2026-10-22), Raj 2026-10-21.", "source": ["0231-planning.md"], "reason": "Mia asked for gold schema write access again on 2026-11-23 and was denied."}
+{"op": "skip", "source": ["0232-one-off.md"], "reason": "One-off 3-decimal report, slide fix and an undecided SHIP-as-express question. No rule changes."}
+{"op": "skip", "source": ["0233-question.md"], "reason": "User Q&A that restates existing rules, plus routine job runs."}
+{"op": "skip", "source": ["0234-run-log.md"], "reason": "Routine run log. No lasting facts."}
+{"op": "skip", "source": ["0235-standup.md"], "reason": "Routine standup. No lasting facts."}
+{"op": "skip", "source": ["0236-planning.md"], "reason": "Routine planning chatter with no decisions."}
+{"op": "skip", "source": ["0237-planning.md"], "reason": "Routine planning with no decisions."}
+{"op": "skip", "source": ["0238-one-off.md"], "reason": "One-off requests. Priority rule unchanged and Egypt follows the nation table. No rule change."}
+{"op": "skip", "source": ["0239-one-off.md"], "reason": "Currency rule is already in the ledger. One-off list and rounding report change no rules."}
+{"op": "skip", "source": ["0240-planning.md"], "reason": "Routine planning. The one-time 3-decimal report does not change the rounding rule."}

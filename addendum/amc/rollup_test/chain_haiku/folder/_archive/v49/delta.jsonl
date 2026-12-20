@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0481-question.md"], "reason": "Restates existing rules (gross margin follows net revenue, top-N ordering, customer region basis). Job-run table has no lasting fact."}
+{"op": "skip", "source": ["0482-standup.md"], "reason": "Team logistics and job runs only. No business rule or lasting fact."}
+{"op": "skip", "source": ["0483-run-log.md"], "reason": "Routine run log, DQ pass and job costs. No rule change."}
+{"op": "skip", "source": ["0484-question.md"], "reason": "Restates existing rules (AOV is defined in metrics.md, gross margin follows net revenue, ship vs order date basis). No new fact."}
+{"op": "skip", "source": ["0485-question.md"], "reason": "Restates existing rules (top-N ordering, ship vs order date basis). No new fact."}
+{"op": "skip", "source": ["0486-one-off.md"], "reason": "Reconfirms existing rules: no currency conversion, 9000 list is one-off, SHIP not express, 3-decimal audit is one-time, Egypt follows nation table, top-N ordering. No rule change."}
+{"op": "skip", "source": ["0487-standup.md"], "reason": "Standup logistics and a restated dashboard date-basis question. No lasting fact."}
+{"op": "skip", "source": ["0488-standup.md"], "reason": "Standup logistics. Gold schema write denial is already recorded in access.gold_schema."}
+{"op": "skip", "source": ["0489-question.md"], "reason": "Restates existing rules (top-N ordering, ship vs order date basis, AOV definition). No new fact."}
+{"op": "update", "topic": "products", "key": "premium_brand", "value": "Premium brand = part with p_brand IN ('Brand#11','Brand#22','Brand#33') (SQL: p_brand IN ('Brand#11','Brand#22','Brand#33')). Brand#33 added 2027-11-19; was Brand#11 and Brand#22 only.", "source": ["0490-product-premium-33.md"], "reason": "Decision on 2027-11-19 (Ana and Raj): Brand#33 is now a premium brand."}

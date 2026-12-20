@@ -1,0 +1,1 @@
+{"hash":"f0f6ca3744d4d71c","id":"F0021","key":"core_markets","source":["0050-strategy-core-markets.md"],"status":"active","topic":"markets","value":"Core markets = customer nation IN ('UNITED STATES','GERMANY','JAPAN'). Core market questions use the customer's nation.","version":5}

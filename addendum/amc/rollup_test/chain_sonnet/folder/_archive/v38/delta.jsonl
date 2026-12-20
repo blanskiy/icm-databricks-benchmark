@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0371-run-log.md"], "reason": "Routine run log: job runs, DBU cost, a test query timeout and a network-blip retry. No rule or lasting fact."}
+{"op": "skip", "source": ["0372-standup.md"], "reason": "Routine standup: job table, a laptop question sent to IT, dashboard layout work. Nothing lasting."}
+{"op": "skip", "source": ["0373-planning.md"], "reason": "Planning chatter: a forecast view with no dates, a possible 2 AM job move still to be discussed. No decision."}
+{"op": "skip", "source": ["0374-question.md"], "reason": "User Q&A that restates existing rules (region is the customer's, gross margin follows net revenue). No rule change."}
+{"op": "skip", "source": ["0375-one-off.md"], "reason": "One-off 3-decimal audit report, with the normal rounding rule unchanged. Currency and fiscal-year rules are restated, not changed. Egypt follows the nation table. Nothing new."}
+{"op": "skip", "source": ["0376-question.md"], "reason": "Q&A restating existing rules. The 2 AM job move is only to be discussed, not decided."}
+{"op": "skip", "source": ["0377-question.md"], "reason": "Q&A, an owner-tag reminder and job runs. No rule change."}
+{"op": "skip", "source": ["0378-standup.md"], "reason": "Routine standup: coverage, a 15-minute standup agreement, a reminder and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0379-run-log.md"], "reason": "Routine run log: row counts match, DBU cost, a test query timeout, a retry and a data dictionary idea. No rule change."}
+{"op": "skip", "source": ["0380-accounts-vip-campaign.md"], "reason": "One-off campaign list using HOUSEHOLD customers over 6,000. The VIP rule (c_acctbal > 9000) is explicitly unchanged."}

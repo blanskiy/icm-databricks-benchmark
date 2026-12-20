@@ -1,0 +1,10 @@
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets = customer nation IN ('UNITED STATES','GERMANY','JAPAN','CHINA'). Core market questions use the customer's nation. INDIA is not core.", "source": ["0200-strategy-core-china.md"], "reason": "Decision 2026-10-09: CHINA joins the core markets."}
+{"op": "skip", "source": ["0191-one-off.md"], "reason": "Ad hoc Q&A and job runs; restates existing rules (SHIP not express, fiscal year, one-off 3-decimal report, no currency conversion, Egypt, ship vs order date). Nothing new."}
+{"op": "skip", "source": ["0192-one-off.md"], "reason": "Ad hoc Q&A and job runs; restates existing rules already in the ledger. Nothing new."}
+{"op": "skip", "source": ["0193-standup.md"], "reason": "Team logistics and job runs only; no business rule or lasting team fact."}
+{"op": "skip", "source": ["0194-question.md"], "reason": "User Q&A restating region, top-N, gross margin, and date-basis rules already in the ledger. Nothing new."}
+{"op": "skip", "source": ["0195-marketing-core-list.md"], "reason": "One-off marketing list (includes INDIA). Explicitly does not change the core markets rule; not a definition."}
+{"op": "skip", "source": ["0196-access.md"], "reason": "Read access via analysts group (Ken) is already reflected in access.samples_tpch; gold write denial and secret rotation already recorded."}
+{"op": "skip", "source": ["0197-planning.md"], "reason": "Nightly 2 AM move is still under discussion; proposal.nightly_job_time stays as is. Other items are not rules."}
+{"op": "skip", "source": ["0198-access.md"], "reason": "Access grants and denials, secret rotation already recorded; nightly job run stats are routine."}
+{"op": "skip", "source": ["0199-standup.md"], "reason": "Standup, coverage notes, and job runs; secret rotation already recorded. No lasting rule."}

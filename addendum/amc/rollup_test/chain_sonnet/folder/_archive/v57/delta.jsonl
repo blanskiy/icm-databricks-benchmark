@@ -1,0 +1,10 @@
+{"op":"skip","source":["0561-one-off.md"],"reason":"One-off requests only. The 3-decimal audit report, the SHIP question (no decision), the balance-over-4,000 list and the Egypt question change no rules. The job table is routine."}
+{"op":"skip","source":["0562-planning.md"],"reason":"Planning chatter with no decisions, plus a routine job table."}
+{"op":"skip","source":["0563-planning.md"],"reason":"Ideas and open discussion only (data dictionary, 2 AM job move not decided). Nothing lasting."}
+{"op":"skip","source":["0564-access.md"],"reason":"Omar's read grant and Sofia's write denial already follow the standing rules in samples_tpch_access and gold_schema_access. Individual dates are no longer tracked."}
+{"op":"skip","source":["0565-access.md"],"reason":"Dana's write denial and Raj's read grant already follow the standing access rules. Individual dates are no longer tracked. The top 10 answer is a one-off."}
+{"op":"skip","source":["0566-standup.md"],"reason":"Routine standup with no rule changes."}
+{"op":"skip","source":["0567-standup.md"],"reason":"Routine standup. Tom's read grant already follows the standing access rule."}
+{"op":"skip","source":["0568-question.md"],"reason":"User Q&A that restates existing rules (gross margin follows net revenue). Dana's read grant already follows the standing rule."}
+{"op":"skip","source":["0569-question.md"],"reason":"User Q&A that restates existing rules (customer's region, gross margin follows net revenue). Nothing new."}
+{"op":"skip","source":["0570-standup.md"],"reason":"Routine standup. Tom's read grant already follows the standing access rule."}

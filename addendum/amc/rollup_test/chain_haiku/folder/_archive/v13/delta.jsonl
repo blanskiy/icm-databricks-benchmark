@@ -1,0 +1,12 @@
+{"op": "skip", "source": ["0121-question.md"], "reason": "Restates existing rules (top-N ties, gross margin follows net revenue, customer region, analysts read access). Job run table is operational noise."}
+{"op": "skip", "source": ["0122-question.md"], "reason": "Restates existing rules (region, gross margin, top-N, no currency conversion). AOV answer points to metrics.md, which is not in these notes, so no definition can be recorded. Job table is noise."}
+{"op": "skip", "source": ["0123-standup.md"], "reason": "Standup logistics and job runs only. No lasting business rule or team fact."}
+{"op": "skip", "source": ["0124-run-log.md"], "reason": "Routine run log: warehouse auto-stop, DBU cost, passed data quality checks. Nothing lasting."}
+{"op": "skip", "source": ["0125-standup.md"], "reason": "Routine standup and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0126-run-log.md"], "reason": "Routine run log: a one-time retry from a network blip, auto-stop, passed checks. The data dictionary idea is not decided."}
+{"op": "add", "topic": "team_ops", "key": "proposal.nightly_job_time", "value": "Proposal (not decided): move the nightly job to 2 AM. Under discussion. Keep the current schedule until a note decides it.", "source": ["0127-question.md"]}
+{"op": "skip", "source": ["0127-question.md"], "reason": "Other content restates existing rules (gross margin, top-N, date basis). Only the 2 AM proposal was recorded, as a proposal key."}
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar, Ken, Mia, Tom, Raj). Raj granted 2026-07-01.", "source": ["0128-access.md"], "reason": "Raj was granted read access through the analysts group on 2026-07-01, so he is now a member."}
+{"op": "skip", "source": ["0128-access.md"], "reason": "Other items are already in the ledger: gold schema write denied, dashboard secret rotated. Job table is noise."}
+{"op": "skip", "source": ["0129-access.md"], "reason": "Already in the ledger: dashboard secret rotation, Omar's gold schema write denial, Sofia's samples.tpch access (already listed). Job table is noise."}
+{"op": "add", "topic": "customers", "key": "vip_customer", "value": "VIP customer = customer with c_mktsegment = 'HOUSEHOLD' AND c_acctbal > 9000 (SQL: c_mktsegment = 'HOUSEHOLD' AND c_acctbal > 9000). Stable; no change planned.", "source": ["0130-accounts-vip.md"]}

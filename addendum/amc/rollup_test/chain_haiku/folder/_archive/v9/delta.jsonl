@@ -1,0 +1,10 @@
+{"op": "add", "topic": "priority_accounts", "key": "definition", "value": "Priority account = customer with c_acctbal > 7000 (SQL: c_acctbal > 7000) AND c_mktsegment IN ('BUILDING','MACHINERY'). Decided 2026-05-08; replaces the old 5000 threshold.", "source": ["0090-accounts-priority-7000.md"]}
+{"op": "skip", "source": ["0081-planning.md"], "reason": "Meeting notes, job runs and a data dictionary idea (not decided). Top-10 ordering rule already in other_rules.top_n_ranking."}
+{"op": "skip", "source": ["0082-one-off.md"], "reason": "Euro request, 3-decimal audit report, SHIP-as-express question, 6,500 one-off list and date-basis explanation are all already recorded. No new rule."}
+{"op": "skip", "source": ["0083-run-log.md"], "reason": "Retries, row counts and DBU notes are routine. Customer-based region rule already in region_groups.region_basis."}
+{"op": "skip", "source": ["0084-standup.md"], "reason": "Standup and staffing notes. Calendar-vs-fiscal slide fix explicitly has no rule change."}
+{"op": "skip", "source": ["0085-standup.md"], "reason": "Standup, demo scheduling and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0086-one-off.md"], "reason": "Repeats of the 6,500 one-off list, 3-decimal audit sample, calendar-year slide, Egypt and currency answers. All already recorded; no rule change."}
+{"op": "skip", "source": ["0087-run-log.md"], "reason": "Warehouse auto-stop, DBU cost, timeout and row-count notes are operational. Egypt rule already recorded."}
+{"op": "skip", "source": ["0088-one-off.md"], "reason": "Egypt, calendar-year slide, 3-decimal audit sample and customer-region answers are already recorded. No new rule."}
+{"op": "skip", "source": ["0089-standup.md"], "reason": "Staffing and demo scheduling. Gross margin following net revenue is already in other_rules.gross_margin_basis."}

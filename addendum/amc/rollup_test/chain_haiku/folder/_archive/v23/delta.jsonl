@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0221-run-log.md"], "reason": "Routine run log: job costs, warehouse auto-stop, DQ check. No business rule."}
+{"op": "skip", "source": ["0222-access.md"], "reason": "Access and rotation facts already recorded (dashboard_sp_rotation, access.gold_schema, access.samples_tpch). 2 AM job time is still an undecided proposal (proposal.nightly_job_time)."}
+{"op": "skip", "source": ["0223-one-off.md"], "reason": "Restates existing facts: balance_4000_list is a one-off list and does not define priority accounts; SHIP express stays undecided; one-time 3-decimal audit report does not change rounding."}
+{"op": "skip", "source": ["0224-access.md"], "reason": "Access facts already recorded. Top-10 nation ranking already covered by top_n_ranking."}
+{"op": "skip", "source": ["0225-one-off.md"], "reason": "Restates existing rules: one-off 3-decimal report, Egypt follows nation table (egypt), no currency conversion (currency), region from customer (region_basis). Slide fix is not a rule change."}
+{"op": "skip", "source": ["0226-standup.md"], "reason": "Team logistics. Ship-date vs order-date difference already recorded in date_basis; top-10 rule already recorded."}
+{"op": "skip", "source": ["0227-planning.md"], "reason": "Planning only. 2 AM job stays a proposal; 9000 marketing list is one-off and already recorded (balance_9000_list_nov2026 does not define priority accounts)."}
+{"op": "skip", "source": ["0228-question.md"], "reason": "Q&A restating existing rules: gross margin follows net revenue (other_rules.gross_margin_basis), region basis, Egypt, top-10, date basis. AOV definition is not stated in the note, so nothing to record."}
+{"op": "skip", "source": ["0229-planning.md"], "reason": "Planning only. Forecast view has no dates. 2 AM job stays a proposal. Gross margin follows net revenue (already recorded)."}
+{"op": "drop", "topic": "fiscal_year", "key": "proposal.fy_start", "source": ["0230-finance-fy-january-rejected.md"], "reason": "Proposal to move fiscal year start to 1 January was rejected. Fiscal year still starts 1 April (fy_start unchanged)."}

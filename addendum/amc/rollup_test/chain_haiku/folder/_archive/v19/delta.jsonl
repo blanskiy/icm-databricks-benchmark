@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0181-run-log.md"], "reason": "Job run stats and an access denial already recorded (access.gold_schema). Nothing new."}
+{"op": "skip", "source": ["0182-planning.md"], "reason": "Region basis (customer location) already recorded in region_basis. Other items are meeting logistics."}
+{"op": "skip", "source": ["0183-planning.md"], "reason": "Meeting logistics and job stats only. No business rule or access change."}
+{"op": "skip", "source": ["0184-planning.md"], "reason": "2 AM nightly job move is still under discussion, not decided. Existing proposal.nightly_job_time stays as is."}
+{"op": "skip", "source": ["0185-standup.md"], "reason": "Demo date, laptop policy, SQL style guide and job cost. Nothing lasting for the ledger."}
+{"op": "skip", "source": ["0186-access.md"], "reason": "Gold schema denial, samples.tpch grant and dashboard secret rotation are already recorded. AOV answer points to metrics.md, which has no content in this note."}
+{"op": "skip", "source": ["0187-run-log.md"], "reason": "Job stats and retry notes. Gross margin follows net revenue, already recorded in gross_margin_basis."}
+{"op": "skip", "source": ["0188-question.md"], "reason": "Q&A that restates existing rules: date_basis, gross_margin_basis, and AOV pointer to metrics.md. No new rule."}
+{"op": "skip", "source": ["0189-run-log.md"], "reason": "Job stats, backlog count and retry note. Nothing lasting."}
+{"op": "skip", "source": ["0190-access.md"], "reason": "Gold schema denial, samples.tpch grant (Raj already listed in access.samples_tpch) and secret rotation already recorded. Nothing new."}

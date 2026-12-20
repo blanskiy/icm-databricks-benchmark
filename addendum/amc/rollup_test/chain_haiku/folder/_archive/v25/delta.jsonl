@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0241-one-off.md"], "reason": "Ad hoc repeats of existing rules (dollars, SHIP not express, Egypt, 3-decimal one-off, 9000 one-off list) and job stats. No new lasting rule."}
+{"op": "skip", "source": ["0242-standup.md"], "reason": "Standup logistics and job stats. Nothing lasting."}
+{"op": "skip", "source": ["0243-one-off.md"], "reason": "Repeats existing rules (calendar vs fiscal year, 3-decimal one-off, SHIP, euros, Egypt). Job stats only."}
+{"op": "skip", "source": ["0244-planning.md"], "reason": "2 AM nightly job move is still under discussion, already tracked as proposal.nightly_job_time. Rest is planning and job stats."}
+{"op": "skip", "source": ["0245-run-log.md"], "reason": "Run log and job stats. No rule or access change."}
+{"op": "skip", "source": ["0246-access.md"], "reason": "samples.tpch read access (Raj) and dashboard secret rotation are already recorded in team_ops. No new fact."}
+{"op": "skip", "source": ["0247-one-off.md"], "reason": "One-off 4,000 balance list does not define priority accounts (already covered by priority_accounts.definition). Repeats existing rules and job stats."}
+{"op": "skip", "source": ["0248-question.md"], "reason": "Q&A that restates existing rules (ship-date vs order-date basis, top-N ties, gross margin follows net revenue, AOV). No new rule."}
+{"op": "skip", "source": ["0249-run-log.md"], "reason": "Run log and data quality check. Nothing lasting."}
+{"op": "update", "topic": "express_shipping", "key": "express_modes", "value": "Express ship modes: AIR only (SQL: l_shipmode = 'AIR'). REG AIR is NOT express (standard). FOB is not express. SHIP is not express (open question, see question.ship_as_express).", "source": ["0250-sales-express-air-only.md"], "reason": "Sales decided 2026-12-18 that express shipping is AIR only; REG AIR moves to standard."}

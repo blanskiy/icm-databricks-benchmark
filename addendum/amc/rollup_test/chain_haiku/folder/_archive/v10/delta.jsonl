@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0091-run-log.md"], "reason": "Run log: row counts, job runs, retries and DBU costs. Ship vs order date basis is already in other_rules.date_basis. Nothing new."}
+{"op": "skip", "source": ["0092-question.md"], "reason": "Q&A repeats existing rules: gross margin follows net revenue, region is the customer's, ship vs order date. AOV definition lives in metrics.md, which is not in this folder, so nothing to record."}
+{"op": "skip", "source": ["0093-question.md"], "reason": "Repeats existing rules: gross margin follows net revenue, top-N ordering with ties by key. Job runs only."}
+{"op": "skip", "source": ["0094-question.md"], "reason": "Repeats existing rules: gross margin follows net revenue, ship vs order date, top-N ordering. Job runs only."}
+{"op": "skip", "source": ["0095-access.md"], "reason": "Dashboard service principal rotation and samples.tpch read access are already recorded in team_ops. Audit review and data dictionary idea are not lasting rules."}
+{"op": "skip", "source": ["0096-standup.md"], "reason": "Standup logistics, scheduling and coverage. No business rule or lasting fact."}
+{"op": "skip", "source": ["0097-access.md"], "reason": "Gold schema read-only and samples.tpch access are already recorded. Forecast view has no dates yet. Service principal rotation already recorded."}
+{"op": "skip", "source": ["0098-access.md"], "reason": "Gold schema write denial and samples.tpch grant already recorded. Calendar-vs-fiscal year slide was fixed with no rule change. Rotation already recorded."}
+{"op": "skip", "source": ["0099-standup.md"], "reason": "Standup logistics, coverage and warehouse auto-stop. No business rule or lasting fact."}
+{"op": "add", "topic": "products", "key": "small_part", "value": "Small part = part with p_size <= 10 (SQL: p_size <= 10).", "source": ["0100-product-small-parts.md"]}

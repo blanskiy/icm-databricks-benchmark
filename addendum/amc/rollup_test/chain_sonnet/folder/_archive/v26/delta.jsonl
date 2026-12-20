@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0251-run-log.md"], "reason": "Routine run log. The gold write-access denial repeats the standing read-only rule already in the ledger."}
+{"op": "skip", "source": ["0252-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0253-access.md"], "reason": "Routine access events. The write denial and the samples.tpch grant are already covered by the standing access rules."}
+{"op": "skip", "source": ["0254-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0255-question.md"], "reason": "Routine Q&A that restates existing rules (customer region, net revenue). Tom's samples.tpch grant is already covered."}
+{"op": "skip", "source": ["0256-run-log.md"], "reason": "Routine run log. The calendar-year slide fix did not change any rule."}
+{"op": "skip", "source": ["0257-one-off.md"], "reason": "One-off marketing list that does not change the priority account rule. The Egypt answer defers to the nation table, and the gold write denial is routine."}
+{"op": "skip", "source": ["0258-run-log.md"], "reason": "Routine run log, nothing lasting."}
+{"op": "skip", "source": ["0259-one-off.md"], "reason": "One-off marketing list that does not change any rule. The no-currency-conversion rule is already in the ledger."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 40 (was 45). Decided in note 0260.", "source": ["0260-ops-bulk-40.md"], "reason": "Note 0260 decided the bulk threshold is 40, lowered from 45."}
+{"op": "drop", "topic": "lines", "key": "proposal.bulk_threshold", "source": ["0260-ops-bulk-40.md"], "reason": "The proposal to lower the threshold to 30 is settled. The decision is 40, recorded in bulk_line."}

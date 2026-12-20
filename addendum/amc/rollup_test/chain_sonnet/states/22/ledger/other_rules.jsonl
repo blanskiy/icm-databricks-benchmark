@@ -1,0 +1,2 @@
+{"hash":"46202a61bb9f514a","id":"F0002","key":"currency","source":["0013-one-off.md"],"status":"active","topic":"other_rules","value":"Do not convert currency. Report revenue in dollars.","version":2}
+{"hash":"ad6f1ee10ed4eb7f","id":"F0004","key":"region_is_customer","source":["0018-question.md"],"status":"active","topic":"other_rules","value":"Region is the customer's region, not the supplier's.","version":2}

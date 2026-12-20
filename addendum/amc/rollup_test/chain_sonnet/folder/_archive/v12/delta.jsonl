@@ -1,0 +1,9 @@
+{"op": "skip", "source": ["0111-planning.md"], "reason": "Planning chatter and job runs. The balance over 6,000 list is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0112-question.md"], "reason": "User Q&A, staffing and job runs. No new rule."}
+{"op": "skip", "source": ["0113-run-log.md"], "reason": "Routine run log with nothing lasting."}
+{"op": "skip", "source": ["0114-standup.md"], "reason": "Routine standup with job runs and a secret rotation. Nothing lasting."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia and Tom have read access to samples.tpch through the analysts group. Ken's request was granted on 2026-03-30 (re-confirmed 2026-06-12). Tom's request was granted on 2026-05-15, Mia's on 2026-05-19 (re-confirmed), Sofia's on 2026-05-20 and Ana's on 2026-05-26 (re-confirmed). Omar's request was granted on 2026-06-17.", "source": ["0115-access.md", "0118-one-off.md"], "reason": "Ken's access re-confirmed on 2026-06-12 and Omar's request granted on 2026-06-17."}
+{"op": "skip", "source": ["0116-planning.md"], "reason": "Planning chatter and job runs. Nothing decided."}
+{"op": "skip", "source": ["0117-planning.md"], "reason": "Planning chatter and job runs. Nothing decided."}
+{"op": "add", "topic": "region_groups", "key": "emea_africa", "value": "EMEA = EUROPE and MIDDLE EAST only. AFRICA is its own region group, named Africa (it is no longer part of EMEA).", "source": ["0120-regional-emea-africa.md"]}
+{"op": "skip", "source": ["0119-run-log.md"], "reason": "Routine run log with nothing lasting."}

@@ -1,0 +1,1 @@
+{"hash":"9d65d21ff075902e","id":"F0018","key":"priority_account_rule","source":["0090-accounts-priority-7000.md"],"status":"active","topic":"priority_accounts","value":"Priority account: c_acctbal > 7000 AND c_mktsegment IN ('BUILDING','MACHINERY'). The balance threshold was 5,000 before and is now 7,000.","version":9}

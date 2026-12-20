@@ -1,0 +1,9 @@
+{"op": "update", "topic": "team_ops", "key": "access.samples_tpch", "value": "Read access to samples.tpch is granted through the analysts group (Ana, Priya, Sofia, Dana, Lee, Omar, Ken, Mia, Tom, Raj). Raj granted 2026-07-01. Lee granted 2027-01-19. Priya granted 2027-01-27.", "source": ["0272-access.md", "0278-access.md"], "reason": "Read access granted to Lee (0272) and Priya (0278) through the analysts group."}
+{"op": "skip", "source": ["0271-standup.md"], "reason": "Standup with routine reminders, job run stats and an unrelated laptop policy question. No lasting rule or fact."}
+{"op": "skip", "source": ["0273-standup.md"], "reason": "Standup with pairing, meeting length, coverage and demo scheduling. Dashboard secret rotation already recorded. No lasting rule."}
+{"op": "skip", "source": ["0274-run-log.md"], "reason": "Run log with job costs, a passing data quality check and a repeated secret rotation already recorded. No lasting rule."}
+{"op": "skip", "source": ["0275-pricing-discount-claim.md"], "reason": "A dashboard bug using l_discount >= 0.05 was fixed. The discounted line rule (l_discount >= 0.08) did not change, so the ledger is already correct."}
+{"op": "skip", "source": ["0276-run-log.md"], "reason": "Run log: a retry, a test query timeout and a calendar-vs-fiscal-year slide fix. The note states no rule change."}
+{"op": "skip", "source": ["0277-question.md"], "reason": "Q&A restating existing rules: ship vs order date basis, top-10 ordering with key tie-break, and gross margin following net revenue. All already recorded."}
+{"op": "skip", "source": ["0279-standup.md"], "reason": "Standup with pairing, coverage and a laptop policy question sent to IT. No lasting rule."}
+{"op": "skip", "source": ["0280-question.md"], "reason": "Q&A restating existing rules (gross margin, date basis, top 10 nations). The AOV definition is only referenced to metrics.md and is not stated here. Gold-schema write denial is already recorded."}

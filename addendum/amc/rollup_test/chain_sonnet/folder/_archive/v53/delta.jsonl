@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0521-standup.md"], "reason": "Routine standup and job runs. The ship date vs order date dashboard question was explained and sets no rule."}
+{"op": "skip", "source": ["0522-run-log.md"], "reason": "Routine run log: row counts, job cost and job runs. No rule change."}
+{"op": "skip", "source": ["0523-one-off.md"], "reason": "One-off requests only. Currency is still not converted (already in ledger), SHIP is not express (no decision), the 6,500 balance list is a one-off, and the 3-decimal report is a one-off. No rule changes."}
+{"op": "skip", "source": ["0524-planning.md"], "reason": "Planning chatter with no decisions: backlog, alert thresholds, a possible 2 AM job move, a data dictionary idea and a forecast view."}
+{"op": "skip", "source": ["0525-run-log.md"], "reason": "Routine run log with warehouse auto-stop, job cost and a test query timeout. Nothing lasting."}
+{"op": "skip", "source": ["0526-standup.md"], "reason": "Routine standup: coverage, a style guide pairing and a laptop policy question sent to IT. No rule change."}
+{"op": "skip", "source": ["0527-access.md"], "reason": "Routine access: Sofia's read grant and Mia's write denial match the existing access facts, and individual dates are no longer tracked. The Egypt question was answered with 'follow the nation table', so no rule change."}
+{"op": "skip", "source": ["0528-access.md"], "reason": "Routine access: Ken's read grant and Priya's write denial match the existing access facts, and individual dates are no longer tracked. The service principal rotation is routine."}
+{"op": "skip", "source": ["0529-planning.md"], "reason": "Planning chatter with no decisions. The AOV question was answered from metrics.md."}
+{"op": "skip", "source": ["0530-access.md"], "reason": "Routine access: Mia's write denial matches the existing gold schema fact, and the service principal rotation is routine. The gross margin answer just points to net revenue and metrics.md, so no new rule."}

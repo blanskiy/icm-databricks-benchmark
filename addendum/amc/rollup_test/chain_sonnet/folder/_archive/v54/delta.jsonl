@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0531-access.md"], "reason": "Routine access requests: read granted, write denied, as the existing rules already say. Individual dates are no longer tracked. Job log only."}
+{"op": "skip", "source": ["0532-standup.md"], "reason": "Routine standup. The SHIP-as-express question had no decision, so the current rule stays."}
+{"op": "skip", "source": ["0533-run-log.md"], "reason": "Run log and job stats only. No rule changes."}
+{"op": "skip", "source": ["0534-one-off.md"], "reason": "One-off list and requests. The priority rule, the no-currency-conversion rule and the fiscal year rule are unchanged."}
+{"op": "skip", "source": ["0535-access.md"], "reason": "Routine access requests that follow the existing rules. Job log only."}
+{"op": "skip", "source": ["0536-one-off.md"], "reason": "One-off requests only. The 3-decimal audit report is a one-time exception. Currency, priority and rounding rules are unchanged."}
+{"op": "skip", "source": ["0537-planning.md"], "reason": "Planning chatter and ideas. No decisions."}
+{"op": "skip", "source": ["0538-standup.md"], "reason": "Routine standup. The question was already answered by existing rules."}
+{"op": "skip", "source": ["0539-standup.md"], "reason": "Routine standup. The region question is already covered by region_is_customer."}
+{"op": "add", "topic": "rounding_output", "key": "rate_rounding", "value": "Round rates (on-time rate, return rate, shares) to 3 decimals, e.g. ROUND(x, 3). Was 4 decimals. Money rounding (whole dollars) is separate and unchanged.", "source": ["0540-finance-rate-decimals.md"]}
