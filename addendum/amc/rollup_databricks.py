@@ -260,7 +260,7 @@ def batch(budget, which=("haiku",)):
         start = now()
         t0 = time.time()
         rows = sql(w, f"""
-            SELECT k, through, r.response AS answer, r.errorMessage AS error FROM (
+            SELECT k, through, r.result AS answer, r.errorMessage AS error FROM (
               SELECT k, through, ai_query({q(endpoint)}, prompt,
                        modelParameters => named_struct('max_tokens', {M.MAX_OUT}),
                        failOnError => false) AS r
