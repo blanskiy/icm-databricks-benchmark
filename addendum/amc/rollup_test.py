@@ -144,9 +144,11 @@ class Replay:
 
 # ---------- step 1: sequential chain on the normal API ----------
 
-def chain(model_key, dry=False):
+def chain(model_key, dry=False, caller=None, tag=None):
+    """caller(system, messages) -> (text, input_tokens, output_tokens) replaces the direct
+    API call (the Databricks run passes a serving-endpoint caller); tag names the folder."""
     model = MODELS[model_key]
-    base = OUT / f"chain_{model_key}"
+    base = OUT / f"chain_{tag or model_key}"
     if base.exists():
         shutil.rmtree(base)
     folder, states, snaps = base / "folder", base / "states", base / "snapshots"
@@ -154,7 +156,7 @@ def chain(model_key, dry=False):
         d.mkdir(parents=True)
     M.amc11_init(folder)
     log = base / "log.jsonl"
-    cli = None if dry else client()
+    cli = None if (dry or caller) else client()
     replay = Replay() if dry else None
     system = system_prompt()
     k = ok = fail = 0
@@ -179,6 +181,8 @@ def chain(model_key, dry=False):
                 t0 = time.time()
                 if dry:
                     answer, tin, tout = replay.next(), 0, 0
+                elif caller:
+                    answer, tin, tout = caller(system, messages)
                 else:
                     msg = cli.messages.create(model=model, max_tokens=M.MAX_OUT, system=system,
                                               messages=messages)
@@ -191,7 +195,7 @@ def chain(model_key, dry=False):
                 append(log, {"k": k, "through": n, "attempt": attempt, "seconds": round(secs, 2),
                              "input_tokens": tin, "output_tokens": tout, "verify_ok": vok,
                              "errors": errors[:5]})
-                print(f"{model_key} roll-up {k} through {n:04d} try {attempt}: {tin}+{tout} tok, "
+                print(f"{tag or model_key} roll-up {k} through {n:04d} try {attempt}: {tin}+{tout} tok, "
                       f"{secs:.1f}s, verify {'PASS' if vok else 'FAIL'}", flush=True)
                 if vok:
                     AMC11.promote(folder, GATE)
