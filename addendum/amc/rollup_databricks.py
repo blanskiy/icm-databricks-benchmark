@@ -180,7 +180,7 @@ def make_haiku_endpoint():
     print(f"Creating serving endpoint {NEW_HAIKU} (external model, your Anthropic key) ...")
     w.serving_endpoints.create_and_wait(
         name=NEW_HAIKU,
-        config=EndpointCoreConfigInput(served_entities=[ServedEntityInput(
+        config=EndpointCoreConfigInput(name=NEW_HAIKU, served_entities=[ServedEntityInput(
             name="claude-haiku-5-5",
             external_model=ExternalModel(name="claude-haiku-5-5", provider=ExternalModelProvider.ANTHROPIC,
                                          task="llm/v1/chat",
