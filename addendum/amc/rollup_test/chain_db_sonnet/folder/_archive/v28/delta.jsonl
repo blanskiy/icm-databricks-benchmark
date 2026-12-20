@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0271-standup.md"], "reason": "Routine standup and job runs. No rule change."}
+{"op": "skip", "source": ["0272-access.md"], "reason": "Lee's read access and the no-currency-conversion rule are already in the ledger."}
+{"op": "skip", "source": ["0273-standup.md"], "reason": "Routine standup and job runs. No rule change."}
+{"op": "skip", "source": ["0274-run-log.md"], "reason": "Routine run log. Nothing lasting."}
+{"op": "skip", "source": ["0275-pricing-discount-claim.md"], "reason": "A dashboard bug was fixed. The discounted line rule (l_discount >= 0.08) is unchanged."}
+{"op": "skip", "source": ["0276-run-log.md"], "reason": "Routine run log. The fiscal-year slide mix-up was fixed with no rule change."}
+{"op": "skip", "source": ["0277-question.md"], "reason": "User Q&A that restates existing rules. Nothing new."}
+{"op": "skip", "source": ["0278-access.md"], "reason": "Priya's read access is already in the ledger. Ana's denied gold write access and the no-currency-conversion rule are also already recorded."}
+{"op": "skip", "source": ["0279-standup.md"], "reason": "Routine standup and job runs. No rule change."}
+{"op": "skip", "source": ["0280-question.md"], "reason": "User Q&A that restates existing rules. Mia's denied gold write access is already recorded."}

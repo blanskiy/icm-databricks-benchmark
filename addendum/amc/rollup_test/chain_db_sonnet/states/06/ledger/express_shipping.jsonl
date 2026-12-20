@@ -1,0 +1,1 @@
+{"hash":"bda6c97c1798c56e","id":"F0012","key":"express_modes","source":["0045-sales-express-fob.md"],"status":"active","topic":"express_shipping","value":"Express ship modes: AIR, REG AIR and FOB. l_shipmode IN ('AIR','REG AIR','FOB').","version":5}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0321-access.md"], "reason": "Routine access log: Omar's write request denied again, Tom's read access already recorded, job runs only."}
+{"op": "skip", "source": ["0322-one-off.md"], "reason": "One-off requests and repeated answers. No rule changes: priority account rule, rounding, currency and express modes are unchanged."}
+{"op": "skip", "source": ["0323-question.md"], "reason": "Q&A that restates existing rules. Nothing new."}
+{"op": "skip", "source": ["0324-access.md"], "reason": "Routine access grants and denials already covered by existing access facts, plus job runs."}
+{"op": "skip", "source": ["0325-one-off.md"], "reason": "One-off requests with no decision. Rules are unchanged."}
+{"op": "skip", "source": ["0326-one-off.md"], "reason": "One-off marketing list does not change the priority account rule. No other lasting content."}
+{"op": "skip", "source": ["0327-standup.md"], "reason": "Standup chatter and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0328-question.md"], "reason": "Q&A that restates existing rules. Nothing new."}
+{"op": "skip", "source": ["0329-planning.md"], "reason": "The 2 AM nightly job move is still only under discussion. The existing proposal key already covers it, and nothing was decided."}
+{"op": "update", "topic": "net_revenue", "key": "net_revenue_def", "value": "Net revenue = SUM(l_extendedprice * (1 - l_discount)) over lines EXCLUDING returned lines: WHERE l_returnflag <> 'R'. Decided by finance; this reverses the earlier change that included returned lines.", "source": ["0330-finance-net-excl-returns.md"], "reason": "Finance decided net revenue excludes returned lines again, reversing the earlier decision to include them."}

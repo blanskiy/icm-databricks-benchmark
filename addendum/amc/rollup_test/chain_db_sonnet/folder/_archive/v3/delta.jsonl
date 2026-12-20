@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0021-access.md"], "reason": "Routine access grant and job runs. Lee's access is recorded in the samples_tpch_access update below."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee and Omar have read access to samples.tpch through the analysts group.", "source": ["0021-access.md", "0022-one-off.md"], "reason": "Lee and Omar were also granted read access through the analysts group."}
+{"op": "skip", "source": ["0022-one-off.md"], "reason": "One-off requests with no rule change. Euro and currency handling is already in the currency fact. The Omar access grant is in the update above."}
+{"op": "skip", "source": ["0023-planning.md"], "reason": "Undecided ideas, no dates and a routine definition question. Nothing lasting."}
+{"op": "skip", "source": ["0024-planning.md"], "reason": "Undecided planning items. The top 10 answer matches the existing top_n_ordering rule."}
+{"op": "add", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 45.", "source": ["0025-ops-bulk-lines.md"]}
+{"op": "skip", "source": ["0026-run-log.md"], "reason": "Routine run log and an undecided idea."}
+{"op": "skip", "source": ["0027-question.md"], "reason": "User Q&A only. Answers follow existing rules. No new rule."}
+{"op": "skip", "source": ["0028-planning.md"], "reason": "Routine planning notes and job runs. Nothing lasting."}
+{"op": "skip", "source": ["0029-run-log.md"], "reason": "Routine run log. The calendar-year slide fix is not a rule change."}
+{"op": "add", "topic": "fiscal_year", "key": "fy_start", "value": "Fiscal year starts on 1 April (not 1 February). FY1995 runs 1994-04-01 to 1995-03-31.", "source": ["0030-finance-fiscal-april.md"]}

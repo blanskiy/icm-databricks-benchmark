@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0411-planning.md"], "reason": "Routine planning; the 2 AM nightly job move is still only a idea, already tracked by proposal.nightly_job_time, and nothing was decided."}
+{"op": "skip", "source": ["0412-one-off.md"], "reason": "Ad hoc answers that repeat existing rules (nation table, currency, express). No SHIP decision was made."}
+{"op": "skip", "source": ["0413-question.md"], "reason": "User questions answered from existing rules; no new decision."}
+{"op": "skip", "source": ["0414-planning.md"], "reason": "Routine planning and job runs; nothing lasting."}
+{"op": "skip", "source": ["0415-question.md"], "reason": "User questions answered from existing rules; nothing new."}
+{"op": "skip", "source": ["0416-standup.md"], "reason": "Routine standup; nothing lasting."}
+{"op": "skip", "source": ["0417-planning.md"], "reason": "Routine planning and job runs; nothing lasting."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana, Lee, Omar, Ana, Mia, Ken, Sofia, Tom and Priya have read access to samples.tpch through the analysts group. Dana was re-granted read access (2027-02-15); Tom re-confirmed (2027-02-24, 2027-08-11).", "source": ["0418-question.md"], "reason": "Tom's read access to samples.tpch was granted again via the analysts group on 2027-08-11."}
+{"op": "skip", "source": ["0419-one-off.md"], "reason": "Ad hoc items: slide fix with no rule change, currency and SHIP express questions answered by existing rules."}
+{"op": "update", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 250000 (lowered from 350000).", "source": ["0420-sales-large-250k.md"], "reason": "Sales decided on 2027-08-13 to lower the large order threshold from 350000 to 250000."}

@@ -1,0 +1,11 @@
+{"op": "skip", "source": ["0251-run-log.md"], "reason": "Routine run log. Ana's write denial is already recorded as the gold schema read-only rule."}
+{"op": "skip", "source": ["0252-standup.md"], "reason": "Routine standup and job runs, nothing lasting."}
+{"op": "skip", "source": ["0253-access.md"], "reason": "Ken's write denial is already covered by the gold schema read-only rule. Dana already has read access to samples.tpch in the ledger."}
+{"op": "skip", "source": ["0254-standup.md"], "reason": "Routine standup, reminders and job runs, nothing lasting."}
+{"op": "skip", "source": ["0255-question.md"], "reason": "User Q&A that only restates existing rules. Tom already has read access in the ledger."}
+{"op": "skip", "source": ["0256-run-log.md"], "reason": "Routine run log. The calendar-year slide mix-up was fixed and changes no rule."}
+{"op": "skip", "source": ["0257-one-off.md"], "reason": "One-off marketing list that does not change the priority account rule. Egypt follows the nation table. Dana's write denial is already covered."}
+{"op": "skip", "source": ["0258-run-log.md"], "reason": "Routine run log and Q&A, nothing lasting."}
+{"op": "skip", "source": ["0259-one-off.md"], "reason": "One-off list that does not change the priority account rule. No currency conversion and Egypt handling are already covered."}
+{"op": "update", "topic": "lines", "key": "bulk_line", "value": "Bulk line: l_quantity >= 40 (lowered from 45).", "source": ["0260-ops-bulk-40.md"], "reason": "Decision note sets the bulk line threshold to 40."}
+{"op": "drop", "topic": "lines", "key": "proposal.bulk_line", "source": ["0260-ops-bulk-40.md"], "reason": "The proposal (30) is settled: the decision is 40, recorded in bulk_line."}

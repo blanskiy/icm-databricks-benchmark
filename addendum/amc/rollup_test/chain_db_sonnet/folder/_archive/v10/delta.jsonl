@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0091-run-log.md"], "reason": "Routine run log: row counts, job runs and a test query timeout. No lasting rule."}
+{"op": "skip", "source": ["0092-question.md"], "reason": "User questions answered from existing definitions. Region basis is already in the ledger."}
+{"op": "skip", "source": ["0093-question.md"], "reason": "User questions and job runs. Top N ordering is already in the ledger."}
+{"op": "skip", "source": ["0094-question.md"], "reason": "User questions and job runs. Nothing new."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_tom", "value": "Tom was granted read access to samples.tpch through the analysts group.", "source": ["0095-access.md"]}
+{"op": "skip", "source": ["0096-standup.md"], "reason": "Standup logistics and job runs. No lasting rule."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_mia", "value": "Mia was granted read access to samples.tpch through the analysts group. Ken's write access to the gold schema was denied (read-only for analysts).", "source": ["0097-access.md"]}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_sofia", "value": "Sofia was granted read access to samples.tpch through the analysts group. Dana's write access to the gold schema was denied (read-only for analysts).", "source": ["0098-access.md"]}
+{"op": "skip", "source": ["0099-standup.md"], "reason": "Standup logistics and job runs. No lasting rule."}
+{"op": "add", "topic": "products", "key": "small_part", "value": "Small part: p_size <= 10.", "source": ["0100-product-small-parts.md"]}

@@ -1,0 +1,19 @@
+{
+  "window_start": "2026-12-20T16:59:49+00:00",
+  "read_at": "2026-12-20T17:10:37+00:00",
+  "endpoint_tokens": [
+    {
+      "endpoint": "icm-claude-haiku-5-5",
+      "calls": 39,
+      "input_tokens": 245816,
+      "output_tokens": 108138
+    },
+    {
+      "endpoint": "dev_blanskiy_icm-claude-sonnet-5-5",
+      "calls": 60,
+      "input_tokens": 372655,
+      "output_tokens": 56759
+    }
+  ],
+  "billing": []
+}

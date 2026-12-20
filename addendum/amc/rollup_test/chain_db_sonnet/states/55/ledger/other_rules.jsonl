@@ -1,0 +1,3 @@
+{"hash":"e9008532a0357193","id":"F0003","key":"currency","source":["0013-one-off.md"],"status":"active","topic":"other_rules","value":"No currency conversion. Report revenue in dollars only, not euros.","version":2}
+{"hash":"316a5a401f4940fb","id":"F0004","key":"region_basis","source":["0018-question.md"],"status":"active","topic":"other_rules","value":"Region is the customer's region, not the supplier's.","version":2}
+{"hash":"631d074c1ef9fbc5","id":"F0005","key":"top_n_ordering","source":["0018-question.md"],"status":"active","topic":"other_rules","value":"For top N lists, order by the metric. Break ties by key.","version":2}

@@ -1,0 +1,10 @@
+{"op":"skip","source":["0501-access.md"],"reason":"Routine access requests (Omar write denied, Dana read granted) already covered by existing access facts; rotation and job runs are not lasting."}
+{"op":"skip","source":["0502-planning.md"],"reason":"Nightly job move to 2 AM is still only under discussion and is already held in proposal.nightly_job_time; no decision, so nothing changes."}
+{"op":"skip","source":["0503-access.md"],"reason":"Routine access: Omar read granted, Ana write denied. Both already in the ledger; job runs are not lasting."}
+{"op":"skip","source":["0504-access.md"],"reason":"Routine access: Tom read granted, Priya write denied. The euro answer restates the existing currency rule; nothing new."}
+{"op":"skip","source":["0505-question.md"],"reason":"User Q&A restating existing rules (top N ordering, customer region, net revenue); no rule change."}
+{"op":"skip","source":["0506-question.md"],"reason":"User Q&A restating existing rules; the dashboard date-basis explanation and row-count check are not lasting rules."}
+{"op":"skip","source":["0507-access.md"],"reason":"Routine access: Mia read granted, Sofia write denied. Both already in the ledger; job runs are not lasting."}
+{"op":"skip","source":["0508-question.md"],"reason":"User Q&A restating existing rules; slide fix with no rule change."}
+{"op":"skip","source":["0509-access.md"],"reason":"Routine access: Ana read granted, Raj write denied. Both already in the ledger; job runs are not lasting."}
+{"op":"skip","source":["0510-standup.md"],"reason":"Standup chatter and a repeated net revenue question; no new rule or decision."}

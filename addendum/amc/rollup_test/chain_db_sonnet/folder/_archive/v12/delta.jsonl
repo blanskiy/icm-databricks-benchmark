@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0111-planning.md"], "reason": "Routine planning and job runs. The marketing list with balance over 6,000 is a one-off and does not change the priority account rule."}
+{"op": "skip", "source": ["0112-question.md"], "reason": "User Q&A and job runs. It repeats existing rules and decides nothing new."}
+{"op": "skip", "source": ["0113-run-log.md"], "reason": "Routine run log with no lasting fact."}
+{"op": "skip", "source": ["0114-standup.md"], "reason": "Standup chatter and job runs with no rule change."}
+{"op": "skip", "source": ["0115-access.md"], "reason": "Ken's read access to samples.tpch is already in samples_tpch_access. The rest is routine."}
+{"op": "skip", "source": ["0116-planning.md"], "reason": "Planning ideas, nothing decided, and job runs."}
+{"op": "skip", "source": ["0117-planning.md"], "reason": "Routine planning and job runs with no decision."}
+{"op": "skip", "source": ["0118-one-off.md"], "reason": "Only one-off requests and non-decisions. The SHIP, priority account, currency and rounding rules are unchanged. Omar is already in samples_tpch_access."}
+{"op": "skip", "source": ["0119-run-log.md"], "reason": "Routine run log with no lasting fact."}
+{"op": "add", "topic": "region_groups", "key": "emea_africa", "value": "EMEA = EUROPE and MIDDLE EAST only. AFRICA is no longer in EMEA and is its own region group named 'Africa'.", "source": ["0120-regional-emea-africa.md"]}

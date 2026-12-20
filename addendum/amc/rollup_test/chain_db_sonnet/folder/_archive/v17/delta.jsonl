@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0161-access.md"], "reason": "Tom's write denial and Lee's read access are already in the ledger. The rest is routine job runs and ops."}
+{"op": "skip", "source": ["0162-question.md"], "reason": "Q&A that restates existing rules, plus job runs. No new rule."}
+{"op": "skip", "source": ["0163-one-off.md"], "reason": "One-off requests and open questions. Nothing was decided and no rule changed."}
+{"op": "skip", "source": ["0164-one-off.md"], "reason": "One-off requests and open questions. Nothing was decided and no rule changed."}
+{"op": "add", "topic": "lines", "key": "proposal.bulk_line", "value": "PROPOSAL, not decided: lower the bulk line threshold from 45 to 30. Keep l_quantity >= 45 until a note decides it.", "source": ["0165-ops-bulk-proposal.md"]}
+{"op": "skip", "source": ["0166-run-log.md"], "reason": "Routine run log and a Q&A. Nothing lasting."}
+{"op": "skip", "source": ["0167-planning.md"], "reason": "Planning ideas with no decisions. Nothing lasting."}
+{"op": "skip", "source": ["0168-one-off.md"], "reason": "One-off requests. Sofia's gold write denial is already in the ledger. No rule changed."}
+{"op": "skip", "source": ["0169-one-off.md"], "reason": "One-off requests. Sofia's gold write denial is already in the ledger. No rule changed."}
+{"op": "skip", "source": ["0170-one-off.md"], "reason": "One-off requests and routine job runs. No rule changed."}

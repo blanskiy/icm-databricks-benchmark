@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0361-standup.md"], "reason": "Routine standup and job runs. The one-time 3-decimal report does not change the rounding rule."}
+{"op": "skip", "source": ["0362-planning.md"], "reason": "Planning ideas, backlog grooming and a question already answered by net_revenue_def. Nothing lasting."}
+{"op": "skip", "source": ["0363-one-off.md"], "reason": "Ad hoc questions with no rule change: the nation table is followed for Egypt, SHIP is not express, the currency and rounding rules are unchanged."}
+{"op": "skip", "source": ["0364-one-off.md"], "reason": "The balance over 6,500 list is a one-off and does not change the priority account rule. The other items are repeats with no decision."}
+{"op": "skip", "source": ["0365-question.md"], "reason": "Q&A that restates existing rules (customer region, top N ordering). No new fact."}
+{"op": "skip", "source": ["0366-access.md"], "reason": "Priya's read access to samples.tpch is already in samples_tpch_access. The rest is routine."}
+{"op": "skip", "source": ["0367-run-log.md"], "reason": "Run log with a transient retry and job costs. Nothing lasting."}
+{"op": "skip", "source": ["0368-planning.md"], "reason": "The 2 AM nightly job move is still only under discussion, and proposal.nightly_job_time already records it. The one-off list for balance over 6,000 does not change the priority rule."}
+{"op": "skip", "source": ["0369-planning.md"], "reason": "Routine planning and standup notes. No rule or decision."}
+{"op": "skip", "source": ["0370-planning.md"], "reason": "Mia's read access to samples.tpch is already recorded. The 2 AM move is still undecided and already covered by the proposal key."}

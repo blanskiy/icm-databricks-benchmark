@@ -1,0 +1,76 @@
+{
+  "chains": {
+    "sonnet": {
+      "model": "claude-sonnet-5-5",
+      "rollups": 60,
+      "calls": 60,
+      "promoted": 60,
+      "first_try_pass": 60,
+      "first_try_ci95": [
+        0.94,
+        1.0
+      ],
+      "input_tokens": 372655,
+      "output_tokens": 56759,
+      "cost_usd": 1.3129,
+      "seconds_total": 401.9,
+      "seconds_p50": 6.66,
+      "seconds_p95": 9.89
+    }
+  },
+  "batch": {
+    "haiku": {
+      "model": "claude-haiku-5-5",
+      "requests": 60,
+      "errors": 0,
+      "verify_pass_one_try": 60,
+      "verify_pass_ci95": [
+        0.94,
+        1.0
+      ],
+      "wall_seconds": 115.9,
+      "tokens_source": "measured",
+      "input_tokens": 245816,
+      "output_tokens": 108138,
+      "cost_usd": 0.0787
+    }
+  },
+  "judge": {
+    "chain_db_sonnet": {
+      "right": 61,
+      "stale": 0,
+      "missing": 0,
+      "cells": 61,
+      "decoys": 25,
+      "decoys_adopted": 0,
+      "right_rate": 1.0,
+      "right_ci95": [
+        0.941,
+        1.0
+      ]
+    }
+  },
+  "usage": {
+    "window_start": "2026-12-20T16:59:49+00:00",
+    "read_at": "2026-12-20T17:10:37+00:00",
+    "endpoint_tokens": [
+      {
+        "endpoint": "icm-claude-haiku-5-5",
+        "calls": 39,
+        "input_tokens": 245816,
+        "output_tokens": 108138
+      },
+      {
+        "endpoint": "dev_blanskiy_icm-claude-sonnet-5-5",
+        "calls": 60,
+        "input_tokens": 372655,
+        "output_tokens": 56759
+      }
+    ],
+    "billing": []
+  },
+  "improvement": {
+    "wall_x_sonnet_chain_vs_haiku_ai_query": 3.5,
+    "cost_x_sonnet_chain_vs_haiku_ai_query": 16.7
+  }
+}

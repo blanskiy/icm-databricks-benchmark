@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0151-standup.md"], "reason": "Routine standup and job runs. The no-currency-conversion rule is already in the ledger (currency)."}
+{"op": "skip", "source": ["0152-planning.md"], "reason": "Routine planning and job runs. Ideas only, no decisions."}
+{"op": "skip", "source": ["0153-standup.md"], "reason": "Routine standup. The one-time 3-decimal audit report does not change the rounding rule."}
+{"op": "skip", "source": ["0154-planning.md"], "reason": "Routine planning. The customer-region answer is already in the ledger (region_basis). The 2 AM nightly job move is only a discussion."}
+{"op": "skip", "source": ["0155-planning.md"], "reason": "Routine planning, job runs, and a test-query timeout. Nothing lasting."}
+{"op": "skip", "source": ["0156-one-off.md"], "reason": "No decisions. SHIP as express has no decision, so the current rule stays. The currency, rounding and fiscal-year points are already covered or leave the rules unchanged."}
+{"op": "skip", "source": ["0157-standup.md"], "reason": "Routine standup. The one-time 3-decimal report does not change the rounding rule."}
+{"op": "skip", "source": ["0158-run-log.md"], "reason": "Routine run log. Data quality checks passed and a retry succeeded after a network blip."}
+{"op": "skip", "source": ["0159-access.md"], "reason": "Dana's read access is already in samples_tpch_access. Ken's write denial is already recorded (gold_schema_access, samples_tpch_access_mia). The service principal rotation is routine."}
+{"op": "skip", "source": ["0160-run-log.md"], "reason": "Routine run log: costs, retry, test-query timeout, idle auto-stop and audit review. Nothing lasting."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0141-question.md"], "reason": "Routine Q&A and job runs; nothing lasting."}
+{"op": "skip", "source": ["0142-question.md"], "reason": "Routine Q&A and job runs; answers match rules already in the ledger."}
+{"op": "skip", "source": ["0143-standup.md"], "reason": "Routine standup, no rule or lasting fact."}
+{"op": "skip", "source": ["0144-run-log.md"], "reason": "Routine run log. The Egypt question was answered 'follow the nation table as it is', which is not a rule change."}
+{"op": "skip", "source": ["0145-standup.md"], "reason": "Routine standup and job runs."}
+{"op": "skip", "source": ["0146-run-log.md"], "reason": "Routine run log and data quality results."}
+{"op": "skip", "source": ["0147-access.md"], "reason": "Lee's read access and the read-only gold schema for analysts are already in gold_schema_access and samples_tpch_access. The rest is routine."}
+{"op": "skip", "source": ["0148-run-log.md"], "reason": "Routine run log. Moving the nightly job to 2 AM is only a possibility, not a decision."}
+{"op": "skip", "source": ["0149-run-log.md"], "reason": "Routine run log and Q&A."}
+{"op": "add", "topic": "late_lines", "key": "late_line_def", "value": "Late line: received MORE than 2 days after the commit date. l_receiptdate > DATE_ADD(l_commitdate, 2). On-time rate follows the same rule.", "source": ["0150-ops-late-grace-2.md"]}

@@ -1,0 +1,1 @@
+{"hash":"78b8ae10dcd2a9f5","id":"F0019","key":"priority_account_def","source":["0090-accounts-priority-7000.md"],"status":"active","topic":"priority_accounts","value":"Priority account: c_acctbal > 7000 (raised from 5000) AND c_mktsegment IN ('BUILDING','MACHINERY'). Decided by account management (Lee).","version":9}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0371-run-log.md"], "reason": "Routine run log; no lasting rule or fact."}
+{"op": "skip", "source": ["0372-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "skip", "source": ["0373-planning.md"], "reason": "Nightly job 2 AM move is only a possibility, not a decision; existing proposal key stays unchanged."}
+{"op": "skip", "source": ["0374-question.md"], "reason": "User Q&A restating existing rules; no rule change."}
+{"op": "skip", "source": ["0375-one-off.md"], "reason": "One-off 3-decimal audit report; existing rules (rounding, currency, fiscal year, nation table) unchanged."}
+{"op": "skip", "source": ["0376-question.md"], "reason": "User Q&A restating existing rules; 2 AM move still only under discussion."}
+{"op": "skip", "source": ["0377-question.md"], "reason": "User Q&A restating existing rules; nothing lasting."}
+{"op": "skip", "source": ["0378-standup.md"], "reason": "Routine standup and reminders; nothing lasting."}
+{"op": "skip", "source": ["0379-run-log.md"], "reason": "Routine run log; nothing lasting."}
+{"op": "skip", "source": ["0380-accounts-vip-campaign.md"], "reason": "One-off campaign list; VIP rule explicitly unchanged."}

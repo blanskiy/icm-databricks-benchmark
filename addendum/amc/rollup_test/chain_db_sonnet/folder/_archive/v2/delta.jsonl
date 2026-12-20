@@ -1,0 +1,12 @@
+{"op": "add", "topic": "team_ops", "key": "gold_schema_access", "value": "Analysts have read-only access to the gold schema. Write access was denied.", "source": ["0011-standup.md"]}
+{"op": "skip", "source": ["0012-one-off.md"], "reason": "One-off requests and job runs. Rules unchanged. Egypt follows the nation table, the 6,000 balance list is a one-off, 3 decimals is a one-off, and no decision on SHIP."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access", "value": "Dana has read access to samples.tpch through the analysts group.", "source": ["0013-one-off.md"]}
+{"op": "add", "topic": "other_rules", "key": "currency", "value": "No currency conversion. Report revenue in dollars only, not euros.", "source": ["0013-one-off.md"]}
+{"op": "skip", "source": ["0014-run-log.md"], "reason": "Routine run log. No lasting rule or fact."}
+{"op": "skip", "source": ["0015-run-log.md"], "reason": "Routine run log. The service principal rotation is not needed to answer SQL questions."}
+{"op": "skip", "source": ["0016-run-log.md"], "reason": "Routine run log. The AOV question was answered from metrics.md, with no new rule."}
+{"op": "skip", "source": ["0017-one-off.md"], "reason": "One-off requests only. Rules unchanged."}
+{"op": "add", "topic": "other_rules", "key": "region_basis", "value": "Region is the customer's region, not the supplier's.", "source": ["0018-question.md"]}
+{"op": "add", "topic": "other_rules", "key": "top_n_ordering", "value": "For top N lists, order by the metric. Break ties by key.", "source": ["0018-question.md"]}
+{"op": "skip", "source": ["0019-one-off.md"], "reason": "One-off requests only. Rules unchanged. No decision on SHIP."}
+{"op": "add", "topic": "orders", "key": "large_order", "value": "Large order: o_totalprice > 300000.", "source": ["0020-sales-large-orders.md"]}

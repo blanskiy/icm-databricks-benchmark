@@ -1,0 +1,1 @@
+{"hash":"aca50ad0cc8d526f","id":"F0015","key":"net_revenue_def","source":["0060-finance-net-incl-returns.md"],"status":"active","topic":"net_revenue","value":"Net revenue = SUM(l_extendedprice * (1 - l_discount)) over ALL lines, including returned lines (no l_returnflag filter). Decided by finance (controller Omar).","version":6}

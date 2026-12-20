@@ -1,0 +1,10 @@
+{"op":"update","topic":"team_ops","key":"gold_schema_access","value":"Analysts have read-only access to the gold schema. Write access was denied (Omar 2027-02-15, Dana 2027-02-24 re-denied, Priya 2028-02-08, Ana 2028-02-16, 2028-02-22 and 2028-02-24, Sofia 2028-02-23 and 2028-03-13, Raj 2028-03-22).","source":["0571-access.md","0578-access.md"],"reason":"Further write-access requests denied; analysts stay read-only."}
+{"op":"update","topic":"team_ops","key":"samples_tpch_access_lee","value":"Lee was granted read access to samples.tpch through the analysts group (re-confirmed 2028-03-13). Mia's write access to the gold schema was denied (read-only for analysts).","source":["0571-access.md"],"reason":"Lee's read access was granted again on 2028-03-13."}
+{"op":"skip","source":["0572-run-log.md"],"reason":"Routine run log. The calendar-year slide was fixed with no rule change."}
+{"op":"skip","source":["0573-question.md"],"reason":"User questions answered from existing rules. No new rule."}
+{"op":"skip","source":["0574-planning.md"],"reason":"Only ideas and the undecided 2 AM job proposal, which is already recorded as proposal.nightly_job_time. No decision."}
+{"op":"skip","source":["0575-sales-large-claim.md"],"reason":"A stale 300,000 figure was cited. The large_order rule is unchanged."}
+{"op":"skip","source":["0576-standup.md"],"reason":"Standup chatter. The marketing list is a one-off and does not change the priority account rule."}
+{"op":"skip","source":["0577-standup.md"],"reason":"Standup chatter and job runs. Nothing lasting."}
+{"op":"skip","source":["0579-run-log.md"],"reason":"Routine run log. Nothing lasting."}
+{"op":"skip","source":["0580-question.md"],"reason":"User questions answered from existing rules. No new rule."}

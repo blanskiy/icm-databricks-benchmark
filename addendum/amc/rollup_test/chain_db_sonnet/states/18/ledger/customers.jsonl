@@ -1,0 +1,1 @@
+{"hash":"38bc837ac972e3c7","id":"F0031","key":"vip_customer_def","source":["0130-accounts-vip.md"],"status":"active","topic":"customers","value":"VIP customer: c_mktsegment = 'HOUSEHOLD' AND c_acctbal > 9000. Stable rule, no change planned.","version":13}

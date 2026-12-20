@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0381-access.md"], "reason": "Routine access: Sofia's read grant and Ken's write denial are already in the ledger. Rest is audit, secret rotation and job runs."}
+{"op": "skip", "source": ["0382-one-off.md"], "reason": "One-off requests only. Rounding, currency (dollars only) and fiscal year rules are unchanged."}
+{"op": "skip", "source": ["0383-one-off.md"], "reason": "One-off list of customers with balance over 4,000. Priority account rule unchanged. Rest is routine."}
+{"op": "skip", "source": ["0384-access.md"], "reason": "Routine access: Omar's write denial and Lee's read grant are already in the ledger."}
+{"op": "skip", "source": ["0385-one-off.md"], "reason": "One-off requests only. The Egypt question was answered with 'follow the nation table'. The forecast view has no dates. No rule change."}
+{"op": "skip", "source": ["0386-question.md"], "reason": "User questions answered from existing rules. Nothing new decided."}
+{"op": "skip", "source": ["0387-access.md"], "reason": "Routine access: Ana's read grant and Dana's write denial are already in the ledger."}
+{"op": "skip", "source": ["0388-run-log.md"], "reason": "Run log and a routine read grant for Ana that is already in the ledger."}
+{"op": "skip", "source": ["0389-one-off.md"], "reason": "One-off requests only. Priority account, rounding and currency rules unchanged."}
+{"op": "skip", "source": ["0390-access.md"], "reason": "Routine access: Omar's read grant is already in the ledger. Rest is audit, secret rotation and currency reminder."}

@@ -1,0 +1,10 @@
+{"op": "skip", "source": ["0191-one-off.md"], "reason": "Ad hoc requests and job runs; no rule changes (SHIP not express, euros not converted, rounding unchanged)."}
+{"op": "skip", "source": ["0192-one-off.md"], "reason": "Ad hoc requests and job runs; no rule changes, existing rules reaffirmed."}
+{"op": "skip", "source": ["0193-standup.md"], "reason": "Routine standup, reminders and job runs; nothing lasting."}
+{"op": "skip", "source": ["0194-question.md"], "reason": "User Q&A restating existing rules; no change."}
+{"op": "skip", "source": ["0195-marketing-core-list.md"], "reason": "One-off marketing list including INDIA; core markets rule unchanged."}
+{"op": "add", "topic": "team_ops", "key": "samples_tpch_access_ken", "value": "Ken was granted read access to samples.tpch through the analysts group.", "source": ["0196-access.md"]}
+{"op": "skip", "source": ["0197-planning.md"], "reason": "Nightly job move to 2 AM is only 'may', 'to be discussed'; the existing proposal key already covers it. Other items are routine."}
+{"op": "update", "topic": "team_ops", "key": "samples_tpch_access_ana", "value": "Ana was granted read access to samples.tpch through the analysts group (re-confirmed 2026-10-07).", "source": ["0198-access.md"], "reason": "Ana's access request granted again; fact re-confirmed."}
+{"op": "skip", "source": ["0199-standup.md"], "reason": "Routine standup and job runs; nothing lasting."}
+{"op": "update", "topic": "markets", "key": "core_markets", "value": "Core markets are the customer nations UNITED STATES, GERMANY, JAPAN and CHINA. Use the customer's nation (c_nationkey -> nation), not the supplier's.", "source": ["0200-strategy-core-china.md"], "reason": "Decision: CHINA joins the core markets."}

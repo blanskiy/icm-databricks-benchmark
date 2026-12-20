@@ -1,0 +1,10 @@
+{"op":"skip","source":["0171-question.md"],"reason":"Routine Q&A and job runs; answers match existing rules (customer region), no new rule."}
+{"op":"skip","source":["0172-standup.md"],"reason":"Routine standup and job runs; nothing lasting."}
+{"op":"add","topic":"team_ops","key":"samples_tpch_access_lee","value":"Lee was granted read access to samples.tpch through the analysts group. Mia's write access to the gold schema was denied (read-only for analysts).","source":["0173-access.md"]}
+{"op":"skip","source":["0174-run-log.md"],"reason":"Routine run log; nothing lasting."}
+{"op":"skip","source":["0175-run-log.md"],"reason":"Routine run log; top N ordering already recorded."}
+{"op":"skip","source":["0176-run-log.md"],"reason":"Routine run log; nothing lasting."}
+{"op":"skip","source":["0177-planning.md"],"reason":"Planning chatter; one-off marketing list does not change priority account rule."}
+{"op":"skip","source":["0178-one-off.md"],"reason":"One-off requests; currency and rounding rules unchanged."}
+{"op":"skip","source":["0179-question.md"],"reason":"Routine Q&A; nothing new."}
+{"op":"update","topic":"orders","key":"large_order","value":"Large order: o_totalprice > 350000 (raised from 300000).","source":["0180-sales-large-350k.md"],"reason":"Decision: large order threshold raised from 300,000 to 350,000."}
