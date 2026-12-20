@@ -35,3 +35,11 @@ under the rules in force on a given date (`pit_questions.py`). `pit_memory.py bu
 summary told to keep a dated rule history; `pit_memory.py contexts` writes what each arm reads,
 including the AMC history view (every ledger fact with its valid dates, by script).
 `run_gold --file pit_questions.jsonl`, then `run_pit.py --arm <arm>`.
+
+## Roll-up cost test (Addendum E)
+
+Same stress timeline, 60 roll-ups. Sonnet 5.5 vs Haiku 5.5, one at a time vs all at once.
+`rollup_test.py` uses the Anthropic API (normal and Message Batches). `rollup_databricks.py`
+does the same on Databricks: a serving endpoint for the live chain and one `ai_query` statement
+for the batch (`python -m addendum.amc.rollup_databricks all --cap 10`). Output goes to
+`rollup_test/`. Results: `results/addendum_rollup.md`.
